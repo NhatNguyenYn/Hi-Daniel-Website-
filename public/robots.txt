@@ -5,9 +5,12 @@
 # /dan-platform/robots.txt, which Google never reads for hidaniel.io.vn.
 # Dan Platform lives under /dan-platform/ and requires login, so keep it
 # out of the index; the landing page at / stays crawlable.
+# CHANGED 2026-11-28 (SEO patch, not yet pushed): Sitemap URL switched
+# from apex https://hidaniel.io.vn/sitemap.xml to the canonical host
+# https://www.hidaniel.io.vn/sitemap.xml (apex 308-redirects to www).
 
 User-agent: *
 Allow: /
 Disallow: /dan-platform/
 
-Sitemap: https://hidaniel.io.vn/sitemap.xml
+Sitemap: https://www.hidaniel.io.vn/sitemap.xml
