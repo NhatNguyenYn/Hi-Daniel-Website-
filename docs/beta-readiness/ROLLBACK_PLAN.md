@@ -24,3 +24,10 @@ database or migration, so rollback is a pure code revert.
 - New routes disappear on rollback; external links to them would hit the custom 404 (expected).
 - No data, cookies or user state are created by the website, so nothing needs cleaning up.
 - Repo Variables `CONTACT_EMAIL` / `CONTACT_PHONE` are ignored by the old code — harmless.
+
+## Resuming website work after the Beta (RESUME POLICY: BETA CRITICAL FIXES ONLY until then)
+1. Start from the frozen branch: `git fetch origin claude/upbeat-johnson-r3m5oc` (or from `main` once merged).
+2. Read `docs/beta-readiness/FINAL_BETA_READINESS_REPORT.md` → "Post-Beta backlog" and `KNOWN_ISSUES.md`.
+3. Install and verify the baseline: `npm ci && npm run build && node scripts/beta-audit.mjs --site out --report /tmp/audit` — expect the numbers in `audit-after/SUMMARY.json`.
+4. Content lives in `content/` (landing `vi.ts`/`en.ts`, pages `content/pages/`, blog `content/blog/`); statuses `beta`/`roadmap` must be updated when products ship (`MUSE_RESERVED_SCOPE.md`).
+5. Re-run the audit and the production smoke test after every change; keep the honesty rules in `AGENTS.md`.

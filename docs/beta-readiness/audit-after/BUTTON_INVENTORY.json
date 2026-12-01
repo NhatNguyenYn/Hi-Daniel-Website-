@@ -1,0 +1,1042 @@
+[
+  {
+    "page": "/blog/",
+    "area": "main",
+    "tag": "button",
+    "text": "Tất cả",
+    "result": "PASS",
+    "note": ""
+  },
+  {
+    "page": "/blog/",
+    "area": "main",
+    "tag": "button",
+    "text": "AI trong giáo dục",
+    "result": "PASS",
+    "note": ""
+  },
+  {
+    "page": "/blog/",
+    "area": "main",
+    "tag": "button",
+    "text": "Chuyển đổi số",
+    "result": "PASS",
+    "note": ""
+  },
+  {
+    "page": "/",
+    "area": "main",
+    "tag": "button",
+    "text": "Quản lý học tập trọn góiHi Daniel! LMS",
+    "result": "PASS",
+    "note": ""
+  },
+  {
+    "page": "/blog/",
+    "area": "main",
+    "tag": "button",
+    "text": "Hệ sinh thái Hi Daniel!",
+    "result": "PASS",
+    "note": ""
+  },
+  {
+    "page": "/",
+    "area": "main",
+    "tag": "button",
+    "text": "Lớp học trực tuyến sống độngHi Daniel! Live",
+    "result": "PASS",
+    "note": ""
+  },
+  {
+    "page": "/",
+    "area": "main",
+    "tag": "button",
+    "text": "Soạn bài cùng trợ lý AIHi Daniel! Studio",
+    "result": "PASS",
+    "note": ""
+  },
+  {
+    "page": "/",
+    "area": "main",
+    "tag": "button",
+    "text": "Phân tích dữ liệu học tậpHi Daniel! Insights",
+    "result": "PASS",
+    "note": ""
+  },
+  {
+    "page": "/",
+    "area": "main",
+    "tag": "button",
+    "text": "Theo tháng",
+    "result": "PASS",
+    "note": ""
+  },
+  {
+    "page": "/",
+    "area": "main",
+    "tag": "button",
+    "text": "Theo năm",
+    "result": "PASS",
+    "note": ""
+  },
+  {
+    "page": "/demo/",
+    "area": "main",
+    "tag": "summary",
+    "text": "Tôi có thể tự đăng ký tham gia Beta không?",
+    "result": "PASS",
+    "note": ""
+  },
+  {
+    "page": "/demo/",
+    "area": "main",
+    "tag": "summary",
+    "text": "Tham gia Beta có mất phí không?",
+    "result": "PASS",
+    "note": ""
+  },
+  {
+    "page": "/demo/",
+    "area": "main",
+    "tag": "summary",
+    "text": "Khi nào Hi Daniel! phát hành chính thức?",
+    "result": "PASS",
+    "note": ""
+  },
+  {
+    "page": "/demo/",
+    "area": "main",
+    "tag": "summary",
+    "text": "Dữ liệu trong giai đoạn Beta có được giữ lại khi phát hành chính thức không?",
+    "result": "PASS",
+    "note": ""
+  },
+  {
+    "page": "/en/",
+    "area": "main",
+    "tag": "button",
+    "text": "All-in-one learning managementHi Daniel! LMS",
+    "result": "PASS",
+    "note": ""
+  },
+  {
+    "page": "/demo/",
+    "area": "main",
+    "tag": "summary",
+    "text": "Tôi quên mật khẩu tài khoản Beta thì làm sao?",
+    "result": "PASS",
+    "note": ""
+  },
+  {
+    "page": "/en/",
+    "area": "main",
+    "tag": "button",
+    "text": "Live classes that feel aliveHi Daniel! Live",
+    "result": "PASS",
+    "note": ""
+  },
+  {
+    "page": "/en/blog/",
+    "area": "main",
+    "tag": "button",
+    "text": "All",
+    "result": "PASS",
+    "note": ""
+  },
+  {
+    "page": "/en/",
+    "area": "main",
+    "tag": "button",
+    "text": "Author lessons with AIHi Daniel! Studio",
+    "result": "PASS",
+    "note": ""
+  },
+  {
+    "page": "/en/blog/",
+    "area": "main",
+    "tag": "button",
+    "text": "AI in education",
+    "result": "PASS",
+    "note": ""
+  },
+  {
+    "page": "/en/",
+    "area": "main",
+    "tag": "button",
+    "text": "Learning analyticsHi Daniel! Insights",
+    "result": "PASS",
+    "note": ""
+  },
+  {
+    "page": "/en/blog/",
+    "area": "main",
+    "tag": "button",
+    "text": "Digital transformation",
+    "result": "PASS",
+    "note": ""
+  },
+  {
+    "page": "/en/",
+    "area": "main",
+    "tag": "button",
+    "text": "Monthly",
+    "result": "PASS",
+    "note": ""
+  },
+  {
+    "page": "/en/blog/",
+    "area": "main",
+    "tag": "button",
+    "text": "The Hi Daniel! ecosystem",
+    "result": "PASS",
+    "note": ""
+  },
+  {
+    "page": "/en/",
+    "area": "main",
+    "tag": "button",
+    "text": "Yearly",
+    "result": "PASS",
+    "note": ""
+  },
+  {
+    "page": "/en/demo/",
+    "area": "main",
+    "tag": "summary",
+    "text": "Can I sign up for the Beta myself?",
+    "result": "PASS",
+    "note": ""
+  },
+  {
+    "page": "/en/demo/",
+    "area": "main",
+    "tag": "summary",
+    "text": "Is the Beta free?",
+    "result": "PASS",
+    "note": ""
+  },
+  {
+    "page": "/en/demo/",
+    "area": "main",
+    "tag": "summary",
+    "text": "When will Hi Daniel! be officially released?",
+    "result": "PASS",
+    "note": ""
+  },
+  {
+    "page": "/en/demo/",
+    "area": "main",
+    "tag": "summary",
+    "text": "Will Beta data be kept after the official release?",
+    "result": "PASS",
+    "note": ""
+  },
+  {
+    "page": "/en/demo/",
+    "area": "main",
+    "tag": "summary",
+    "text": "I forgot the password for my Beta account. What now?",
+    "result": "PASS",
+    "note": ""
+  },
+  {
+    "page": "/en/help/",
+    "area": "main",
+    "tag": "button",
+    "text": "All topics",
+    "result": "PASS",
+    "note": ""
+  },
+  {
+    "page": "/en/help/",
+    "area": "main",
+    "tag": "button",
+    "text": "About Hi Daniel!",
+    "result": "PASS",
+    "note": ""
+  },
+  {
+    "page": "/en/help/",
+    "area": "main",
+    "tag": "button",
+    "text": "Getting started",
+    "result": "PASS",
+    "note": ""
+  },
+  {
+    "page": "/en/help/",
+    "area": "main",
+    "tag": "button",
+    "text": "Signing in and accounts",
+    "result": "PASS",
+    "note": ""
+  },
+  {
+    "page": "/en/help/",
+    "area": "main",
+    "tag": "button",
+    "text": "Beta Demo",
+    "result": "PASS",
+    "note": ""
+  },
+  {
+    "page": "/en/help/",
+    "area": "main",
+    "tag": "button",
+    "text": "AI in Hi Daniel!",
+    "result": "PASS",
+    "note": ""
+  },
+  {
+    "page": "/en/help/",
+    "area": "main",
+    "tag": "button",
+    "text": "Privacy and security",
+    "result": "PASS",
+    "note": ""
+  },
+  {
+    "page": "/en/help/",
+    "area": "main",
+    "tag": "button",
+    "text": "Fixing common problems",
+    "result": "PASS",
+    "note": ""
+  },
+  {
+    "page": "/en/help/",
+    "area": "main",
+    "tag": "button",
+    "text": "Technical support",
+    "result": "PASS",
+    "note": ""
+  },
+  {
+    "page": "/en/help/",
+    "area": "main",
+    "tag": "summary",
+    "text": "What is Hi Daniel!?",
+    "result": "PASS",
+    "note": ""
+  },
+  {
+    "page": "/en/help/",
+    "area": "main",
+    "tag": "summary",
+    "text": "Which products can be used today?",
+    "result": "PASS",
+    "note": ""
+  },
+  {
+    "page": "/en/help/",
+    "area": "main",
+    "tag": "summary",
+    "text": "How are Hi Daniel! LMS and Dan Platform different?",
+    "result": "PASS",
+    "note": ""
+  },
+  {
+    "page": "/en/help/",
+    "area": "main",
+    "tag": "summary",
+    "text": "How do I get a Hi Daniel! account?",
+    "result": "PASS",
+    "note": ""
+  },
+  {
+    "page": "/en/solutions/academies/",
+    "area": "main",
+    "tag": "summary",
+    "text": "Can centres collect tuition online through Hi Daniel!?",
+    "result": "PASS",
+    "note": ""
+  },
+  {
+    "page": "/en/solutions/business/",
+    "area": "main",
+    "tag": "summary",
+    "text": "Can a company run Hi Daniel! on its own infrastructure?",
+    "result": "PASS",
+    "note": ""
+  },
+  {
+    "page": "/en/help/",
+    "area": "main",
+    "tag": "summary",
+    "text": "Can I get a 14-day free trial?",
+    "result": "PASS",
+    "note": ""
+  },
+  {
+    "page": "/en/solutions/academies/",
+    "area": "main",
+    "tag": "summary",
+    "text": "Are the prices on the website official?",
+    "result": "PASS",
+    "note": ""
+  },
+  {
+    "page": "/en/solutions/business/",
+    "area": "main",
+    "tag": "summary",
+    "text": "Does it integrate with HR systems or company accounts?",
+    "result": "PASS",
+    "note": ""
+  },
+  {
+    "page": "/en/help/",
+    "area": "main",
+    "tag": "summary",
+    "text": "What device do I need?",
+    "result": "PASS",
+    "note": ""
+  },
+  {
+    "page": "/en/solutions/academies/",
+    "area": "main",
+    "tag": "summary",
+    "text": "Can learners create their own accounts?",
+    "result": "PASS",
+    "note": ""
+  },
+  {
+    "page": "/en/solutions/business/",
+    "area": "main",
+    "tag": "summary",
+    "text": "Can we use Dan Platform for in-person training sessions?",
+    "result": "PASS",
+    "note": ""
+  },
+  {
+    "page": "/en/help/",
+    "area": "main",
+    "tag": "summary",
+    "text": "Where should I start after signing in?",
+    "result": "PASS",
+    "note": ""
+  },
+  {
+    "page": "/en/solutions/academies/",
+    "area": "main",
+    "tag": "summary",
+    "text": "Can one teacher run several courses?",
+    "result": "PASS",
+    "note": ""
+  },
+  {
+    "page": "/en/help/",
+    "area": "main",
+    "tag": "summary",
+    "text": "Where do I sign in?",
+    "result": "PASS",
+    "note": ""
+  },
+  {
+    "page": "/en/solutions/schools/",
+    "area": "main",
+    "tag": "summary",
+    "text": "Can my school use Hi Daniel! right now?",
+    "result": "PASS",
+    "note": ""
+  },
+  {
+    "page": "/en/help/",
+    "area": "main",
+    "tag": "summary",
+    "text": "I forgot my password. What should I do?",
+    "result": "PASS",
+    "note": ""
+  },
+  {
+    "page": "/en/solutions/schools/",
+    "area": "main",
+    "tag": "summary",
+    "text": "How tech-savvy do teachers need to be?",
+    "result": "PASS",
+    "note": ""
+  },
+  {
+    "page": "/en/help/",
+    "area": "main",
+    "tag": "summary",
+    "text": "Does my LMS account also work for Dan Platform?",
+    "result": "PASS",
+    "note": ""
+  },
+  {
+    "page": "/en/solutions/schools/",
+    "area": "main",
+    "tag": "summary",
+    "text": "Do students need to install an app?",
+    "result": "PASS",
+    "note": ""
+  },
+  {
+    "page": "/en/help/",
+    "area": "main",
+    "tag": "summary",
+    "text": "I can't see my course after signing in.",
+    "result": "PASS",
+    "note": ""
+  },
+  {
+    "page": "/en/solutions/schools/",
+    "area": "main",
+    "tag": "summary",
+    "text": "How is student data handled?",
+    "result": "PASS",
+    "note": ""
+  },
+  {
+    "page": "/en/help/",
+    "area": "main",
+    "tag": "summary",
+    "text": "What is the Beta Demo?",
+    "result": "PASS",
+    "note": ""
+  },
+  {
+    "page": "/en/solutions/teachers/",
+    "area": "main",
+    "tag": "summary",
+    "text": "Do I need to know coding or web design?",
+    "result": "PASS",
+    "note": ""
+  },
+  {
+    "page": "/en/solutions/schools/",
+    "area": "main",
+    "tag": "summary",
+    "text": "Does Hi Daniel! replace our existing school management software?",
+    "result": "PASS",
+    "note": ""
+  },
+  {
+    "page": "/en/help/",
+    "area": "main",
+    "tag": "summary",
+    "text": "Are the prices on the website official?",
+    "result": "PASS",
+    "note": ""
+  },
+  {
+    "page": "/en/solutions/teachers/",
+    "area": "main",
+    "tag": "summary",
+    "text": "Will AI write my lessons for me?",
+    "result": "PASS",
+    "note": ""
+  },
+  {
+    "page": "/en/help/",
+    "area": "main",
+    "tag": "summary",
+    "text": "Are the courses on the home page real?",
+    "result": "PASS",
+    "note": ""
+  },
+  {
+    "page": "/en/solutions/teachers/",
+    "area": "main",
+    "tag": "summary",
+    "text": "Can my learners study on their phones?",
+    "result": "PASS",
+    "note": ""
+  },
+  {
+    "page": "/en/help/",
+    "area": "main",
+    "tag": "summary",
+    "text": "Does Hi Daniel! already have an AI assistant?",
+    "result": "PASS",
+    "note": ""
+  },
+  {
+    "page": "/en/help/",
+    "area": "main",
+    "tag": "summary",
+    "text": "Will AI replace teachers?",
+    "result": "PASS",
+    "note": ""
+  },
+  {
+    "page": "/en/help/",
+    "area": "main",
+    "tag": "summary",
+    "text": "Is my data used to train AI?",
+    "result": "PASS",
+    "note": ""
+  },
+  {
+    "page": "/en/help/",
+    "area": "main",
+    "tag": "summary",
+    "text": "Does the hidaniel.io.vn website collect my data?",
+    "result": "PASS",
+    "note": ""
+  },
+  {
+    "page": "/en/help/",
+    "area": "main",
+    "tag": "summary",
+    "text": "Does the website use cookies?",
+    "result": "PASS",
+    "note": ""
+  },
+  {
+    "page": "/help/",
+    "area": "main",
+    "tag": "button",
+    "text": "Tất cả chủ đề",
+    "result": "PASS",
+    "note": ""
+  },
+  {
+    "page": "/en/help/",
+    "area": "main",
+    "tag": "summary",
+    "text": "How can I keep my account safe?",
+    "result": "PASS",
+    "note": ""
+  },
+  {
+    "page": "/help/",
+    "area": "main",
+    "tag": "button",
+    "text": "Giới thiệu Hi Daniel!",
+    "result": "PASS",
+    "note": ""
+  },
+  {
+    "page": "/en/help/",
+    "area": "main",
+    "tag": "summary",
+    "text": "A page shows an error or won't load.",
+    "result": "PASS",
+    "note": ""
+  },
+  {
+    "page": "/help/",
+    "area": "main",
+    "tag": "button",
+    "text": "Bắt đầu sử dụng",
+    "result": "PASS",
+    "note": ""
+  },
+  {
+    "page": "/en/help/",
+    "area": "main",
+    "tag": "summary",
+    "text": "Lesson videos stutter or won't play.",
+    "result": "PASS",
+    "note": ""
+  },
+  {
+    "page": "/help/",
+    "area": "main",
+    "tag": "button",
+    "text": "Đăng nhập và tài khoản",
+    "result": "PASS",
+    "note": ""
+  },
+  {
+    "page": "/en/help/",
+    "area": "main",
+    "tag": "summary",
+    "text": "I can't submit a file assignment.",
+    "result": "PASS",
+    "note": ""
+  },
+  {
+    "page": "/help/",
+    "area": "main",
+    "tag": "button",
+    "text": "Beta Demo",
+    "result": "PASS",
+    "note": ""
+  },
+  {
+    "page": "/en/help/",
+    "area": "main",
+    "tag": "summary",
+    "text": "I see a “404 — page not found” page.",
+    "result": "PASS",
+    "note": ""
+  },
+  {
+    "page": "/help/",
+    "area": "main",
+    "tag": "button",
+    "text": "AI trong Hi Daniel!",
+    "result": "PASS",
+    "note": ""
+  },
+  {
+    "page": "/en/help/",
+    "area": "main",
+    "tag": "summary",
+    "text": "How do I contact technical support?",
+    "result": "PASS",
+    "note": ""
+  },
+  {
+    "page": "/help/",
+    "area": "main",
+    "tag": "button",
+    "text": "Quyền riêng tư và bảo mật",
+    "result": "PASS",
+    "note": ""
+  },
+  {
+    "page": "/en/help/",
+    "area": "main",
+    "tag": "summary",
+    "text": "What should I include when reporting a bug?",
+    "result": "PASS",
+    "note": ""
+  },
+  {
+    "page": "/help/",
+    "area": "main",
+    "tag": "button",
+    "text": "Khắc phục lỗi thường gặp",
+    "result": "PASS",
+    "note": ""
+  },
+  {
+    "page": "/help/",
+    "area": "main",
+    "tag": "button",
+    "text": "Hỗ trợ kỹ thuật",
+    "result": "PASS",
+    "note": ""
+  },
+  {
+    "page": "/help/",
+    "area": "main",
+    "tag": "summary",
+    "text": "Hi Daniel! là gì?",
+    "result": "PASS",
+    "note": ""
+  },
+  {
+    "page": "/help/",
+    "area": "main",
+    "tag": "summary",
+    "text": "Sản phẩm nào đang dùng được?",
+    "result": "PASS",
+    "note": ""
+  },
+  {
+    "page": "/help/",
+    "area": "main",
+    "tag": "summary",
+    "text": "Hi Daniel! LMS và Dan Platform khác nhau thế nào?",
+    "result": "PASS",
+    "note": ""
+  },
+  {
+    "page": "/help/",
+    "area": "main",
+    "tag": "summary",
+    "text": "Làm sao để có tài khoản Hi Daniel!?",
+    "result": "PASS",
+    "note": ""
+  },
+  {
+    "page": "/help/",
+    "area": "main",
+    "tag": "summary",
+    "text": "Tôi có thể dùng thử miễn phí 14 ngày không?",
+    "result": "PASS",
+    "note": ""
+  },
+  {
+    "page": "/help/",
+    "area": "main",
+    "tag": "summary",
+    "text": "Tôi cần thiết bị gì để dùng Hi Daniel!?",
+    "result": "PASS",
+    "note": ""
+  },
+  {
+    "page": "/help/",
+    "area": "main",
+    "tag": "summary",
+    "text": "Sau khi đăng nhập tôi nên bắt đầu từ đâu?",
+    "result": "PASS",
+    "note": ""
+  },
+  {
+    "page": "/solutions/academies/",
+    "area": "main",
+    "tag": "summary",
+    "text": "Trung tâm có thể thu học phí trực tuyến qua Hi Daniel! không?",
+    "result": "PASS",
+    "note": ""
+  },
+  {
+    "page": "/help/",
+    "area": "main",
+    "tag": "summary",
+    "text": "Tôi đăng nhập ở đâu?",
+    "result": "PASS",
+    "note": ""
+  },
+  {
+    "page": "/solutions/business/",
+    "area": "main",
+    "tag": "summary",
+    "text": "Doanh nghiệp có thể triển khai Hi Daniel! trên hạ tầng riêng không?",
+    "result": "PASS",
+    "note": ""
+  },
+  {
+    "page": "/solutions/academies/",
+    "area": "main",
+    "tag": "summary",
+    "text": "Bảng giá trên website có phải giá chính thức không?",
+    "result": "PASS",
+    "note": ""
+  },
+  {
+    "page": "/help/",
+    "area": "main",
+    "tag": "summary",
+    "text": "Tôi quên mật khẩu thì làm sao?",
+    "result": "PASS",
+    "note": ""
+  },
+  {
+    "page": "/solutions/business/",
+    "area": "main",
+    "tag": "summary",
+    "text": "Có tích hợp với hệ thống nhân sự hoặc tài khoản công ty không?",
+    "result": "PASS",
+    "note": ""
+  },
+  {
+    "page": "/solutions/academies/",
+    "area": "main",
+    "tag": "summary",
+    "text": "Học viên có thể tự đăng ký tài khoản không?",
+    "result": "PASS",
+    "note": ""
+  },
+  {
+    "page": "/help/",
+    "area": "main",
+    "tag": "summary",
+    "text": "Tài khoản LMS có dùng chung cho Dan Platform không?",
+    "result": "PASS",
+    "note": ""
+  },
+  {
+    "page": "/solutions/schools/",
+    "area": "main",
+    "tag": "summary",
+    "text": "Trường tôi có thể dùng Hi Daniel! ngay bây giờ không?",
+    "result": "PASS",
+    "note": ""
+  },
+  {
+    "page": "/solutions/business/",
+    "area": "main",
+    "tag": "summary",
+    "text": "Chúng tôi có thể dùng Dan Platform cho các buổi đào tạo trực tiếp không?",
+    "result": "PASS",
+    "note": ""
+  },
+  {
+    "page": "/solutions/academies/",
+    "area": "main",
+    "tag": "summary",
+    "text": "Một giáo viên có thể phụ trách nhiều khóa không?",
+    "result": "PASS",
+    "note": ""
+  },
+  {
+    "page": "/help/",
+    "area": "main",
+    "tag": "summary",
+    "text": "Tôi không thấy khóa học của mình sau khi đăng nhập?",
+    "result": "PASS",
+    "note": ""
+  },
+  {
+    "page": "/solutions/schools/",
+    "area": "main",
+    "tag": "summary",
+    "text": "Giáo viên cần biết công nghệ đến mức nào?",
+    "result": "PASS",
+    "note": ""
+  },
+  {
+    "page": "/help/",
+    "area": "main",
+    "tag": "summary",
+    "text": "Beta Demo là gì?",
+    "result": "PASS",
+    "note": ""
+  },
+  {
+    "page": "/solutions/schools/",
+    "area": "main",
+    "tag": "summary",
+    "text": "Học sinh có cần cài ứng dụng không?",
+    "result": "PASS",
+    "note": ""
+  },
+  {
+    "page": "/solutions/teachers/",
+    "area": "main",
+    "tag": "summary",
+    "text": "Tôi có cần biết lập trình hay thiết kế web không?",
+    "result": "PASS",
+    "note": ""
+  },
+  {
+    "page": "/help/",
+    "area": "main",
+    "tag": "summary",
+    "text": "Bảng giá trên website có phải giá chính thức không?",
+    "result": "PASS",
+    "note": ""
+  },
+  {
+    "page": "/solutions/schools/",
+    "area": "main",
+    "tag": "summary",
+    "text": "Dữ liệu học sinh được xử lý thế nào?",
+    "result": "PASS",
+    "note": ""
+  },
+  {
+    "page": "/solutions/teachers/",
+    "area": "main",
+    "tag": "summary",
+    "text": "AI có tự soạn bài thay tôi không?",
+    "result": "PASS",
+    "note": ""
+  },
+  {
+    "page": "/help/",
+    "area": "main",
+    "tag": "summary",
+    "text": "Các khóa học trên trang chủ có thật không?",
+    "result": "PASS",
+    "note": ""
+  },
+  {
+    "page": "/solutions/schools/",
+    "area": "main",
+    "tag": "summary",
+    "text": "Hi Daniel! có thay thế phần mềm quản lý trường học hiện có không?",
+    "result": "PASS",
+    "note": ""
+  },
+  {
+    "page": "/solutions/teachers/",
+    "area": "main",
+    "tag": "summary",
+    "text": "Học viên của tôi học trên điện thoại được không?",
+    "result": "PASS",
+    "note": ""
+  },
+  {
+    "page": "/help/",
+    "area": "main",
+    "tag": "summary",
+    "text": "Hi Daniel! đã có trợ lý AI chưa?",
+    "result": "PASS",
+    "note": ""
+  },
+  {
+    "page": "/help/",
+    "area": "main",
+    "tag": "summary",
+    "text": "AI có thay thế giáo viên không?",
+    "result": "PASS",
+    "note": ""
+  },
+  {
+    "page": "/help/",
+    "area": "main",
+    "tag": "summary",
+    "text": "Dữ liệu của tôi có được dùng để huấn luyện AI không?",
+    "result": "PASS",
+    "note": ""
+  },
+  {
+    "page": "/help/",
+    "area": "main",
+    "tag": "summary",
+    "text": "Website hidaniel.io.vn có thu thập dữ liệu của tôi không?",
+    "result": "PASS",
+    "note": ""
+  },
+  {
+    "page": "/help/",
+    "area": "main",
+    "tag": "summary",
+    "text": "Website có dùng cookie không?",
+    "result": "PASS",
+    "note": ""
+  },
+  {
+    "page": "/help/",
+    "area": "main",
+    "tag": "summary",
+    "text": "Làm sao để bảo vệ tài khoản của tôi?",
+    "result": "PASS",
+    "note": ""
+  },
+  {
+    "page": "/help/",
+    "area": "main",
+    "tag": "summary",
+    "text": "Trang hiển thị lỗi hoặc không tải được?",
+    "result": "PASS",
+    "note": ""
+  },
+  {
+    "page": "/help/",
+    "area": "main",
+    "tag": "summary",
+    "text": "Video bài giảng bị giật hoặc không phát?",
+    "result": "PASS",
+    "note": ""
+  },
+  {
+    "page": "/help/",
+    "area": "main",
+    "tag": "summary",
+    "text": "Tôi không nộp được bài tập dạng tệp?",
+    "result": "PASS",
+    "note": ""
+  },
+  {
+    "page": "/help/",
+    "area": "main",
+    "tag": "summary",
+    "text": "Tôi gặp trang “404 — không tìm thấy trang”?",
+    "result": "PASS",
+    "note": ""
+  },
+  {
+    "page": "/help/",
+    "area": "main",
+    "tag": "summary",
+    "text": "Tôi liên hệ hỗ trợ kỹ thuật bằng cách nào?",
+    "result": "PASS",
+    "note": ""
+  },
+  {
+    "page": "/help/",
+    "area": "main",
+    "tag": "summary",
+    "text": "Tôi nên gửi những thông tin gì khi báo lỗi?",
+    "result": "PASS",
+    "note": ""
+  }
+]

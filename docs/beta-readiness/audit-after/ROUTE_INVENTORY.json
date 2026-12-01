@@ -1,0 +1,1956 @@
+[
+  {
+    "route": "/",
+    "status": 200,
+    "title": "Hi Daniel! — Nền tảng học tập thế hệ mới",
+    "h1": [
+      "Học tập bừng sáng.Giảng dạy nhẹ tênh."
+    ],
+    "lang": "vi",
+    "canonical": "https://www.hidaniel.io.vn/",
+    "robots": "index, follow",
+    "description": "Hệ sinh thái LMS trẻ trung, thông minh cho trường học, trung tâm và doanh nghiệp: quản lý học tập, lớp học trực tuyến, soạn bài bằng AI và phân tích dữ liệu.",
+    "hreflang": [
+      "vi=https://www.hidaniel.io.vn/",
+      "en=https://www.hidaniel.io.vn/en/",
+      "x-default=https://www.hidaniel.io.vn/"
+    ],
+    "jsonld": [
+      "Organization",
+      "WebSite",
+      "WebPage"
+    ],
+    "words": 2228,
+    "lorem": false,
+    "imgsNoAlt": 0,
+    "imgsBroken": 0,
+    "hrefHash": 0,
+    "linkCount": 40,
+    "buttonCount": 7
+  },
+  {
+    "route": "/404/",
+    "status": 200,
+    "title": "Hi Daniel! — Nền tảng học tập thế hệ mới",
+    "h1": [
+      "404"
+    ],
+    "lang": "vi",
+    "canonical": "",
+    "robots": "noindex",
+    "description": "Hệ sinh thái LMS trẻ trung, thông minh cho trường học, trung tâm và doanh nghiệp: quản lý học tập, lớp học trực tuyến, soạn bài bằng AI và phân tích dữ liệu.",
+    "hreflang": [],
+    "jsonld": [
+      "Organization",
+      "WebSite"
+    ],
+    "words": 0,
+    "lorem": false,
+    "imgsNoAlt": 0,
+    "imgsBroken": 0,
+    "hrefHash": 0,
+    "linkCount": 0,
+    "buttonCount": 0
+  },
+  {
+    "route": "/about/",
+    "status": 200,
+    "title": "Về Hi Daniel! — Công nghệ giáo dục lấy con người làm trung tâm",
+    "h1": [
+      "Học tập nên giống một cuộc trò chuyện."
+    ],
+    "lang": "vi",
+    "canonical": "https://www.hidaniel.io.vn/about/",
+    "robots": "index, follow",
+    "description": "Hi Daniel! là thương hiệu công nghệ giáo dục xây dựng hệ sinh thái học tập cho giáo viên, người học và tổ chức đào tạo, ứng dụng AI một cách có trách nhiệm.",
+    "hreflang": [
+      "vi=https://www.hidaniel.io.vn/about/",
+      "en=https://www.hidaniel.io.vn/en/about/",
+      "x-default=https://www.hidaniel.io.vn/about/"
+    ],
+    "jsonld": [
+      "Organization",
+      "WebSite",
+      "WebPage",
+      "BreadcrumbList"
+    ],
+    "words": 728,
+    "lorem": false,
+    "imgsNoAlt": 0,
+    "imgsBroken": 0,
+    "hrefHash": 0,
+    "linkCount": 37,
+    "buttonCount": 1
+  },
+  {
+    "route": "/blog/",
+    "status": 200,
+    "title": "Blog Hi Daniel! — Dạy, học và công nghệ",
+    "h1": [
+      "Câu chuyện về dạy, học và công nghệ."
+    ],
+    "lang": "vi",
+    "canonical": "https://www.hidaniel.io.vn/blog/",
+    "robots": "index, follow",
+    "description": "Bài viết về AI trong giáo dục, chuyển đổi số trong dạy và học, và hành trình xây dựng hệ sinh thái Hi Daniel!.",
+    "hreflang": [
+      "vi=https://www.hidaniel.io.vn/blog/",
+      "en=https://www.hidaniel.io.vn/en/blog/",
+      "x-default=https://www.hidaniel.io.vn/blog/"
+    ],
+    "jsonld": [
+      "Organization",
+      "WebSite",
+      "WebPage",
+      "BreadcrumbList",
+      "Blog"
+    ],
+    "words": 752,
+    "lorem": false,
+    "imgsNoAlt": 0,
+    "imgsBroken": 0,
+    "hrefHash": 0,
+    "linkCount": 44,
+    "buttonCount": 5
+  },
+  {
+    "route": "/blog/ai-dang-thay-doi-cach-day-va-hoc/",
+    "status": 200,
+    "title": "AI đang thay đổi cách chúng ta dạy và học như thế nào? — Hi Daniel!",
+    "h1": [
+      "AI đang thay đổi cách chúng ta dạy và học như thế nào?"
+    ],
+    "lang": "vi",
+    "canonical": "https://www.hidaniel.io.vn/blog/ai-dang-thay-doi-cach-day-va-hoc/",
+    "robots": "index, follow",
+    "description": "Trí tuệ nhân tạo đã bước vào lớp học nhanh hơn nhiều người dự đoán. Bài viết nhìn vào những thay đổi thực sự đang diễn ra, những điều còn là kỳ vọng, và câu hỏi mà mỗi giáo viên nên tự đặt ra.",
+    "hreflang": [
+      "vi=https://www.hidaniel.io.vn/blog/ai-dang-thay-doi-cach-day-va-hoc/",
+      "en=https://www.hidaniel.io.vn/en/blog/how-ai-is-changing-teaching-and-learning/",
+      "x-default=https://www.hidaniel.io.vn/blog/ai-dang-thay-doi-cach-day-va-hoc/"
+    ],
+    "jsonld": [
+      "Organization",
+      "WebSite",
+      "BlogPosting",
+      "BreadcrumbList"
+    ],
+    "words": 1393,
+    "lorem": false,
+    "imgsNoAlt": 0,
+    "imgsBroken": 0,
+    "hrefHash": 0,
+    "linkCount": 46,
+    "buttonCount": 1
+  },
+  {
+    "route": "/blog/beta-demo-la-gi-va-hi-daniel-huong-toi-trai-nghiem-nao/",
+    "status": 200,
+    "title": "Beta Demo là gì và Hi Daniel! đang hướng tới những trải nghiệm nào? — Hi Daniel!",
+    "h1": [
+      "Beta Demo là gì và Hi Daniel! đang hướng tới những trải nghiệm nào?"
+    ],
+    "lang": "vi",
+    "canonical": "https://www.hidaniel.io.vn/blog/beta-demo-la-gi-va-hi-daniel-huong-toi-trai-nghiem-nao/",
+    "robots": "index, follow",
+    "description": "Giai đoạn Beta Demo của Hi Daniel! gồm những gì, chưa gồm những gì, và vì sao chúng tôi chọn cách phát hành từng bước thay vì mở rộng ngay.",
+    "hreflang": [
+      "vi=https://www.hidaniel.io.vn/blog/beta-demo-la-gi-va-hi-daniel-huong-toi-trai-nghiem-nao/",
+      "en=https://www.hidaniel.io.vn/en/blog/what-is-the-hi-daniel-beta-demo/",
+      "x-default=https://www.hidaniel.io.vn/blog/beta-demo-la-gi-va-hi-daniel-huong-toi-trai-nghiem-nao/"
+    ],
+    "jsonld": [
+      "Organization",
+      "WebSite",
+      "BlogPosting",
+      "BreadcrumbList"
+    ],
+    "words": 1085,
+    "lorem": false,
+    "imgsNoAlt": 0,
+    "imgsBroken": 0,
+    "hrefHash": 0,
+    "linkCount": 47,
+    "buttonCount": 1
+  },
+  {
+    "route": "/blog/chuyen-doi-so-trong-truong-hoc-nen-bat-dau-tu-dau/",
+    "status": 200,
+    "title": "Chuyển đổi số trong trường học nên bắt đầu từ đâu? — Hi Daniel!",
+    "h1": [
+      "Chuyển đổi số trong trường học nên bắt đầu từ đâu?"
+    ],
+    "lang": "vi",
+    "canonical": "https://www.hidaniel.io.vn/blog/chuyen-doi-so-trong-truong-hoc-nen-bat-dau-tu-dau/",
+    "robots": "index, follow",
+    "description": "Chuyển đổi số không bắt đầu bằng việc mua phần mềm. Bài viết gợi ý năm bước thực tế để nhà trường bắt đầu từ mục tiêu, con người và những bài toán cụ thể.",
+    "hreflang": [
+      "vi=https://www.hidaniel.io.vn/blog/chuyen-doi-so-trong-truong-hoc-nen-bat-dau-tu-dau/",
+      "en=https://www.hidaniel.io.vn/en/blog/where-should-school-digital-transformation-start/",
+      "x-default=https://www.hidaniel.io.vn/blog/chuyen-doi-so-trong-truong-hoc-nen-bat-dau-tu-dau/"
+    ],
+    "jsonld": [
+      "Organization",
+      "WebSite",
+      "BlogPosting",
+      "BreadcrumbList"
+    ],
+    "words": 1282,
+    "lorem": false,
+    "imgsNoAlt": 0,
+    "imgsBroken": 0,
+    "hrefHash": 0,
+    "linkCount": 48,
+    "buttonCount": 1
+  },
+  {
+    "route": "/blog/du-lieu-giao-duc-va-vai-tro-trong-cai-thien-chat-luong-dao-tao/",
+    "status": 200,
+    "title": "Dữ liệu giáo dục và vai trò trong cải thiện chất lượng đào tạo — Hi Daniel!",
+    "h1": [
+      "Dữ liệu giáo dục và vai trò trong cải thiện chất lượng đào tạo"
+    ],
+    "lang": "vi",
+    "canonical": "https://www.hidaniel.io.vn/blog/du-lieu-giao-duc-va-vai-tro-trong-cai-thien-chat-luong-dao-tao/",
+    "robots": "index, follow",
+    "description": "Dữ liệu giáo dục không chỉ là bảng điểm cuối kỳ. Khi được thu thập đúng và dùng đúng, nó giúp giáo viên hỗ trợ học sinh kịp thời và giúp nhà trường cải thiện chất lượng.",
+    "hreflang": [
+      "vi=https://www.hidaniel.io.vn/blog/du-lieu-giao-duc-va-vai-tro-trong-cai-thien-chat-luong-dao-tao/",
+      "en=https://www.hidaniel.io.vn/en/blog/education-data-and-improving-training-quality/",
+      "x-default=https://www.hidaniel.io.vn/blog/du-lieu-giao-duc-va-vai-tro-trong-cai-thien-chat-luong-dao-tao/"
+    ],
+    "jsonld": [
+      "Organization",
+      "WebSite",
+      "BlogPosting",
+      "BreadcrumbList"
+    ],
+    "words": 1122,
+    "lorem": false,
+    "imgsNoAlt": 0,
+    "imgsBroken": 0,
+    "hrefHash": 0,
+    "linkCount": 45,
+    "buttonCount": 1
+  },
+  {
+    "route": "/blog/hi-daniel-va-dinh-huong-ho-tro-giao-vien-bang-cong-nghe/",
+    "status": 200,
+    "title": "Hi Daniel! và định hướng hỗ trợ giáo viên bằng công nghệ — Hi Daniel!",
+    "h1": [
+      "Hi Daniel! và định hướng hỗ trợ giáo viên bằng công nghệ"
+    ],
+    "lang": "vi",
+    "canonical": "https://www.hidaniel.io.vn/blog/hi-daniel-va-dinh-huong-ho-tro-giao-vien-bang-cong-nghe/",
+    "robots": "index, follow",
+    "description": "Giáo viên là người dùng trung tâm trong mọi quyết định sản phẩm của Hi Daniel!. Bài viết chia sẻ cách chúng tôi nghĩ về việc giảm tải công việc lặp lại và giữ quyền quyết định cho người thầy.",
+    "hreflang": [
+      "vi=https://www.hidaniel.io.vn/blog/hi-daniel-va-dinh-huong-ho-tro-giao-vien-bang-cong-nghe/",
+      "en=https://www.hidaniel.io.vn/en/blog/how-hi-daniel-supports-teachers-with-technology/",
+      "x-default=https://www.hidaniel.io.vn/blog/hi-daniel-va-dinh-huong-ho-tro-giao-vien-bang-cong-nghe/"
+    ],
+    "jsonld": [
+      "Organization",
+      "WebSite",
+      "BlogPosting",
+      "BreadcrumbList"
+    ],
+    "words": 1059,
+    "lorem": false,
+    "imgsNoAlt": 0,
+    "imgsBroken": 0,
+    "hrefHash": 0,
+    "linkCount": 47,
+    "buttonCount": 1
+  },
+  {
+    "route": "/blog/ket-noi-hoc-lieu-giang-day-va-danh-gia/",
+    "status": 200,
+    "title": "Kết nối học liệu, hoạt động giảng dạy và đánh giá trong một hệ sinh thái — Hi Daniel!",
+    "h1": [
+      "Kết nối học liệu, hoạt động giảng dạy và đánh giá trong một hệ sinh thái"
+    ],
+    "lang": "vi",
+    "canonical": "https://www.hidaniel.io.vn/blog/ket-noi-hoc-lieu-giang-day-va-danh-gia/",
+    "robots": "index, follow",
+    "description": "Học liệu, hoạt động trên lớp và đánh giá thường nằm ở ba nơi khác nhau. Khi chúng được kết nối, giáo viên dễ điều chỉnh việc dạy và người học thấy rõ con đường của mình.",
+    "hreflang": [
+      "vi=https://www.hidaniel.io.vn/blog/ket-noi-hoc-lieu-giang-day-va-danh-gia/",
+      "en=https://www.hidaniel.io.vn/en/blog/connecting-materials-teaching-and-assessment/",
+      "x-default=https://www.hidaniel.io.vn/blog/ket-noi-hoc-lieu-giang-day-va-danh-gia/"
+    ],
+    "jsonld": [
+      "Organization",
+      "WebSite",
+      "BlogPosting",
+      "BreadcrumbList"
+    ],
+    "words": 1028,
+    "lorem": false,
+    "imgsNoAlt": 0,
+    "imgsBroken": 0,
+    "hrefHash": 0,
+    "linkCount": 44,
+    "buttonCount": 1
+  },
+  {
+    "route": "/blog/tam-nhin-phat-trien-he-sinh-thai-hi-daniel/",
+    "status": 200,
+    "title": "Giới thiệu tầm nhìn phát triển hệ sinh thái Hi Daniel! — Hi Daniel!",
+    "h1": [
+      "Giới thiệu tầm nhìn phát triển hệ sinh thái Hi Daniel!"
+    ],
+    "lang": "vi",
+    "canonical": "https://www.hidaniel.io.vn/blog/tam-nhin-phat-trien-he-sinh-thai-hi-daniel/",
+    "robots": "index, follow",
+    "description": "Vì sao Hi Daniel! chọn xây dựng một hệ sinh thái thay vì một ứng dụng đơn lẻ, hệ sinh thái gồm những gì, và chúng tôi đang ở đâu trên hành trình đó.",
+    "hreflang": [
+      "vi=https://www.hidaniel.io.vn/blog/tam-nhin-phat-trien-he-sinh-thai-hi-daniel/",
+      "en=https://www.hidaniel.io.vn/en/blog/the-vision-behind-the-hi-daniel-ecosystem/",
+      "x-default=https://www.hidaniel.io.vn/blog/tam-nhin-phat-trien-he-sinh-thai-hi-daniel/"
+    ],
+    "jsonld": [
+      "Organization",
+      "WebSite",
+      "BlogPosting",
+      "BreadcrumbList"
+    ],
+    "words": 1053,
+    "lorem": false,
+    "imgsNoAlt": 0,
+    "imgsBroken": 0,
+    "hrefHash": 0,
+    "linkCount": 45,
+    "buttonCount": 1
+  },
+  {
+    "route": "/blog/tang-cuong-tuong-tac-trong-lop-hoc-hien-dai/",
+    "status": 200,
+    "title": "Tăng cường tương tác trong lớp học hiện đại — Hi Daniel!",
+    "h1": [
+      "Tăng cường tương tác trong lớp học hiện đại"
+    ],
+    "lang": "vi",
+    "canonical": "https://www.hidaniel.io.vn/blog/tang-cuong-tuong-tac-trong-lop-hoc-hien-dai/",
+    "robots": "index, follow",
+    "description": "Biểu quyết nhanh, thảo luận nhóm, khảo sát và trò chơi có thể làm lớp học sôi nổi hơn. Nhưng tương tác chỉ có giá trị khi nó giúp người học suy nghĩ sâu hơn.",
+    "hreflang": [
+      "vi=https://www.hidaniel.io.vn/blog/tang-cuong-tuong-tac-trong-lop-hoc-hien-dai/",
+      "en=https://www.hidaniel.io.vn/en/blog/boosting-engagement-in-the-modern-classroom/",
+      "x-default=https://www.hidaniel.io.vn/blog/tang-cuong-tuong-tac-trong-lop-hoc-hien-dai/"
+    ],
+    "jsonld": [
+      "Organization",
+      "WebSite",
+      "BlogPosting",
+      "BreadcrumbList"
+    ],
+    "words": 1160,
+    "lorem": false,
+    "imgsNoAlt": 0,
+    "imgsBroken": 0,
+    "hrefHash": 0,
+    "linkCount": 46,
+    "buttonCount": 1
+  },
+  {
+    "route": "/blog/tu-cong-cu-ai-den-he-sinh-thai-hoc-tap-thong-minh/",
+    "status": 200,
+    "title": "Từ công cụ AI đến hệ sinh thái học tập thông minh — Hi Daniel!",
+    "h1": [
+      "Từ công cụ AI đến hệ sinh thái học tập thông minh"
+    ],
+    "lang": "vi",
+    "canonical": "https://www.hidaniel.io.vn/blog/tu-cong-cu-ai-den-he-sinh-thai-hoc-tap-thong-minh/",
+    "robots": "index, follow",
+    "description": "Một công cụ AI đơn lẻ giải quyết một việc. Một hệ sinh thái kết nối nhiều việc lại với nhau. Vì sao sự kết nối mới là điều tạo ra giá trị bền vững cho giáo dục?",
+    "hreflang": [
+      "vi=https://www.hidaniel.io.vn/blog/tu-cong-cu-ai-den-he-sinh-thai-hoc-tap-thong-minh/",
+      "en=https://www.hidaniel.io.vn/en/blog/from-ai-tools-to-a-smart-learning-ecosystem/",
+      "x-default=https://www.hidaniel.io.vn/blog/tu-cong-cu-ai-den-he-sinh-thai-hoc-tap-thong-minh/"
+    ],
+    "jsonld": [
+      "Organization",
+      "WebSite",
+      "BlogPosting",
+      "BreadcrumbList"
+    ],
+    "words": 1180,
+    "lorem": false,
+    "imgsNoAlt": 0,
+    "imgsBroken": 0,
+    "hrefHash": 0,
+    "linkCount": 45,
+    "buttonCount": 1
+  },
+  {
+    "route": "/blog/ung-dung-ai-co-trach-nhiem-trong-giao-duc/",
+    "status": 200,
+    "title": "Ứng dụng AI có trách nhiệm trong giáo dục — Hi Daniel!",
+    "h1": [
+      "Ứng dụng AI có trách nhiệm trong giáo dục"
+    ],
+    "lang": "vi",
+    "canonical": "https://www.hidaniel.io.vn/blog/ung-dung-ai-co-trach-nhiem-trong-giao-duc/",
+    "robots": "index, follow",
+    "description": "Quyền riêng tư của học sinh, độ chính xác của nội dung, sự công bằng và tính minh bạch: năm nguyên tắc thực tế giúp nhà trường và giáo viên dùng AI một cách có trách nhiệm.",
+    "hreflang": [
+      "vi=https://www.hidaniel.io.vn/blog/ung-dung-ai-co-trach-nhiem-trong-giao-duc/",
+      "en=https://www.hidaniel.io.vn/en/blog/responsible-ai-in-education/",
+      "x-default=https://www.hidaniel.io.vn/blog/ung-dung-ai-co-trach-nhiem-trong-giao-duc/"
+    ],
+    "jsonld": [
+      "Organization",
+      "WebSite",
+      "BlogPosting",
+      "BreadcrumbList"
+    ],
+    "words": 1273,
+    "lorem": false,
+    "imgsNoAlt": 0,
+    "imgsBroken": 0,
+    "hrefHash": 0,
+    "linkCount": 47,
+    "buttonCount": 1
+  },
+  {
+    "route": "/blog/vai-tro-cua-giao-vien-trong-ky-nguyen-ai/",
+    "status": 200,
+    "title": "Vai trò của giáo viên trong kỷ nguyên trí tuệ nhân tạo — Hi Daniel!",
+    "h1": [
+      "Vai trò của giáo viên trong kỷ nguyên trí tuệ nhân tạo"
+    ],
+    "lang": "vi",
+    "canonical": "https://www.hidaniel.io.vn/blog/vai-tro-cua-giao-vien-trong-ky-nguyen-ai/",
+    "robots": "index, follow",
+    "description": "Khi AI có thể giải thích kiến thức và soạn câu hỏi, giáo viên còn giữ vai trò gì? Câu trả lời: những vai trò quan trọng nhất của người thầy chưa bao giờ là truyền đạt thông tin đơn thuần.",
+    "hreflang": [
+      "vi=https://www.hidaniel.io.vn/blog/vai-tro-cua-giao-vien-trong-ky-nguyen-ai/",
+      "en=https://www.hidaniel.io.vn/en/blog/the-teachers-role-in-the-age-of-ai/",
+      "x-default=https://www.hidaniel.io.vn/blog/vai-tro-cua-giao-vien-trong-ky-nguyen-ai/"
+    ],
+    "jsonld": [
+      "Organization",
+      "WebSite",
+      "BlogPosting",
+      "BreadcrumbList"
+    ],
+    "words": 1275,
+    "lorem": false,
+    "imgsNoAlt": 0,
+    "imgsBroken": 0,
+    "hrefHash": 0,
+    "linkCount": 46,
+    "buttonCount": 1
+  },
+  {
+    "route": "/blog/xay-dung-moi-truong-hoc-tap-so-hieu-qua/",
+    "status": 200,
+    "title": "Xây dựng môi trường học tập số hiệu quả — Hi Daniel!",
+    "h1": [
+      "Xây dựng môi trường học tập số hiệu quả"
+    ],
+    "lang": "vi",
+    "canonical": "https://www.hidaniel.io.vn/blog/xay-dung-moi-truong-hoc-tap-so-hieu-qua/",
+    "robots": "index, follow",
+    "description": "Một môi trường học tập số hiệu quả không chỉ là nơi để tài liệu. Đó là nơi người học biết phải làm gì tiếp theo, được phản hồi kịp thời và cảm thấy mình thuộc về một cộng đồng.",
+    "hreflang": [
+      "vi=https://www.hidaniel.io.vn/blog/xay-dung-moi-truong-hoc-tap-so-hieu-qua/",
+      "en=https://www.hidaniel.io.vn/en/blog/building-an-effective-digital-learning-environment/",
+      "x-default=https://www.hidaniel.io.vn/blog/xay-dung-moi-truong-hoc-tap-so-hieu-qua/"
+    ],
+    "jsonld": [
+      "Organization",
+      "WebSite",
+      "BlogPosting",
+      "BreadcrumbList"
+    ],
+    "words": 1191,
+    "lorem": false,
+    "imgsNoAlt": 0,
+    "imgsBroken": 0,
+    "hrefHash": 0,
+    "linkCount": 48,
+    "buttonCount": 1
+  },
+  {
+    "route": "/careers/",
+    "status": 200,
+    "title": "Tuyển dụng — Hi Daniel!",
+    "h1": [
+      "Cùng làm cho việc học bừng sáng."
+    ],
+    "lang": "vi",
+    "canonical": "https://www.hidaniel.io.vn/careers/",
+    "robots": "index, follow",
+    "description": "Văn hóa phát triển sản phẩm, định hướng công nghệ và cơ hội đóng góp cho công nghệ giáo dục tại Hi Daniel!. Hiện chưa có vị trí tuyển dụng được công bố.",
+    "hreflang": [
+      "vi=https://www.hidaniel.io.vn/careers/",
+      "en=https://www.hidaniel.io.vn/en/careers/",
+      "x-default=https://www.hidaniel.io.vn/careers/"
+    ],
+    "jsonld": [
+      "Organization",
+      "WebSite",
+      "WebPage",
+      "BreadcrumbList"
+    ],
+    "words": 324,
+    "lorem": false,
+    "imgsNoAlt": 0,
+    "imgsBroken": 0,
+    "hrefHash": 0,
+    "linkCount": 33,
+    "buttonCount": 1
+  },
+  {
+    "route": "/contact/",
+    "status": 200,
+    "title": "Liên hệ — Hi Daniel!",
+    "h1": [
+      "Chúng tôi luôn sẵn lòng lắng nghe."
+    ],
+    "lang": "vi",
+    "canonical": "https://www.hidaniel.io.vn/contact/",
+    "robots": "index, follow",
+    "description": "Liên hệ Hi Daniel! để được tư vấn giải pháp, tìm hiểu sản phẩm, đề nghị trình diễn, hợp tác, hỗ trợ kỹ thuật hoặc gửi phản hồi.",
+    "hreflang": [
+      "vi=https://www.hidaniel.io.vn/contact/",
+      "en=https://www.hidaniel.io.vn/en/contact/",
+      "x-default=https://www.hidaniel.io.vn/contact/"
+    ],
+    "jsonld": [
+      "Organization",
+      "WebSite",
+      "WebPage",
+      "BreadcrumbList"
+    ],
+    "words": 415,
+    "lorem": false,
+    "imgsNoAlt": 0,
+    "imgsBroken": 0,
+    "hrefHash": 0,
+    "linkCount": 34,
+    "buttonCount": 1
+  },
+  {
+    "route": "/cookies/",
+    "status": 200,
+    "title": "Chính sách cookie (dự thảo) — Hi Daniel!",
+    "h1": [
+      "Chính sách cookie"
+    ],
+    "lang": "vi",
+    "canonical": "https://www.hidaniel.io.vn/cookies/",
+    "robots": "noindex, follow",
+    "description": "Bản dự thảo chính sách cookie của website Hi Daniel!: website không đặt cookie và không dùng công cụ phân tích hay quảng cáo.",
+    "hreflang": [
+      "vi=https://www.hidaniel.io.vn/cookies/",
+      "en=https://www.hidaniel.io.vn/en/cookies/",
+      "x-default=https://www.hidaniel.io.vn/cookies/"
+    ],
+    "jsonld": [
+      "Organization",
+      "WebSite",
+      "WebPage",
+      "BreadcrumbList"
+    ],
+    "words": 328,
+    "lorem": false,
+    "imgsNoAlt": 0,
+    "imgsBroken": 0,
+    "hrefHash": 0,
+    "linkCount": 37,
+    "buttonCount": 1
+  },
+  {
+    "route": "/demo/",
+    "status": 200,
+    "title": "Beta Demo — Hi Daniel!",
+    "h1": [
+      "Trải nghiệm sớm hệ sinh thái Hi Daniel!."
+    ],
+    "lang": "vi",
+    "canonical": "https://www.hidaniel.io.vn/demo/",
+    "robots": "index, follow",
+    "description": "Beta Demo của Hi Daniel! là gì, ai phù hợp, những trải nghiệm có thể trình diễn, giới hạn của giai đoạn Beta và hướng dẫn cho người đã được cấp quyền.",
+    "hreflang": [
+      "vi=https://www.hidaniel.io.vn/demo/",
+      "en=https://www.hidaniel.io.vn/en/demo/",
+      "x-default=https://www.hidaniel.io.vn/demo/"
+    ],
+    "jsonld": [
+      "Organization",
+      "WebSite",
+      "WebPage",
+      "BreadcrumbList",
+      "FAQPage"
+    ],
+    "words": 678,
+    "lorem": false,
+    "imgsNoAlt": 0,
+    "imgsBroken": 0,
+    "hrefHash": 0,
+    "linkCount": 39,
+    "buttonCount": 6
+  },
+  {
+    "route": "/developers/",
+    "status": 200,
+    "title": "Nhà phát triển — Hi Daniel!",
+    "h1": [
+      "Một hệ sinh thái mở, được xây dựng cẩn trọng."
+    ],
+    "lang": "vi",
+    "canonical": "https://www.hidaniel.io.vn/developers/",
+    "robots": "index, follow",
+    "description": "Định hướng tích hợp, nguyên tắc liên thông, bảo mật và quản lý phiên bản của hệ sinh thái Hi Daniel!. API công khai chưa được phát hành.",
+    "hreflang": [
+      "vi=https://www.hidaniel.io.vn/developers/",
+      "en=https://www.hidaniel.io.vn/en/developers/",
+      "x-default=https://www.hidaniel.io.vn/developers/"
+    ],
+    "jsonld": [
+      "Organization",
+      "WebSite",
+      "WebPage",
+      "BreadcrumbList"
+    ],
+    "words": 306,
+    "lorem": false,
+    "imgsNoAlt": 0,
+    "imgsBroken": 0,
+    "hrefHash": 0,
+    "linkCount": 33,
+    "buttonCount": 1
+  },
+  {
+    "route": "/en/",
+    "status": 200,
+    "title": "Hi Daniel! — The next-generation learning platform",
+    "h1": [
+      "Learning, lit up.Teaching, made light."
+    ],
+    "lang": "en",
+    "canonical": "https://www.hidaniel.io.vn/en/",
+    "robots": "index, follow",
+    "description": "A fresh, smart LMS ecosystem for schools, academies and companies: learning management, live classes, AI course authoring and learning analytics.",
+    "hreflang": [
+      "vi=https://www.hidaniel.io.vn/",
+      "en=https://www.hidaniel.io.vn/en/",
+      "x-default=https://www.hidaniel.io.vn/"
+    ],
+    "jsonld": [
+      "Organization",
+      "WebSite",
+      "WebPage"
+    ],
+    "words": 1549,
+    "lorem": false,
+    "imgsNoAlt": 0,
+    "imgsBroken": 0,
+    "hrefHash": 0,
+    "linkCount": 40,
+    "buttonCount": 7
+  },
+  {
+    "route": "/en/about/",
+    "status": 200,
+    "title": "About Hi Daniel! — Human-centred education technology",
+    "h1": [
+      "Learning should feel like a conversation."
+    ],
+    "lang": "en",
+    "canonical": "https://www.hidaniel.io.vn/en/about/",
+    "robots": "index, follow",
+    "description": "Hi Daniel! is an education technology brand building a learning ecosystem for teachers, learners and training organisations, applying AI responsibly.",
+    "hreflang": [
+      "vi=https://www.hidaniel.io.vn/about/",
+      "en=https://www.hidaniel.io.vn/en/about/",
+      "x-default=https://www.hidaniel.io.vn/about/"
+    ],
+    "jsonld": [
+      "Organization",
+      "WebSite",
+      "WebPage",
+      "BreadcrumbList"
+    ],
+    "words": 503,
+    "lorem": false,
+    "imgsNoAlt": 0,
+    "imgsBroken": 0,
+    "hrefHash": 0,
+    "linkCount": 37,
+    "buttonCount": 1
+  },
+  {
+    "route": "/en/blog/",
+    "status": 200,
+    "title": "Hi Daniel! Blog — Teaching, learning and technology",
+    "h1": [
+      "Stories about teaching, learning and technology."
+    ],
+    "lang": "en",
+    "canonical": "https://www.hidaniel.io.vn/en/blog/",
+    "robots": "index, follow",
+    "description": "Articles on AI in education, digital transformation in teaching and learning, and building the Hi Daniel! ecosystem.",
+    "hreflang": [
+      "vi=https://www.hidaniel.io.vn/blog/",
+      "en=https://www.hidaniel.io.vn/en/blog/",
+      "x-default=https://www.hidaniel.io.vn/blog/"
+    ],
+    "jsonld": [
+      "Organization",
+      "WebSite",
+      "WebPage",
+      "BreadcrumbList",
+      "Blog"
+    ],
+    "words": 530,
+    "lorem": false,
+    "imgsNoAlt": 0,
+    "imgsBroken": 0,
+    "hrefHash": 0,
+    "linkCount": 44,
+    "buttonCount": 5
+  },
+  {
+    "route": "/en/blog/boosting-engagement-in-the-modern-classroom/",
+    "status": 200,
+    "title": "Boosting engagement in the modern classroom — Hi Daniel!",
+    "h1": [
+      "Boosting engagement in the modern classroom"
+    ],
+    "lang": "en",
+    "canonical": "https://www.hidaniel.io.vn/en/blog/boosting-engagement-in-the-modern-classroom/",
+    "robots": "index, follow",
+    "description": "Quick polls, group discussions, surveys and games can make a class livelier. But engagement is only valuable when it helps learners think more deeply.",
+    "hreflang": [
+      "vi=https://www.hidaniel.io.vn/blog/tang-cuong-tuong-tac-trong-lop-hoc-hien-dai/",
+      "en=https://www.hidaniel.io.vn/en/blog/boosting-engagement-in-the-modern-classroom/",
+      "x-default=https://www.hidaniel.io.vn/blog/tang-cuong-tuong-tac-trong-lop-hoc-hien-dai/"
+    ],
+    "jsonld": [
+      "Organization",
+      "WebSite",
+      "BlogPosting",
+      "BreadcrumbList"
+    ],
+    "words": 824,
+    "lorem": false,
+    "imgsNoAlt": 0,
+    "imgsBroken": 0,
+    "hrefHash": 0,
+    "linkCount": 46,
+    "buttonCount": 1
+  },
+  {
+    "route": "/en/blog/building-an-effective-digital-learning-environment/",
+    "status": 200,
+    "title": "Building an effective digital learning environment — Hi Daniel!",
+    "h1": [
+      "Building an effective digital learning environment"
+    ],
+    "lang": "en",
+    "canonical": "https://www.hidaniel.io.vn/en/blog/building-an-effective-digital-learning-environment/",
+    "robots": "index, follow",
+    "description": "An effective digital learning environment is more than a place to store files. It is where learners know what to do next, get timely feedback and feel part of a community.",
+    "hreflang": [
+      "vi=https://www.hidaniel.io.vn/blog/xay-dung-moi-truong-hoc-tap-so-hieu-qua/",
+      "en=https://www.hidaniel.io.vn/en/blog/building-an-effective-digital-learning-environment/",
+      "x-default=https://www.hidaniel.io.vn/blog/xay-dung-moi-truong-hoc-tap-so-hieu-qua/"
+    ],
+    "jsonld": [
+      "Organization",
+      "WebSite",
+      "BlogPosting",
+      "BreadcrumbList"
+    ],
+    "words": 854,
+    "lorem": false,
+    "imgsNoAlt": 0,
+    "imgsBroken": 0,
+    "hrefHash": 0,
+    "linkCount": 48,
+    "buttonCount": 1
+  },
+  {
+    "route": "/en/blog/connecting-materials-teaching-and-assessment/",
+    "status": 200,
+    "title": "Connecting learning materials, teaching and assessment in one ecosystem — Hi Daniel!",
+    "h1": [
+      "Connecting learning materials, teaching and assessment in one ecosystem"
+    ],
+    "lang": "en",
+    "canonical": "https://www.hidaniel.io.vn/en/blog/connecting-materials-teaching-and-assessment/",
+    "robots": "index, follow",
+    "description": "Materials, classroom activities and assessment often live in three different places. Connected, they help teachers adjust their teaching and learners see their path clearly.",
+    "hreflang": [
+      "vi=https://www.hidaniel.io.vn/blog/ket-noi-hoc-lieu-giang-day-va-danh-gia/",
+      "en=https://www.hidaniel.io.vn/en/blog/connecting-materials-teaching-and-assessment/",
+      "x-default=https://www.hidaniel.io.vn/blog/ket-noi-hoc-lieu-giang-day-va-danh-gia/"
+    ],
+    "jsonld": [
+      "Organization",
+      "WebSite",
+      "BlogPosting",
+      "BreadcrumbList"
+    ],
+    "words": 756,
+    "lorem": false,
+    "imgsNoAlt": 0,
+    "imgsBroken": 0,
+    "hrefHash": 0,
+    "linkCount": 44,
+    "buttonCount": 1
+  },
+  {
+    "route": "/en/blog/education-data-and-improving-training-quality/",
+    "status": 200,
+    "title": "Education data and its role in improving training quality — Hi Daniel!",
+    "h1": [
+      "Education data and its role in improving training quality"
+    ],
+    "lang": "en",
+    "canonical": "https://www.hidaniel.io.vn/en/blog/education-data-and-improving-training-quality/",
+    "robots": "index, follow",
+    "description": "Education data is more than an end-of-term transcript. Collected and used well, it helps teachers support students in time and helps schools improve quality.",
+    "hreflang": [
+      "vi=https://www.hidaniel.io.vn/blog/du-lieu-giao-duc-va-vai-tro-trong-cai-thien-chat-luong-dao-tao/",
+      "en=https://www.hidaniel.io.vn/en/blog/education-data-and-improving-training-quality/",
+      "x-default=https://www.hidaniel.io.vn/blog/du-lieu-giao-duc-va-vai-tro-trong-cai-thien-chat-luong-dao-tao/"
+    ],
+    "jsonld": [
+      "Organization",
+      "WebSite",
+      "BlogPosting",
+      "BreadcrumbList"
+    ],
+    "words": 824,
+    "lorem": false,
+    "imgsNoAlt": 0,
+    "imgsBroken": 0,
+    "hrefHash": 0,
+    "linkCount": 45,
+    "buttonCount": 1
+  },
+  {
+    "route": "/en/blog/from-ai-tools-to-a-smart-learning-ecosystem/",
+    "status": 200,
+    "title": "From AI tools to a smart learning ecosystem — Hi Daniel!",
+    "h1": [
+      "From AI tools to a smart learning ecosystem"
+    ],
+    "lang": "en",
+    "canonical": "https://www.hidaniel.io.vn/en/blog/from-ai-tools-to-a-smart-learning-ecosystem/",
+    "robots": "index, follow",
+    "description": "A single AI tool solves one task. An ecosystem connects many. Why connection is what creates lasting value in education.",
+    "hreflang": [
+      "vi=https://www.hidaniel.io.vn/blog/tu-cong-cu-ai-den-he-sinh-thai-hoc-tap-thong-minh/",
+      "en=https://www.hidaniel.io.vn/en/blog/from-ai-tools-to-a-smart-learning-ecosystem/",
+      "x-default=https://www.hidaniel.io.vn/blog/tu-cong-cu-ai-den-he-sinh-thai-hoc-tap-thong-minh/"
+    ],
+    "jsonld": [
+      "Organization",
+      "WebSite",
+      "BlogPosting",
+      "BreadcrumbList"
+    ],
+    "words": 854,
+    "lorem": false,
+    "imgsNoAlt": 0,
+    "imgsBroken": 0,
+    "hrefHash": 0,
+    "linkCount": 45,
+    "buttonCount": 1
+  },
+  {
+    "route": "/en/blog/how-ai-is-changing-teaching-and-learning/",
+    "status": 200,
+    "title": "How is AI changing the way we teach and learn? — Hi Daniel!",
+    "h1": [
+      "How is AI changing the way we teach and learn?"
+    ],
+    "lang": "en",
+    "canonical": "https://www.hidaniel.io.vn/en/blog/how-ai-is-changing-teaching-and-learning/",
+    "robots": "index, follow",
+    "description": "Artificial intelligence has entered the classroom faster than many expected. We look at the changes that are really happening, the ones that are still hopes, and the question every teacher should ask.",
+    "hreflang": [
+      "vi=https://www.hidaniel.io.vn/blog/ai-dang-thay-doi-cach-day-va-hoc/",
+      "en=https://www.hidaniel.io.vn/en/blog/how-ai-is-changing-teaching-and-learning/",
+      "x-default=https://www.hidaniel.io.vn/blog/ai-dang-thay-doi-cach-day-va-hoc/"
+    ],
+    "jsonld": [
+      "Organization",
+      "WebSite",
+      "BlogPosting",
+      "BreadcrumbList"
+    ],
+    "words": 989,
+    "lorem": false,
+    "imgsNoAlt": 0,
+    "imgsBroken": 0,
+    "hrefHash": 0,
+    "linkCount": 46,
+    "buttonCount": 1
+  },
+  {
+    "route": "/en/blog/how-hi-daniel-supports-teachers-with-technology/",
+    "status": 200,
+    "title": "Hi Daniel! and our approach to supporting teachers with technology — Hi Daniel!",
+    "h1": [
+      "Hi Daniel! and our approach to supporting teachers with technology"
+    ],
+    "lang": "en",
+    "canonical": "https://www.hidaniel.io.vn/en/blog/how-hi-daniel-supports-teachers-with-technology/",
+    "robots": "index, follow",
+    "description": "Teachers are the central users in every Hi Daniel! product decision. How we think about removing repetitive work while keeping decisions with the teacher.",
+    "hreflang": [
+      "vi=https://www.hidaniel.io.vn/blog/hi-daniel-va-dinh-huong-ho-tro-giao-vien-bang-cong-nghe/",
+      "en=https://www.hidaniel.io.vn/en/blog/how-hi-daniel-supports-teachers-with-technology/",
+      "x-default=https://www.hidaniel.io.vn/blog/hi-daniel-va-dinh-huong-ho-tro-giao-vien-bang-cong-nghe/"
+    ],
+    "jsonld": [
+      "Organization",
+      "WebSite",
+      "BlogPosting",
+      "BreadcrumbList"
+    ],
+    "words": 748,
+    "lorem": false,
+    "imgsNoAlt": 0,
+    "imgsBroken": 0,
+    "hrefHash": 0,
+    "linkCount": 47,
+    "buttonCount": 1
+  },
+  {
+    "route": "/en/blog/responsible-ai-in-education/",
+    "status": 200,
+    "title": "Using AI responsibly in education — Hi Daniel!",
+    "h1": [
+      "Using AI responsibly in education"
+    ],
+    "lang": "en",
+    "canonical": "https://www.hidaniel.io.vn/en/blog/responsible-ai-in-education/",
+    "robots": "index, follow",
+    "description": "Student privacy, accurate content, fairness and transparency: five practical principles to help schools and teachers use AI responsibly.",
+    "hreflang": [
+      "vi=https://www.hidaniel.io.vn/blog/ung-dung-ai-co-trach-nhiem-trong-giao-duc/",
+      "en=https://www.hidaniel.io.vn/en/blog/responsible-ai-in-education/",
+      "x-default=https://www.hidaniel.io.vn/blog/ung-dung-ai-co-trach-nhiem-trong-giao-duc/"
+    ],
+    "jsonld": [
+      "Organization",
+      "WebSite",
+      "BlogPosting",
+      "BreadcrumbList"
+    ],
+    "words": 867,
+    "lorem": false,
+    "imgsNoAlt": 0,
+    "imgsBroken": 0,
+    "hrefHash": 0,
+    "linkCount": 47,
+    "buttonCount": 1
+  },
+  {
+    "route": "/en/blog/the-teachers-role-in-the-age-of-ai/",
+    "status": 200,
+    "title": "The teacher's role in the age of artificial intelligence — Hi Daniel!",
+    "h1": [
+      "The teacher's role in the age of artificial intelligence"
+    ],
+    "lang": "en",
+    "canonical": "https://www.hidaniel.io.vn/en/blog/the-teachers-role-in-the-age-of-ai/",
+    "robots": "index, follow",
+    "description": "If AI can explain concepts and write questions, what is left for teachers? The answer: the most important roles of a teacher were never just about passing on information.",
+    "hreflang": [
+      "vi=https://www.hidaniel.io.vn/blog/vai-tro-cua-giao-vien-trong-ky-nguyen-ai/",
+      "en=https://www.hidaniel.io.vn/en/blog/the-teachers-role-in-the-age-of-ai/",
+      "x-default=https://www.hidaniel.io.vn/blog/vai-tro-cua-giao-vien-trong-ky-nguyen-ai/"
+    ],
+    "jsonld": [
+      "Organization",
+      "WebSite",
+      "BlogPosting",
+      "BreadcrumbList"
+    ],
+    "words": 885,
+    "lorem": false,
+    "imgsNoAlt": 0,
+    "imgsBroken": 0,
+    "hrefHash": 0,
+    "linkCount": 46,
+    "buttonCount": 1
+  },
+  {
+    "route": "/en/blog/the-vision-behind-the-hi-daniel-ecosystem/",
+    "status": 200,
+    "title": "Introducing the vision behind the Hi Daniel! ecosystem — Hi Daniel!",
+    "h1": [
+      "Introducing the vision behind the Hi Daniel! ecosystem"
+    ],
+    "lang": "en",
+    "canonical": "https://www.hidaniel.io.vn/en/blog/the-vision-behind-the-hi-daniel-ecosystem/",
+    "robots": "index, follow",
+    "description": "Why Hi Daniel! chose to build an ecosystem rather than a single app, what the ecosystem includes, and where we are on that journey.",
+    "hreflang": [
+      "vi=https://www.hidaniel.io.vn/blog/tam-nhin-phat-trien-he-sinh-thai-hi-daniel/",
+      "en=https://www.hidaniel.io.vn/en/blog/the-vision-behind-the-hi-daniel-ecosystem/",
+      "x-default=https://www.hidaniel.io.vn/blog/tam-nhin-phat-trien-he-sinh-thai-hi-daniel/"
+    ],
+    "jsonld": [
+      "Organization",
+      "WebSite",
+      "BlogPosting",
+      "BreadcrumbList"
+    ],
+    "words": 745,
+    "lorem": false,
+    "imgsNoAlt": 0,
+    "imgsBroken": 0,
+    "hrefHash": 0,
+    "linkCount": 45,
+    "buttonCount": 1
+  },
+  {
+    "route": "/en/blog/what-is-the-hi-daniel-beta-demo/",
+    "status": 200,
+    "title": "What is the Beta Demo, and what experiences is Hi Daniel! working towards? — Hi Daniel!",
+    "h1": [
+      "What is the Beta Demo, and what experiences is Hi Daniel! working towards?"
+    ],
+    "lang": "en",
+    "canonical": "https://www.hidaniel.io.vn/en/blog/what-is-the-hi-daniel-beta-demo/",
+    "robots": "index, follow",
+    "description": "What the Hi Daniel! Beta Demo includes, what it does not, and why we chose to release in steps rather than expand straight away.",
+    "hreflang": [
+      "vi=https://www.hidaniel.io.vn/blog/beta-demo-la-gi-va-hi-daniel-huong-toi-trai-nghiem-nao/",
+      "en=https://www.hidaniel.io.vn/en/blog/what-is-the-hi-daniel-beta-demo/",
+      "x-default=https://www.hidaniel.io.vn/blog/beta-demo-la-gi-va-hi-daniel-huong-toi-trai-nghiem-nao/"
+    ],
+    "jsonld": [
+      "Organization",
+      "WebSite",
+      "BlogPosting",
+      "BreadcrumbList"
+    ],
+    "words": 820,
+    "lorem": false,
+    "imgsNoAlt": 0,
+    "imgsBroken": 0,
+    "hrefHash": 0,
+    "linkCount": 47,
+    "buttonCount": 1
+  },
+  {
+    "route": "/en/blog/where-should-school-digital-transformation-start/",
+    "status": 200,
+    "title": "Where should digital transformation in schools start? — Hi Daniel!",
+    "h1": [
+      "Where should digital transformation in schools start?"
+    ],
+    "lang": "en",
+    "canonical": "https://www.hidaniel.io.vn/en/blog/where-should-school-digital-transformation-start/",
+    "robots": "index, follow",
+    "description": "Digital transformation does not start with buying software. Five practical steps to help schools start from goals, people and concrete problems.",
+    "hreflang": [
+      "vi=https://www.hidaniel.io.vn/blog/chuyen-doi-so-trong-truong-hoc-nen-bat-dau-tu-dau/",
+      "en=https://www.hidaniel.io.vn/en/blog/where-should-school-digital-transformation-start/",
+      "x-default=https://www.hidaniel.io.vn/blog/chuyen-doi-so-trong-truong-hoc-nen-bat-dau-tu-dau/"
+    ],
+    "jsonld": [
+      "Organization",
+      "WebSite",
+      "BlogPosting",
+      "BreadcrumbList"
+    ],
+    "words": 910,
+    "lorem": false,
+    "imgsNoAlt": 0,
+    "imgsBroken": 0,
+    "hrefHash": 0,
+    "linkCount": 48,
+    "buttonCount": 1
+  },
+  {
+    "route": "/en/careers/",
+    "status": 200,
+    "title": "Careers — Hi Daniel!",
+    "h1": [
+      "Help make learning light up."
+    ],
+    "lang": "en",
+    "canonical": "https://www.hidaniel.io.vn/en/careers/",
+    "robots": "index, follow",
+    "description": "Product culture, technology direction and the chance to contribute to education technology at Hi Daniel!. No open positions are published at the moment.",
+    "hreflang": [
+      "vi=https://www.hidaniel.io.vn/careers/",
+      "en=https://www.hidaniel.io.vn/en/careers/",
+      "x-default=https://www.hidaniel.io.vn/careers/"
+    ],
+    "jsonld": [
+      "Organization",
+      "WebSite",
+      "WebPage",
+      "BreadcrumbList"
+    ],
+    "words": 236,
+    "lorem": false,
+    "imgsNoAlt": 0,
+    "imgsBroken": 0,
+    "hrefHash": 0,
+    "linkCount": 33,
+    "buttonCount": 1
+  },
+  {
+    "route": "/en/contact/",
+    "status": 200,
+    "title": "Contact — Hi Daniel!",
+    "h1": [
+      "We are always happy to listen."
+    ],
+    "lang": "en",
+    "canonical": "https://www.hidaniel.io.vn/en/contact/",
+    "robots": "index, follow",
+    "description": "Contact Hi Daniel! for solution advice, product questions, demos, partnerships, technical support or feedback.",
+    "hreflang": [
+      "vi=https://www.hidaniel.io.vn/contact/",
+      "en=https://www.hidaniel.io.vn/en/contact/",
+      "x-default=https://www.hidaniel.io.vn/contact/"
+    ],
+    "jsonld": [
+      "Organization",
+      "WebSite",
+      "WebPage",
+      "BreadcrumbList"
+    ],
+    "words": 310,
+    "lorem": false,
+    "imgsNoAlt": 0,
+    "imgsBroken": 0,
+    "hrefHash": 0,
+    "linkCount": 34,
+    "buttonCount": 1
+  },
+  {
+    "route": "/en/cookies/",
+    "status": 200,
+    "title": "Cookie policy (draft) — Hi Daniel!",
+    "h1": [
+      "Cookie policy"
+    ],
+    "lang": "en",
+    "canonical": "https://www.hidaniel.io.vn/en/cookies/",
+    "robots": "noindex, follow",
+    "description": "Draft cookie policy of the Hi Daniel! website: the website sets no cookies and uses no analytics or advertising tools.",
+    "hreflang": [
+      "vi=https://www.hidaniel.io.vn/cookies/",
+      "en=https://www.hidaniel.io.vn/en/cookies/",
+      "x-default=https://www.hidaniel.io.vn/cookies/"
+    ],
+    "jsonld": [
+      "Organization",
+      "WebSite",
+      "WebPage",
+      "BreadcrumbList"
+    ],
+    "words": 243,
+    "lorem": false,
+    "imgsNoAlt": 0,
+    "imgsBroken": 0,
+    "hrefHash": 0,
+    "linkCount": 37,
+    "buttonCount": 1
+  },
+  {
+    "route": "/en/demo/",
+    "status": 200,
+    "title": "The Beta Demo programme — Hi Daniel!",
+    "h1": [
+      "An early look at the Hi Daniel! ecosystem."
+    ],
+    "lang": "en",
+    "canonical": "https://www.hidaniel.io.vn/en/demo/",
+    "robots": "index, follow",
+    "description": "What the Hi Daniel! Beta Demo is, who it suits, what can be demonstrated, the limits of the Beta, and guidance for people who already have access.",
+    "hreflang": [
+      "vi=https://www.hidaniel.io.vn/demo/",
+      "en=https://www.hidaniel.io.vn/en/demo/",
+      "x-default=https://www.hidaniel.io.vn/demo/"
+    ],
+    "jsonld": [
+      "Organization",
+      "WebSite",
+      "WebPage",
+      "BreadcrumbList",
+      "FAQPage"
+    ],
+    "words": 490,
+    "lorem": false,
+    "imgsNoAlt": 0,
+    "imgsBroken": 0,
+    "hrefHash": 0,
+    "linkCount": 39,
+    "buttonCount": 6
+  },
+  {
+    "route": "/en/developers/",
+    "status": 200,
+    "title": "Developers — Hi Daniel!",
+    "h1": [
+      "An open ecosystem, built with care."
+    ],
+    "lang": "en",
+    "canonical": "https://www.hidaniel.io.vn/en/developers/",
+    "robots": "index, follow",
+    "description": "Integration direction, interoperability, security and versioning principles of the Hi Daniel! ecosystem. A public API has not been released.",
+    "hreflang": [
+      "vi=https://www.hidaniel.io.vn/developers/",
+      "en=https://www.hidaniel.io.vn/en/developers/",
+      "x-default=https://www.hidaniel.io.vn/developers/"
+    ],
+    "jsonld": [
+      "Organization",
+      "WebSite",
+      "WebPage",
+      "BreadcrumbList"
+    ],
+    "words": 223,
+    "lorem": false,
+    "imgsNoAlt": 0,
+    "imgsBroken": 0,
+    "hrefHash": 0,
+    "linkCount": 33,
+    "buttonCount": 1
+  },
+  {
+    "route": "/en/help/",
+    "status": 200,
+    "title": "Help Center — Hi Daniel!",
+    "h1": [
+      "How can we help?"
+    ],
+    "lang": "en",
+    "canonical": "https://www.hidaniel.io.vn/en/help/",
+    "robots": "index, follow",
+    "description": "Frequently asked questions about Hi Daniel!: getting started, signing in, password recovery, the Beta Demo, AI, privacy and common fixes.",
+    "hreflang": [
+      "vi=https://www.hidaniel.io.vn/help/",
+      "en=https://www.hidaniel.io.vn/en/help/",
+      "x-default=https://www.hidaniel.io.vn/help/"
+    ],
+    "jsonld": [
+      "Organization",
+      "WebSite",
+      "WebPage",
+      "BreadcrumbList",
+      "FAQPage"
+    ],
+    "words": 378,
+    "lorem": false,
+    "imgsNoAlt": 0,
+    "imgsBroken": 0,
+    "hrefHash": 0,
+    "linkCount": 37,
+    "buttonCount": 36
+  },
+  {
+    "route": "/en/lms/",
+    "status": 200,
+    "title": "Hi Daniel! LMS — Learning management system",
+    "h1": [
+      "Teach, learn and track progress in one place."
+    ],
+    "lang": "en",
+    "canonical": "https://www.hidaniel.io.vn/en/lms/",
+    "robots": "index, follow",
+    "description": "Create courses, manage lessons and learners, set assignments, grade them and follow learning progress with Hi Daniel! LMS.",
+    "hreflang": [
+      "vi=https://www.hidaniel.io.vn/lms/",
+      "en=https://www.hidaniel.io.vn/en/lms/",
+      "x-default=https://www.hidaniel.io.vn/lms/"
+    ],
+    "jsonld": [
+      "Organization",
+      "WebSite",
+      "WebPage"
+    ],
+    "words": 274,
+    "lorem": false,
+    "imgsNoAlt": 0,
+    "imgsBroken": 0,
+    "hrefHash": 0,
+    "linkCount": 32,
+    "buttonCount": 1
+  },
+  {
+    "route": "/en/mobile/",
+    "status": 200,
+    "title": "Hi Daniel! on mobile devices",
+    "h1": [
+      "Learn and teach right in your phone's browser."
+    ],
+    "lang": "en",
+    "canonical": "https://www.hidaniel.io.vn/en/mobile/",
+    "robots": "index, follow",
+    "description": "Use Hi Daniel! in the browser on phones and tablets. There is no app on the App Store or Google Play yet.",
+    "hreflang": [
+      "vi=https://www.hidaniel.io.vn/mobile/",
+      "en=https://www.hidaniel.io.vn/en/mobile/",
+      "x-default=https://www.hidaniel.io.vn/mobile/"
+    ],
+    "jsonld": [
+      "Organization",
+      "WebSite",
+      "WebPage",
+      "BreadcrumbList"
+    ],
+    "words": 198,
+    "lorem": false,
+    "imgsNoAlt": 0,
+    "imgsBroken": 0,
+    "hrefHash": 0,
+    "linkCount": 34,
+    "buttonCount": 1
+  },
+  {
+    "route": "/en/press/",
+    "status": 200,
+    "title": "Press and media — Hi Daniel!",
+    "h1": [
+      "Information about Hi Daniel! for the media."
+    ],
+    "lang": "en",
+    "canonical": "https://www.hidaniel.io.vn/en/press/",
+    "robots": "index, follow",
+    "description": "Overview, brand identity and official logos of Hi Daniel! for journalists and media partners.",
+    "hreflang": [
+      "vi=https://www.hidaniel.io.vn/press/",
+      "en=https://www.hidaniel.io.vn/en/press/",
+      "x-default=https://www.hidaniel.io.vn/press/"
+    ],
+    "jsonld": [
+      "Organization",
+      "WebSite",
+      "WebPage",
+      "BreadcrumbList"
+    ],
+    "words": 259,
+    "lorem": false,
+    "imgsNoAlt": 0,
+    "imgsBroken": 0,
+    "hrefHash": 0,
+    "linkCount": 36,
+    "buttonCount": 1
+  },
+  {
+    "route": "/en/privacy/",
+    "status": 200,
+    "title": "Privacy policy (draft) — Hi Daniel!",
+    "h1": [
+      "Privacy policy"
+    ],
+    "lang": "en",
+    "canonical": "https://www.hidaniel.io.vn/en/privacy/",
+    "robots": "noindex, follow",
+    "description": "Draft privacy policy of the Hi Daniel! website, pending owner and legal review.",
+    "hreflang": [
+      "vi=https://www.hidaniel.io.vn/privacy/",
+      "en=https://www.hidaniel.io.vn/en/privacy/",
+      "x-default=https://www.hidaniel.io.vn/privacy/"
+    ],
+    "jsonld": [
+      "Organization",
+      "WebSite",
+      "WebPage",
+      "BreadcrumbList"
+    ],
+    "words": 649,
+    "lorem": false,
+    "imgsNoAlt": 0,
+    "imgsBroken": 0,
+    "hrefHash": 0,
+    "linkCount": 42,
+    "buttonCount": 1
+  },
+  {
+    "route": "/en/solutions/",
+    "status": 200,
+    "title": "Solutions — Hi Daniel!",
+    "h1": [
+      "One ecosystem, many ways to teach and learn."
+    ],
+    "lang": "en",
+    "canonical": "https://www.hidaniel.io.vn/en/solutions/",
+    "robots": "index, follow",
+    "description": "Hi Daniel! for schools, training centres, companies and independent teachers: courses, assignments, grading, progress tracking and classroom engagement.",
+    "hreflang": [
+      "vi=https://www.hidaniel.io.vn/solutions/",
+      "en=https://www.hidaniel.io.vn/en/solutions/",
+      "x-default=https://www.hidaniel.io.vn/solutions/"
+    ],
+    "jsonld": [
+      "Organization",
+      "WebSite",
+      "WebPage",
+      "BreadcrumbList"
+    ],
+    "words": 287,
+    "lorem": false,
+    "imgsNoAlt": 0,
+    "imgsBroken": 0,
+    "hrefHash": 0,
+    "linkCount": 40,
+    "buttonCount": 1
+  },
+  {
+    "route": "/en/solutions/academies/",
+    "status": 200,
+    "title": "Solutions for training centres — Hi Daniel!",
+    "h1": [
+      "Run your centre leaner. See learners progress clearer."
+    ],
+    "lang": "en",
+    "canonical": "https://www.hidaniel.io.vn/en/solutions/academies/",
+    "robots": "index, follow",
+    "description": "Manage programmes, classes and learners; run online and blended training; follow progress and assess results with Hi Daniel!.",
+    "hreflang": [
+      "vi=https://www.hidaniel.io.vn/solutions/academies/",
+      "en=https://www.hidaniel.io.vn/en/solutions/academies/",
+      "x-default=https://www.hidaniel.io.vn/solutions/academies/"
+    ],
+    "jsonld": [
+      "Organization",
+      "WebSite",
+      "WebPage",
+      "BreadcrumbList",
+      "FAQPage"
+    ],
+    "words": 428,
+    "lorem": false,
+    "imgsNoAlt": 0,
+    "imgsBroken": 0,
+    "hrefHash": 0,
+    "linkCount": 37,
+    "buttonCount": 5
+  },
+  {
+    "route": "/en/solutions/business/",
+    "status": 200,
+    "title": "Training solutions for companies — Hi Daniel!",
+    "h1": [
+      "Continuous internal training that is measurable and human."
+    ],
+    "lang": "en",
+    "canonical": "https://www.hidaniel.io.vn/en/solutions/business/",
+    "robots": "index, follow",
+    "description": "Internal training, onboarding, product and process training, knowledge checks, surveys and engagement during training sessions with Hi Daniel!.",
+    "hreflang": [
+      "vi=https://www.hidaniel.io.vn/solutions/business/",
+      "en=https://www.hidaniel.io.vn/en/solutions/business/",
+      "x-default=https://www.hidaniel.io.vn/solutions/business/"
+    ],
+    "jsonld": [
+      "Organization",
+      "WebSite",
+      "WebPage",
+      "BreadcrumbList",
+      "FAQPage"
+    ],
+    "words": 470,
+    "lorem": false,
+    "imgsNoAlt": 0,
+    "imgsBroken": 0,
+    "hrefHash": 0,
+    "linkCount": 37,
+    "buttonCount": 4
+  },
+  {
+    "route": "/en/solutions/schools/",
+    "status": 200,
+    "title": "Solutions for schools — Hi Daniel!",
+    "h1": [
+      "Digital classrooms, one solid step at a time."
+    ],
+    "lang": "en",
+    "canonical": "https://www.hidaniel.io.vn/en/solutions/schools/",
+    "robots": "index, follow",
+    "description": "Hi Daniel! helps schools run classes, learning materials, assignments and assessment on one platform, follow student progress and go digital step by step.",
+    "hreflang": [
+      "vi=https://www.hidaniel.io.vn/solutions/schools/",
+      "en=https://www.hidaniel.io.vn/en/solutions/schools/",
+      "x-default=https://www.hidaniel.io.vn/solutions/schools/"
+    ],
+    "jsonld": [
+      "Organization",
+      "WebSite",
+      "WebPage",
+      "BreadcrumbList",
+      "FAQPage"
+    ],
+    "words": 676,
+    "lorem": false,
+    "imgsNoAlt": 0,
+    "imgsBroken": 0,
+    "hrefHash": 0,
+    "linkCount": 37,
+    "buttonCount": 6
+  },
+  {
+    "route": "/en/solutions/teachers/",
+    "status": 200,
+    "title": "Solutions for independent teachers and trainers — Hi Daniel!",
+    "h1": [
+      "Focus on teaching. Let Hi Daniel! handle the rest."
+    ],
+    "lang": "en",
+    "canonical": "https://www.hidaniel.io.vn/en/solutions/teachers/",
+    "robots": "index, follow",
+    "description": "Build learning materials, design lessons, run classes, grow courses and engage learners with Hi Daniel!.",
+    "hreflang": [
+      "vi=https://www.hidaniel.io.vn/solutions/teachers/",
+      "en=https://www.hidaniel.io.vn/en/solutions/teachers/",
+      "x-default=https://www.hidaniel.io.vn/solutions/teachers/"
+    ],
+    "jsonld": [
+      "Organization",
+      "WebSite",
+      "WebPage",
+      "BreadcrumbList",
+      "FAQPage"
+    ],
+    "words": 360,
+    "lorem": false,
+    "imgsNoAlt": 0,
+    "imgsBroken": 0,
+    "hrefHash": 0,
+    "linkCount": 37,
+    "buttonCount": 4
+  },
+  {
+    "route": "/en/terms/",
+    "status": 200,
+    "title": "Terms of use (draft) — Hi Daniel!",
+    "h1": [
+      "Terms of use"
+    ],
+    "lang": "en",
+    "canonical": "https://www.hidaniel.io.vn/en/terms/",
+    "robots": "noindex, follow",
+    "description": "Draft terms of use for the Hi Daniel! website, pending owner and legal review.",
+    "hreflang": [
+      "vi=https://www.hidaniel.io.vn/terms/",
+      "en=https://www.hidaniel.io.vn/en/terms/",
+      "x-default=https://www.hidaniel.io.vn/terms/"
+    ],
+    "jsonld": [
+      "Organization",
+      "WebSite",
+      "WebPage",
+      "BreadcrumbList"
+    ],
+    "words": 587,
+    "lorem": false,
+    "imgsNoAlt": 0,
+    "imgsBroken": 0,
+    "hrefHash": 0,
+    "linkCount": 42,
+    "buttonCount": 1
+  },
+  {
+    "route": "/en/webinars/",
+    "status": 200,
+    "title": "Webinars and events — Hi Daniel!",
+    "h1": [
+      "Let's talk about the future of teaching and learning."
+    ],
+    "lang": "en",
+    "canonical": "https://www.hidaniel.io.vn/en/webinars/",
+    "robots": "index, follow",
+    "description": "Planned Hi Daniel! webinar topics: AI in education, digital training, AI-assisted materials, classroom engagement and education data.",
+    "hreflang": [
+      "vi=https://www.hidaniel.io.vn/webinars/",
+      "en=https://www.hidaniel.io.vn/en/webinars/",
+      "x-default=https://www.hidaniel.io.vn/webinars/"
+    ],
+    "jsonld": [
+      "Organization",
+      "WebSite",
+      "WebPage",
+      "BreadcrumbList"
+    ],
+    "words": 204,
+    "lorem": false,
+    "imgsNoAlt": 0,
+    "imgsBroken": 0,
+    "hrefHash": 0,
+    "linkCount": 34,
+    "buttonCount": 1
+  },
+  {
+    "route": "/help/",
+    "status": 200,
+    "title": "Trung tâm trợ giúp — Hi Daniel!",
+    "h1": [
+      "Chúng tôi có thể giúp gì cho bạn?"
+    ],
+    "lang": "vi",
+    "canonical": "https://www.hidaniel.io.vn/help/",
+    "robots": "index, follow",
+    "description": "Câu hỏi thường gặp về Hi Daniel!: bắt đầu sử dụng, đăng nhập, khôi phục mật khẩu, Beta Demo, AI, quyền riêng tư và khắc phục lỗi thường gặp.",
+    "hreflang": [
+      "vi=https://www.hidaniel.io.vn/help/",
+      "en=https://www.hidaniel.io.vn/en/help/",
+      "x-default=https://www.hidaniel.io.vn/help/"
+    ],
+    "jsonld": [
+      "Organization",
+      "WebSite",
+      "WebPage",
+      "BreadcrumbList",
+      "FAQPage"
+    ],
+    "words": 492,
+    "lorem": false,
+    "imgsNoAlt": 0,
+    "imgsBroken": 0,
+    "hrefHash": 0,
+    "linkCount": 37,
+    "buttonCount": 36
+  },
+  {
+    "route": "/lms/",
+    "status": 200,
+    "title": "Hi Daniel! LMS — Hệ thống quản lý học tập",
+    "h1": [
+      "Dạy, học và theo dõi tiến độ ở cùng một nơi."
+    ],
+    "lang": "vi",
+    "canonical": "https://www.hidaniel.io.vn/lms/",
+    "robots": "index, follow",
+    "description": "Tạo khóa học, quản lý bài học và học viên, giao bài tập, chấm điểm và theo dõi tiến độ học tập trên Hi Daniel! LMS.",
+    "hreflang": [
+      "vi=https://www.hidaniel.io.vn/lms/",
+      "en=https://www.hidaniel.io.vn/en/lms/",
+      "x-default=https://www.hidaniel.io.vn/lms/"
+    ],
+    "jsonld": [
+      "Organization",
+      "WebSite",
+      "WebPage"
+    ],
+    "words": 377,
+    "lorem": false,
+    "imgsNoAlt": 0,
+    "imgsBroken": 0,
+    "hrefHash": 0,
+    "linkCount": 32,
+    "buttonCount": 1
+  },
+  {
+    "route": "/mobile/",
+    "status": 200,
+    "title": "Hi Daniel! trên thiết bị di động",
+    "h1": [
+      "Học và dạy ngay trên trình duyệt điện thoại."
+    ],
+    "lang": "vi",
+    "canonical": "https://www.hidaniel.io.vn/mobile/",
+    "robots": "index, follow",
+    "description": "Dùng Hi Daniel! qua trình duyệt trên điện thoại và máy tính bảng. Hiện chưa có ứng dụng cài đặt trên App Store hay Google Play.",
+    "hreflang": [
+      "vi=https://www.hidaniel.io.vn/mobile/",
+      "en=https://www.hidaniel.io.vn/en/mobile/",
+      "x-default=https://www.hidaniel.io.vn/mobile/"
+    ],
+    "jsonld": [
+      "Organization",
+      "WebSite",
+      "WebPage",
+      "BreadcrumbList"
+    ],
+    "words": 246,
+    "lorem": false,
+    "imgsNoAlt": 0,
+    "imgsBroken": 0,
+    "hrefHash": 0,
+    "linkCount": 34,
+    "buttonCount": 1
+  },
+  {
+    "route": "/press/",
+    "status": 200,
+    "title": "Báo chí và truyền thông — Hi Daniel!",
+    "h1": [
+      "Thông tin về Hi Daniel! dành cho truyền thông."
+    ],
+    "lang": "vi",
+    "canonical": "https://www.hidaniel.io.vn/press/",
+    "robots": "index, follow",
+    "description": "Thông tin tổng quan, nhận diện thương hiệu và logo chính thức của Hi Daniel! dành cho báo chí và đối tác truyền thông.",
+    "hreflang": [
+      "vi=https://www.hidaniel.io.vn/press/",
+      "en=https://www.hidaniel.io.vn/en/press/",
+      "x-default=https://www.hidaniel.io.vn/press/"
+    ],
+    "jsonld": [
+      "Organization",
+      "WebSite",
+      "WebPage",
+      "BreadcrumbList"
+    ],
+    "words": 362,
+    "lorem": false,
+    "imgsNoAlt": 0,
+    "imgsBroken": 0,
+    "hrefHash": 0,
+    "linkCount": 36,
+    "buttonCount": 1
+  },
+  {
+    "route": "/privacy/",
+    "status": 200,
+    "title": "Chính sách bảo mật (dự thảo) — Hi Daniel!",
+    "h1": [
+      "Chính sách bảo mật và quyền riêng tư"
+    ],
+    "lang": "vi",
+    "canonical": "https://www.hidaniel.io.vn/privacy/",
+    "robots": "noindex, follow",
+    "description": "Bản dự thảo chính sách bảo mật và quyền riêng tư của website Hi Daniel!, đang chờ chủ sở hữu và bộ phận pháp lý xem xét.",
+    "hreflang": [
+      "vi=https://www.hidaniel.io.vn/privacy/",
+      "en=https://www.hidaniel.io.vn/en/privacy/",
+      "x-default=https://www.hidaniel.io.vn/privacy/"
+    ],
+    "jsonld": [
+      "Organization",
+      "WebSite",
+      "WebPage",
+      "BreadcrumbList"
+    ],
+    "words": 915,
+    "lorem": false,
+    "imgsNoAlt": 0,
+    "imgsBroken": 0,
+    "hrefHash": 0,
+    "linkCount": 42,
+    "buttonCount": 1
+  },
+  {
+    "route": "/solutions/",
+    "status": 200,
+    "title": "Giải pháp — Hi Daniel!",
+    "h1": [
+      "Một hệ sinh thái, nhiều cách dạy và học."
+    ],
+    "lang": "vi",
+    "canonical": "https://www.hidaniel.io.vn/solutions/",
+    "robots": "index, follow",
+    "description": "Hi Daniel! cho trường học, trung tâm đào tạo, doanh nghiệp và giáo viên độc lập: quản lý khóa học, giao bài, chấm điểm, theo dõi tiến độ và tương tác trong lớp học.",
+    "hreflang": [
+      "vi=https://www.hidaniel.io.vn/solutions/",
+      "en=https://www.hidaniel.io.vn/en/solutions/",
+      "x-default=https://www.hidaniel.io.vn/solutions/"
+    ],
+    "jsonld": [
+      "Organization",
+      "WebSite",
+      "WebPage",
+      "BreadcrumbList"
+    ],
+    "words": 411,
+    "lorem": false,
+    "imgsNoAlt": 0,
+    "imgsBroken": 0,
+    "hrefHash": 0,
+    "linkCount": 40,
+    "buttonCount": 1
+  },
+  {
+    "route": "/solutions/academies/",
+    "status": 200,
+    "title": "Giải pháp cho trung tâm đào tạo — Hi Daniel!",
+    "h1": [
+      "Vận hành trung tâm gọn hơn, học viên tiến bộ rõ hơn."
+    ],
+    "lang": "vi",
+    "canonical": "https://www.hidaniel.io.vn/solutions/academies/",
+    "robots": "index, follow",
+    "description": "Quản lý chương trình, lớp học và học viên; tổ chức đào tạo trực tuyến và kết hợp; theo dõi tiến độ và đánh giá kết quả với Hi Daniel!.",
+    "hreflang": [
+      "vi=https://www.hidaniel.io.vn/solutions/academies/",
+      "en=https://www.hidaniel.io.vn/en/solutions/academies/",
+      "x-default=https://www.hidaniel.io.vn/solutions/academies/"
+    ],
+    "jsonld": [
+      "Organization",
+      "WebSite",
+      "WebPage",
+      "BreadcrumbList",
+      "FAQPage"
+    ],
+    "words": 634,
+    "lorem": false,
+    "imgsNoAlt": 0,
+    "imgsBroken": 0,
+    "hrefHash": 0,
+    "linkCount": 37,
+    "buttonCount": 5
+  },
+  {
+    "route": "/solutions/business/",
+    "status": 200,
+    "title": "Giải pháp đào tạo cho doanh nghiệp — Hi Daniel!",
+    "h1": [
+      "Đào tạo nội bộ liên tục, đo được và gần gũi."
+    ],
+    "lang": "vi",
+    "canonical": "https://www.hidaniel.io.vn/solutions/business/",
+    "robots": "index, follow",
+    "description": "Đào tạo nội bộ, onboarding nhân sự, đào tạo sản phẩm và quy trình, kiểm tra mức độ hiểu biết, khảo sát và tương tác trong các buổi đào tạo với Hi Daniel!.",
+    "hreflang": [
+      "vi=https://www.hidaniel.io.vn/solutions/business/",
+      "en=https://www.hidaniel.io.vn/en/solutions/business/",
+      "x-default=https://www.hidaniel.io.vn/solutions/business/"
+    ],
+    "jsonld": [
+      "Organization",
+      "WebSite",
+      "WebPage",
+      "BreadcrumbList",
+      "FAQPage"
+    ],
+    "words": 691,
+    "lorem": false,
+    "imgsNoAlt": 0,
+    "imgsBroken": 0,
+    "hrefHash": 0,
+    "linkCount": 37,
+    "buttonCount": 4
+  },
+  {
+    "route": "/solutions/schools/",
+    "status": 200,
+    "title": "Giải pháp cho trường học — Hi Daniel!",
+    "h1": [
+      "Chuyển đổi số lớp học, từng bước vững chắc."
+    ],
+    "lang": "vi",
+    "canonical": "https://www.hidaniel.io.vn/solutions/schools/",
+    "robots": "index, follow",
+    "description": "Hi Daniel! giúp trường học tổ chức lớp học, học liệu, bài tập và đánh giá trên một nền tảng, theo dõi tiến độ học sinh và chuyển đổi số từng bước.",
+    "hreflang": [
+      "vi=https://www.hidaniel.io.vn/solutions/schools/",
+      "en=https://www.hidaniel.io.vn/en/solutions/schools/",
+      "x-default=https://www.hidaniel.io.vn/solutions/schools/"
+    ],
+    "jsonld": [
+      "Organization",
+      "WebSite",
+      "WebPage",
+      "BreadcrumbList",
+      "FAQPage"
+    ],
+    "words": 930,
+    "lorem": false,
+    "imgsNoAlt": 0,
+    "imgsBroken": 0,
+    "hrefHash": 0,
+    "linkCount": 37,
+    "buttonCount": 6
+  },
+  {
+    "route": "/solutions/teachers/",
+    "status": 200,
+    "title": "Giải pháp cho giáo viên và giảng viên độc lập — Hi Daniel!",
+    "h1": [
+      "Tập trung vào việc dạy. Phần còn lại để Hi Daniel! lo."
+    ],
+    "lang": "vi",
+    "canonical": "https://www.hidaniel.io.vn/solutions/teachers/",
+    "robots": "index, follow",
+    "description": "Xây dựng học liệu, thiết kế bài giảng, tổ chức lớp học, phát triển khóa học và tăng tương tác người học với Hi Daniel!.",
+    "hreflang": [
+      "vi=https://www.hidaniel.io.vn/solutions/teachers/",
+      "en=https://www.hidaniel.io.vn/en/solutions/teachers/",
+      "x-default=https://www.hidaniel.io.vn/solutions/teachers/"
+    ],
+    "jsonld": [
+      "Organization",
+      "WebSite",
+      "WebPage",
+      "BreadcrumbList",
+      "FAQPage"
+    ],
+    "words": 507,
+    "lorem": false,
+    "imgsNoAlt": 0,
+    "imgsBroken": 0,
+    "hrefHash": 0,
+    "linkCount": 37,
+    "buttonCount": 4
+  },
+  {
+    "route": "/terms/",
+    "status": 200,
+    "title": "Điều khoản sử dụng (dự thảo) — Hi Daniel!",
+    "h1": [
+      "Điều khoản sử dụng"
+    ],
+    "lang": "vi",
+    "canonical": "https://www.hidaniel.io.vn/terms/",
+    "robots": "noindex, follow",
+    "description": "Bản dự thảo điều khoản sử dụng website Hi Daniel!, đang chờ chủ sở hữu và bộ phận pháp lý xem xét.",
+    "hreflang": [
+      "vi=https://www.hidaniel.io.vn/terms/",
+      "en=https://www.hidaniel.io.vn/en/terms/",
+      "x-default=https://www.hidaniel.io.vn/terms/"
+    ],
+    "jsonld": [
+      "Organization",
+      "WebSite",
+      "WebPage",
+      "BreadcrumbList"
+    ],
+    "words": 790,
+    "lorem": false,
+    "imgsNoAlt": 0,
+    "imgsBroken": 0,
+    "hrefHash": 0,
+    "linkCount": 42,
+    "buttonCount": 1
+  },
+  {
+    "route": "/webinars/",
+    "status": 200,
+    "title": "Webinar và sự kiện — Hi Daniel!",
+    "h1": [
+      "Cùng trò chuyện về tương lai của việc dạy và học."
+    ],
+    "lang": "vi",
+    "canonical": "https://www.hidaniel.io.vn/webinars/",
+    "robots": "index, follow",
+    "description": "Các chủ đề webinar Hi Daniel! dự kiến tổ chức: AI trong giáo dục, chuyển đổi số đào tạo, thiết kế học liệu, tương tác lớp học và dữ liệu giáo dục.",
+    "hreflang": [
+      "vi=https://www.hidaniel.io.vn/webinars/",
+      "en=https://www.hidaniel.io.vn/en/webinars/",
+      "x-default=https://www.hidaniel.io.vn/webinars/"
+    ],
+    "jsonld": [
+      "Organization",
+      "WebSite",
+      "WebPage",
+      "BreadcrumbList"
+    ],
+    "words": 290,
+    "lorem": false,
+    "imgsNoAlt": 0,
+    "imgsBroken": 0,
+    "hrefHash": 0,
+    "linkCount": 34,
+    "buttonCount": 1
+  }
+]

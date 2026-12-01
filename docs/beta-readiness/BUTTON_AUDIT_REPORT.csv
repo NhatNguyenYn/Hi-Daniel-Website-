@@ -1,0 +1,143 @@
+phase,page,area,tag,text,result,note,occurrences
+before,/,main,button,Quản lý học tập trọn góiHi Daniel! LMS,PASS,,1
+before,/,main,button,Lớp học trực tuyến sống độngHi Daniel! Live,PASS,,1
+before,/,main,button,Soạn bài cùng trợ lý AIHi Daniel! Studio,PASS,,1
+before,/,main,button,Phân tích dữ liệu học tậpHi Daniel! Insights,PASS,,1
+before,/,main,button,Theo tháng,PASS,,1
+before,/,main,button,Theo năm,PASS,,1
+before,/en/,main,button,All-in-one learning managementHi Daniel! LMS,PASS,,1
+before,/en/,main,button,Live classes that feel aliveHi Daniel! Live,PASS,,1
+before,/en/,main,button,Author lessons with AIHi Daniel! Studio,PASS,,1
+before,/en/,main,button,Learning analyticsHi Daniel! Insights,PASS,,1
+before,/en/,main,button,Monthly,PASS,,1
+before,/en/,main,button,Yearly,PASS,,1
+after,/blog/,main,button,Tất cả,PASS,,1
+after,/blog/,main,button,AI trong giáo dục,PASS,,1
+after,/blog/,main,button,Chuyển đổi số,PASS,,1
+after,/,main,button,Quản lý học tập trọn góiHi Daniel! LMS,PASS,,1
+after,/blog/,main,button,Hệ sinh thái Hi Daniel!,PASS,,1
+after,/,main,button,Lớp học trực tuyến sống độngHi Daniel! Live,PASS,,1
+after,/,main,button,Soạn bài cùng trợ lý AIHi Daniel! Studio,PASS,,1
+after,/,main,button,Phân tích dữ liệu học tậpHi Daniel! Insights,PASS,,1
+after,/,main,button,Theo tháng,PASS,,1
+after,/,main,button,Theo năm,PASS,,1
+after,/demo/,main,summary,Tôi có thể tự đăng ký tham gia Beta không?,PASS,,1
+after,/demo/,main,summary,Tham gia Beta có mất phí không?,PASS,,1
+after,/demo/,main,summary,Khi nào Hi Daniel! phát hành chính thức?,PASS,,1
+after,/demo/,main,summary,Dữ liệu trong giai đoạn Beta có được giữ lại khi phát hành chính thức không?,PASS,,1
+after,/en/,main,button,All-in-one learning managementHi Daniel! LMS,PASS,,1
+after,/demo/,main,summary,Tôi quên mật khẩu tài khoản Beta thì làm sao?,PASS,,1
+after,/en/,main,button,Live classes that feel aliveHi Daniel! Live,PASS,,1
+after,/en/blog/,main,button,All,PASS,,1
+after,/en/,main,button,Author lessons with AIHi Daniel! Studio,PASS,,1
+after,/en/blog/,main,button,AI in education,PASS,,1
+after,/en/,main,button,Learning analyticsHi Daniel! Insights,PASS,,1
+after,/en/blog/,main,button,Digital transformation,PASS,,1
+after,/en/,main,button,Monthly,PASS,,1
+after,/en/blog/,main,button,The Hi Daniel! ecosystem,PASS,,1
+after,/en/,main,button,Yearly,PASS,,1
+after,/en/demo/,main,summary,Can I sign up for the Beta myself?,PASS,,1
+after,/en/demo/,main,summary,Is the Beta free?,PASS,,1
+after,/en/demo/,main,summary,When will Hi Daniel! be officially released?,PASS,,1
+after,/en/demo/,main,summary,Will Beta data be kept after the official release?,PASS,,1
+after,/en/demo/,main,summary,I forgot the password for my Beta account. What now?,PASS,,1
+after,/en/help/,main,button,All topics,PASS,,1
+after,/en/help/,main,button,About Hi Daniel!,PASS,,1
+after,/en/help/,main,button,Getting started,PASS,,1
+after,/en/help/,main,button,Signing in and accounts,PASS,,1
+after,/en/help/,main,button,Beta Demo,PASS,,1
+after,/en/help/,main,button,AI in Hi Daniel!,PASS,,1
+after,/en/help/,main,button,Privacy and security,PASS,,1
+after,/en/help/,main,button,Fixing common problems,PASS,,1
+after,/en/help/,main,button,Technical support,PASS,,1
+after,/en/help/,main,summary,What is Hi Daniel!?,PASS,,1
+after,/en/help/,main,summary,Which products can be used today?,PASS,,1
+after,/en/help/,main,summary,How are Hi Daniel! LMS and Dan Platform different?,PASS,,1
+after,/en/help/,main,summary,How do I get a Hi Daniel! account?,PASS,,1
+after,/en/solutions/academies/,main,summary,Can centres collect tuition online through Hi Daniel!?,PASS,,1
+after,/en/solutions/business/,main,summary,Can a company run Hi Daniel! on its own infrastructure?,PASS,,1
+after,/en/help/,main,summary,Can I get a 14-day free trial?,PASS,,1
+after,/en/solutions/academies/,main,summary,Are the prices on the website official?,PASS,,1
+after,/en/solutions/business/,main,summary,Does it integrate with HR systems or company accounts?,PASS,,1
+after,/en/help/,main,summary,What device do I need?,PASS,,1
+after,/en/solutions/academies/,main,summary,Can learners create their own accounts?,PASS,,1
+after,/en/solutions/business/,main,summary,Can we use Dan Platform for in-person training sessions?,PASS,,1
+after,/en/help/,main,summary,Where should I start after signing in?,PASS,,1
+after,/en/solutions/academies/,main,summary,Can one teacher run several courses?,PASS,,1
+after,/en/help/,main,summary,Where do I sign in?,PASS,,1
+after,/en/solutions/schools/,main,summary,Can my school use Hi Daniel! right now?,PASS,,1
+after,/en/help/,main,summary,I forgot my password. What should I do?,PASS,,1
+after,/en/solutions/schools/,main,summary,How tech-savvy do teachers need to be?,PASS,,1
+after,/en/help/,main,summary,Does my LMS account also work for Dan Platform?,PASS,,1
+after,/en/solutions/schools/,main,summary,Do students need to install an app?,PASS,,1
+after,/en/help/,main,summary,I can't see my course after signing in.,PASS,,1
+after,/en/solutions/schools/,main,summary,How is student data handled?,PASS,,1
+after,/en/help/,main,summary,What is the Beta Demo?,PASS,,1
+after,/en/solutions/teachers/,main,summary,Do I need to know coding or web design?,PASS,,1
+after,/en/solutions/schools/,main,summary,Does Hi Daniel! replace our existing school management software?,PASS,,1
+after,/en/help/,main,summary,Are the prices on the website official?,PASS,,1
+after,/en/solutions/teachers/,main,summary,Will AI write my lessons for me?,PASS,,1
+after,/en/help/,main,summary,Are the courses on the home page real?,PASS,,1
+after,/en/solutions/teachers/,main,summary,Can my learners study on their phones?,PASS,,1
+after,/en/help/,main,summary,Does Hi Daniel! already have an AI assistant?,PASS,,1
+after,/en/help/,main,summary,Will AI replace teachers?,PASS,,1
+after,/en/help/,main,summary,Is my data used to train AI?,PASS,,1
+after,/en/help/,main,summary,Does the hidaniel.io.vn website collect my data?,PASS,,1
+after,/en/help/,main,summary,Does the website use cookies?,PASS,,1
+after,/help/,main,button,Tất cả chủ đề,PASS,,1
+after,/en/help/,main,summary,How can I keep my account safe?,PASS,,1
+after,/help/,main,button,Giới thiệu Hi Daniel!,PASS,,1
+after,/en/help/,main,summary,A page shows an error or won't load.,PASS,,1
+after,/help/,main,button,Bắt đầu sử dụng,PASS,,1
+after,/en/help/,main,summary,Lesson videos stutter or won't play.,PASS,,1
+after,/help/,main,button,Đăng nhập và tài khoản,PASS,,1
+after,/en/help/,main,summary,I can't submit a file assignment.,PASS,,1
+after,/help/,main,button,Beta Demo,PASS,,1
+after,/en/help/,main,summary,I see a “404 — page not found” page.,PASS,,1
+after,/help/,main,button,AI trong Hi Daniel!,PASS,,1
+after,/en/help/,main,summary,How do I contact technical support?,PASS,,1
+after,/help/,main,button,Quyền riêng tư và bảo mật,PASS,,1
+after,/en/help/,main,summary,What should I include when reporting a bug?,PASS,,1
+after,/help/,main,button,Khắc phục lỗi thường gặp,PASS,,1
+after,/help/,main,button,Hỗ trợ kỹ thuật,PASS,,1
+after,/help/,main,summary,Hi Daniel! là gì?,PASS,,1
+after,/help/,main,summary,Sản phẩm nào đang dùng được?,PASS,,1
+after,/help/,main,summary,Hi Daniel! LMS và Dan Platform khác nhau thế nào?,PASS,,1
+after,/help/,main,summary,Làm sao để có tài khoản Hi Daniel!?,PASS,,1
+after,/help/,main,summary,Tôi có thể dùng thử miễn phí 14 ngày không?,PASS,,1
+after,/help/,main,summary,Tôi cần thiết bị gì để dùng Hi Daniel!?,PASS,,1
+after,/help/,main,summary,Sau khi đăng nhập tôi nên bắt đầu từ đâu?,PASS,,1
+after,/solutions/academies/,main,summary,Trung tâm có thể thu học phí trực tuyến qua Hi Daniel! không?,PASS,,1
+after,/help/,main,summary,Tôi đăng nhập ở đâu?,PASS,,1
+after,/solutions/business/,main,summary,Doanh nghiệp có thể triển khai Hi Daniel! trên hạ tầng riêng không?,PASS,,1
+after,/solutions/academies/,main,summary,Bảng giá trên website có phải giá chính thức không?,PASS,,1
+after,/help/,main,summary,Tôi quên mật khẩu thì làm sao?,PASS,,1
+after,/solutions/business/,main,summary,Có tích hợp với hệ thống nhân sự hoặc tài khoản công ty không?,PASS,,1
+after,/solutions/academies/,main,summary,Học viên có thể tự đăng ký tài khoản không?,PASS,,1
+after,/help/,main,summary,Tài khoản LMS có dùng chung cho Dan Platform không?,PASS,,1
+after,/solutions/schools/,main,summary,Trường tôi có thể dùng Hi Daniel! ngay bây giờ không?,PASS,,1
+after,/solutions/business/,main,summary,Chúng tôi có thể dùng Dan Platform cho các buổi đào tạo trực tiếp không?,PASS,,1
+after,/solutions/academies/,main,summary,Một giáo viên có thể phụ trách nhiều khóa không?,PASS,,1
+after,/help/,main,summary,Tôi không thấy khóa học của mình sau khi đăng nhập?,PASS,,1
+after,/solutions/schools/,main,summary,Giáo viên cần biết công nghệ đến mức nào?,PASS,,1
+after,/help/,main,summary,Beta Demo là gì?,PASS,,1
+after,/solutions/schools/,main,summary,Học sinh có cần cài ứng dụng không?,PASS,,1
+after,/solutions/teachers/,main,summary,Tôi có cần biết lập trình hay thiết kế web không?,PASS,,1
+after,/help/,main,summary,Bảng giá trên website có phải giá chính thức không?,PASS,,1
+after,/solutions/schools/,main,summary,Dữ liệu học sinh được xử lý thế nào?,PASS,,1
+after,/solutions/teachers/,main,summary,AI có tự soạn bài thay tôi không?,PASS,,1
+after,/help/,main,summary,Các khóa học trên trang chủ có thật không?,PASS,,1
+after,/solutions/schools/,main,summary,Hi Daniel! có thay thế phần mềm quản lý trường học hiện có không?,PASS,,1
+after,/solutions/teachers/,main,summary,Học viên của tôi học trên điện thoại được không?,PASS,,1
+after,/help/,main,summary,Hi Daniel! đã có trợ lý AI chưa?,PASS,,1
+after,/help/,main,summary,AI có thay thế giáo viên không?,PASS,,1
+after,/help/,main,summary,Dữ liệu của tôi có được dùng để huấn luyện AI không?,PASS,,1
+after,/help/,main,summary,Website hidaniel.io.vn có thu thập dữ liệu của tôi không?,PASS,,1
+after,/help/,main,summary,Website có dùng cookie không?,PASS,,1
+after,/help/,main,summary,Làm sao để bảo vệ tài khoản của tôi?,PASS,,1
+after,/help/,main,summary,Trang hiển thị lỗi hoặc không tải được?,PASS,,1
+after,/help/,main,summary,Video bài giảng bị giật hoặc không phát?,PASS,,1
+after,/help/,main,summary,Tôi không nộp được bài tập dạng tệp?,PASS,,1
+after,/help/,main,summary,Tôi gặp trang “404 — không tìm thấy trang”?,PASS,,1
+after,/help/,main,summary,Tôi liên hệ hỗ trợ kỹ thuật bằng cách nào?,PASS,,1
+after,/help/,main,summary,Tôi nên gửi những thông tin gì khi báo lỗi?,PASS,,1
