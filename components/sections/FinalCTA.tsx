@@ -45,7 +45,7 @@ export default function FinalCTA({ t, locale }: { t: Dictionary; locale: Locale 
     <section ref={root} className="relative bg-paper">
       <div
         data-cta-panel
-        className="relative overflow-hidden bg-[linear-gradient(135deg,#ff6a13_0%,#ff8236_45%,#ffbf2e_100%)] py-32 text-white sm:py-44"
+        className="relative overflow-hidden [background:var(--hd-gradient-cta)] py-32 text-white sm:py-44"
       >
         <div className="pointer-events-none absolute inset-0">
           <div className="absolute top-1/2 -right-[10%] -translate-y-1/2 opacity-20 will-change-transform" data-cta-mark>
@@ -60,13 +60,13 @@ export default function FinalCTA({ t, locale }: { t: Dictionary; locale: Locale 
             {t.cta.subtitle}
           </p>
           <div data-reveal className="mt-10 flex flex-col gap-3 sm:flex-row">
-            <SmartLink href={resolveHref("lms:/register", locale)} className="btn group bg-navy-900 text-white shadow-[0_15px_40px_-12px_rgb(10_26_71/.7)] hover:-translate-y-0.5 hover:bg-navy-800">
+            <SmartLink href={resolveHref(t.cta.primaryHref, locale)} className="btn group bg-navy-900 text-white shadow-[0_15px_40px_-12px_rgb(10_26_71/.7)] hover:-translate-y-0.5 hover:bg-navy-800">
               {t.cta.primary}
               <ArrowRight size={18} className="transition-transform group-hover:translate-x-1" />
             </SmartLink>
-            <a href="#" className="btn-ghost-dark !bg-white/15 hover:!bg-white/25">
+            <SmartLink href={t.cta.secondaryHref} className="btn-ghost-dark !bg-white/15 hover:!bg-white/25">
               <Calendar size={17} /> {t.cta.secondary}
-            </a>
+            </SmartLink>
           </div>
         </div>
       </div>

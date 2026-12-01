@@ -8,6 +8,11 @@
 # CHANGED 2026-11-28 (SEO patch, not yet pushed): Sitemap URL switched
 # from apex https://hidaniel.io.vn/sitemap.xml to the canonical host
 # https://www.hidaniel.io.vn/sitemap.xml (apex 308-redirects to www).
+# CHANGED 2026-12-01 (beta readiness): sitemap.xml is now generated at build
+# time by app/sitemap.ts (all published VI/EN pages + blog posts). Legal
+# drafts (/terms/, /privacy/, /cookies/) carry <meta name="robots"
+# content="noindex"> and are not in the sitemap; they are deliberately NOT
+# disallowed here, so crawlers can read that noindex.
 
 User-agent: *
 Allow: /

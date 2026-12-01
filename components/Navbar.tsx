@@ -81,7 +81,8 @@ export default function Navbar({ t, locale, onLanding = true, alternates = local
   const other: Locale = locale === "vi" ? "en" : "vi";
   const hrefOf = (href: string) => (href.startsWith("#") && !onLanding ? localePath[locale] + href : resolveHref(href, locale));
   const loginHref = resolveHref("lms:/login", locale);
-  const registerHref = resolveHref("lms:/register", locale);
+  // Public sign-up is not approved: the header CTA leads to the contact page.
+  const ctaHref = resolveHref(t.nav.ctaHref, locale);
   const danHref = danLoginHref;
 
   return (
@@ -123,7 +124,7 @@ export default function Navbar({ t, locale, onLanding = true, alternates = local
               <SmartLink href={loginHref} className="hidden px-3 text-[14.5px] font-medium whitespace-nowrap text-navy-900/80 hover:text-navy-900 md:inline">
                 {t.nav.login}
               </SmartLink>
-              <SmartLink href={registerHref} className="btn-primary hidden !px-5 !py-2.5 !text-sm whitespace-nowrap sm:inline-flex">
+              <SmartLink href={ctaHref} className="btn-primary hidden !px-5 !py-2.5 !text-sm whitespace-nowrap sm:inline-flex">
                 {t.nav.cta}
               </SmartLink>
               {danHref && (
@@ -168,7 +169,7 @@ export default function Navbar({ t, locale, onLanding = true, alternates = local
               </li>
             ))}
             <li data-mobile-link className="pt-6">
-              <SmartLink href={registerHref} className="btn-primary w-full">
+              <SmartLink href={ctaHref} className="btn-primary w-full">
                 {t.nav.cta}
               </SmartLink>
             </li>
@@ -186,7 +187,7 @@ export default function Navbar({ t, locale, onLanding = true, alternates = local
               </li>
             )}
             <li data-mobile-link className="pt-2 text-center">
-              <Link href={alternates[other]} className="text-sm font-semibold text-navy-900/60">
+              <Link href={alternates[other]} hrefLang={other} className="text-sm font-semibold text-navy-900/70">
                 {other === "en" ? "Switch to English" : "Chuyển sang Tiếng Việt"}
               </Link>
             </li>
@@ -209,6 +210,8 @@ function LangSwitch({ locale, alternates }: { locale: Locale; alternates: Record
         <Link
           key={l}
           href={alternates[l]}
+          hrefLang={l}
+          aria-label={l === "vi" ? "Tiếng Việt" : "English"}
           aria-current={l === locale ? "true" : undefined}
           className={`relative z-10 w-9 rounded-full py-1.5 text-center uppercase transition-colors ${
             l === locale ? "text-navy-900" : "text-navy-900/45 hover:text-navy-900/80"

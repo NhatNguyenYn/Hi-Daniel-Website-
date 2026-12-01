@@ -1,17 +1,23 @@
 "use client";
 
 import { useRef } from "react";
-import { ArrowRight, BookOpen, Star, Users } from "lucide-react";
+import { ArrowRight, Layers } from "lucide-react";
 import { gsap, useGSAP, DESKTOP, MOTION_OK } from "@/lib/gsap";
 import SplitReveal from "../anim/SplitReveal";
 import { cover } from "../mockups";
 import SmartLink from "../SmartLink";
-import { resolveHref } from "@/lib/lms";
+import { lmsHref } from "@/lib/lms";
+import { lmsProductPath } from "@/content";
 import type { Dictionary, Locale } from "@/content";
 
-/** Horizontal gallery: vertical scroll moves the cards sideways on desktop. */
+/**
+ * Horizontal gallery of SAMPLE courses (illustrations of what a course can look like): no teachers,
+ * learner counts, ratings or prices. Vertical scroll moves the cards sideways on desktop.
+ */
 export default function Courses({ t, locale }: { t: Dictionary; locale: Locale }) {
   const root = useRef<HTMLElement>(null);
+  // The real catalogue when the LMS is public; otherwise the LMS overview page (with an honest label).
+  const catalogue = lmsHref("/courses");
 
   useGSAP(
     () => {
@@ -67,8 +73,8 @@ export default function Courses({ t, locale }: { t: Dictionary; locale: Locale }
             </span>
             <SplitReveal className="heading-lg mt-5 max-w-[15ch]">{t.courses.title}</SplitReveal>
           </div>
-          <SmartLink data-reveal href={resolveHref("lms:/courses", locale)} className="btn-ghost-dark group shrink-0">
-            {t.courses.viewAll}
+          <SmartLink data-reveal href={catalogue ?? lmsProductPath[locale]} className="btn-ghost-dark group shrink-0">
+            {catalogue ? t.courses.viewAll : t.courses.viewAllFallback}
             <ArrowRight size={18} className="transition-transform group-hover:translate-x-1" />
           </SmartLink>
         </div>
@@ -79,33 +85,20 @@ export default function Courses({ t, locale }: { t: Dictionary; locale: Locale }
               <article
                 key={c.title}
                 data-course
-                className="group w-[300px] shrink-0 overflow-hidden rounded-[26px] bg-[#16255a] ring-1 ring-white/10 transition-colors duration-500 hover:bg-[#1c2d68] sm:w-[360px]"
+                className="group w-[300px] shrink-0 overflow-hidden rounded-[26px] bg-white/[0.06] ring-1 ring-white/10 transition-colors duration-500 hover:bg-white/[0.09] sm:w-[360px]"
               >
                 <div className={`relative h-48 overflow-hidden bg-gradient-to-br ${cover(c.hue)}`}>
                   <div className="absolute -right-10 -bottom-16 h-52 w-52 rounded-full border-[28px] border-white/20 transition-transform duration-700 ease-out-expo group-hover:scale-125" />
                   <div className="absolute top-8 left-24 h-16 w-16 rotate-12 rounded-2xl bg-white/20 transition-transform duration-700 ease-out-expo group-hover:rotate-45" />
                   <span className="absolute top-4 left-4 rounded-full bg-white/90 px-3 py-1 text-xs font-bold text-navy-900">{c.tag}</span>
-                  <span className="absolute bottom-4 left-4 flex items-center gap-1 rounded-full bg-navy-950/60 px-2.5 py-1 text-xs font-bold">
-                    <Star size={12} className="fill-sun-brand text-sun-brand" /> {c.rating}
-                  </span>
+                  <span className="absolute bottom-4 left-4 rounded-full bg-navy-950/70 px-2.5 py-1 text-xs font-bold">{t.courses.sampleLabel}</span>
                 </div>
                 <div className="p-6">
                   <h3 className="text-[20px] leading-snug font-bold">{c.title}</h3>
-                  <p className="mt-1 text-sm text-white/55">{c.teacher}</p>
-                  <div className="mt-5 flex items-center gap-4 text-[13px] text-white/60">
-                    <span className="flex items-center gap-1.5">
-                      <BookOpen size={14} /> {c.lessons} {t.courses.lessons}
-                    </span>
-                    <span className="flex items-center gap-1.5">
-                      <Users size={14} /> {c.students} {t.courses.students}
-                    </span>
-                  </div>
-                  <div className="mt-5 flex items-center justify-between border-t border-white/10 pt-5">
-                    <span className="text-lg font-extrabold">{c.price}</span>
-                    <span className="grid h-10 w-10 place-items-center rounded-full bg-flame-500 transition-transform duration-500 ease-out-expo group-hover:rotate-[-45deg]">
-                      <ArrowRight size={18} />
-                    </span>
-                  </div>
+                  <p className="mt-2 text-sm leading-relaxed text-white/70">{c.summary}</p>
+                  <p className="mt-5 flex items-center gap-1.5 border-t border-white/10 pt-5 text-[13px] text-white/60">
+                    <Layers size={14} aria-hidden /> {t.courses.structure}
+                  </p>
                 </div>
               </article>
             ))}

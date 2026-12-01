@@ -8,6 +8,7 @@ import SmartLink from "./SmartLink";
 import { LogoMark } from "./Logo";
 import { lmsHref } from "@/lib/lms";
 import { dictionaries, lmsProductPath, localePath, type Locale } from "@/content";
+import { localize } from "@/lib/site";
 
 const icons = {
   course: BookOpen,
@@ -27,7 +28,7 @@ const icons = {
 export default function LmsPage({ locale }: { locale: Locale }) {
   const t = dictionaries[locale];
   const p = t.lmsPage;
-  const register = lmsHref("/register");
+  // Public registration is not approved: only sign-in for issued accounts is shown, never "sign up".
   const login = lmsHref("/login");
   const courses = lmsHref("/courses");
   const home = lmsHref("/");
@@ -54,13 +55,9 @@ export default function LmsPage({ locale }: { locale: Locale }) {
             <h1 className="heading-xl mx-auto mt-6 max-w-[16ch] text-navy-900">{p.title}</h1>
             <p className="mx-auto mt-7 max-w-[620px] text-[17px] leading-relaxed text-navy-900/65 sm:text-[19px]">{p.subtitle}</p>
 
-            {register && login && courses ? (
+            {login && courses ? (
               <div className="mt-9 flex flex-col items-center justify-center gap-3 sm:flex-row">
-                <a href={register} className="btn-primary group">
-                  {p.register}
-                  <ArrowRight size={18} className="transition-transform duration-300 group-hover:translate-x-1" />
-                </a>
-                <a href={login} className="btn-ghost">
+                <a href={login} className="btn-primary group">
                   <LogIn size={17} /> {p.login}
                 </a>
                 <a href={courses} className="btn px-4 text-navy-900/75 hover:text-navy-900">
@@ -115,21 +112,21 @@ export default function LmsPage({ locale }: { locale: Locale }) {
           </div>
           <div className="container-x relative">
             <h2 className="heading-lg max-w-[16ch]">{p.ctaTitle}</h2>
-            {register && home ? (
-              <div className="mt-10 flex flex-col gap-3 sm:flex-row">
-                <a href={register} className="btn-primary group">
-                  {p.register}
-                  <ArrowRight size={18} className="transition-transform group-hover:translate-x-1" />
-                </a>
+            <div className="mt-10 flex flex-col gap-3 sm:flex-row">
+              <SmartLink href={localize("/contact/", locale)} className="btn-primary group">
+                {p.contact}
+                <ArrowRight size={18} className="transition-transform group-hover:translate-x-1" />
+              </SmartLink>
+              {home ? (
                 <a href={home} className="btn-ghost-dark">
                   {p.ctaOpen}
                 </a>
-              </div>
-            ) : (
-              <SmartLink href={localePath[locale]} className="btn-ghost-dark mt-10">
-                {p.backHome}
-              </SmartLink>
-            )}
+              ) : (
+                <SmartLink href={localePath[locale]} className="btn-ghost-dark">
+                  {p.backHome}
+                </SmartLink>
+              )}
+            </div>
           </div>
         </section>
       </main>

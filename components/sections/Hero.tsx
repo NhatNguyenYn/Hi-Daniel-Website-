@@ -1,7 +1,7 @@
 "use client";
 
 import { useRef } from "react";
-import { ArrowRight, Play, Sparkles, Trophy, CircleCheck, Bell } from "lucide-react";
+import { ArrowRight, Sparkles, Trophy, CircleCheck, Bell } from "lucide-react";
 import { gsap, SplitText, useGSAP, MOTION_OK } from "@/lib/gsap";
 import { ProductScreen } from "../mockups";
 import SmartLink from "../SmartLink";
@@ -96,17 +96,17 @@ export default function Hero({ t, locale }: { t: Dictionary; locale: Locale }) {
       </div>
 
       <div className="container-x text-center">
-        <a
+        <SmartLink
           data-hero-badge
-          href="#products"
+          href={t.hero.badgeHref}
           className="inline-flex items-center gap-2 rounded-full bg-white/80 py-1.5 pr-4 pl-1.5 text-[13px] font-medium text-navy-900/80 shadow-sm ring-1 ring-navy-900/10 transition hover:ring-flame-500/40"
         >
           <span className="inline-flex items-center gap-1 rounded-full bg-flame-500 px-2.5 py-1 text-xs font-bold text-white">
-            <Sparkles size={12} /> AI
+            <Sparkles size={12} /> {t.hero.badgeTag}
           </span>
           {t.hero.badge}
           <ArrowRight size={14} className="text-flame-500" />
-        </a>
+        </SmartLink>
 
         <h1 data-hero-title data-split className="heading-xl mx-auto mt-8 max-w-[14ch] text-navy-900">
           <span className="block">{t.hero.titleLines[0]}</span>
@@ -118,18 +118,16 @@ export default function Hero({ t, locale }: { t: Dictionary; locale: Locale }) {
         </p>
 
         <div data-hero-fade className="mt-9 flex flex-col items-center justify-center gap-3 sm:flex-row">
-          <SmartLink href={resolveHref("lms:/register", locale)} className="btn-primary group">
+          <SmartLink href={resolveHref(t.hero.primaryHref, locale)} className="btn-primary group">
             {t.hero.primary}
             <ArrowRight size={18} className="transition-transform duration-300 group-hover:translate-x-1" />
           </SmartLink>
-          <a href="#products" className="btn-ghost group">
-            <span className="grid h-6 w-6 place-items-center rounded-full bg-navy-800 text-white transition-transform group-hover:scale-110">
-              <Play size={10} className="fill-white" />
-            </span>
+          <SmartLink href={t.hero.secondaryHref} className="btn-ghost group">
             {t.hero.secondary}
-          </a>
+            <ArrowRight size={18} className="transition-transform duration-300 group-hover:translate-x-1" />
+          </SmartLink>
         </div>
-        <p data-hero-fade className="mt-4 text-[13px] text-navy-900/45">
+        <p data-hero-fade className="mt-4 text-[13px] text-fg-muted">
           {t.hero.note}
         </p>
 

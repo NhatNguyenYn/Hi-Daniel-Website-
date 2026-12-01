@@ -30,8 +30,6 @@ export const metadata: Metadata = {
   // overrides url/title/description/locale for its own page; this root
   // object deliberately sets NO canonical and NO openGraph.url, so a page
   // that forgets its own alternates cannot silently inherit the home URL.
-  // The one exception is /blog/ (placeholder, unchanged in this patch):
-  // it still inherits these home defaults pending the owner's decision.
   openGraph: {
     type: "website",
     locale: "vi_VN",
@@ -66,6 +64,13 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       <head>
         {/* Lets CSS hide animated elements before GSAP runs, without hiding them when JS is off. */}
         <script dangerouslySetInnerHTML={{ __html: "document.documentElement.classList.add('js')" }} />
+        {/* The static export has one root layout (lang="vi"); English pages live under /en/ and switch the
+            document language before first paint, so screen readers and crawlers that run JS see "en". */}
+        <script
+          dangerouslySetInnerHTML={{
+            __html: `if(/^${(process.env.NEXT_PUBLIC_BASE_PATH ?? "").replace(/[/.-]/g, "\\$&")}\\/en(\\/|$)/.test(location.pathname))document.documentElement.lang="en"`,
+          }}
+        />
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(siteJsonLd(vi.meta.description)) }}

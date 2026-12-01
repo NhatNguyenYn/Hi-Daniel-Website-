@@ -32,7 +32,12 @@ Upload toàn bộ thư mục `out/` lên hosting (cPanel, Nginx, Apache, S3…).
 
 | Thư mục | Nội dung |
 | --- | --- |
-| `app/` | Trang `/` (VI), `/en/` (EN), `/lms/` + `/en/lms/` (giới thiệu LMS), `/blog/` (placeholder) |
+| `app/` | Trang `/` (VI), `/en/` (EN), `/lms/`, `/solutions/…`, `/blog/…`, các trang nội dung `app/[page]` (about, contact, help, demo, legal…) — mỗi trang có bản `/en/…` |
+| `content/pages/` | Nội dung các trang giải pháp, doanh nghiệp, tài nguyên, Beta Demo, pháp lý (VI + EN, cùng kiểu `SitePages`) |
+| `content/blog/` | 12 bài viết × 2 ngôn ngữ (cú pháp thân bài: xem `content/blog/types.ts`) |
+| `lib/site.ts` | Danh sách route của các trang nội dung, bản nháp pháp lý (noindex) |
+| `scripts/beta-audit.mjs` | Kiểm thử Playwright toàn bộ bản build tĩnh (link, nút, responsive, console) |
+| `docs/beta-readiness/` | Báo cáo Beta readiness, bằng chứng kiểm thử, ảnh chụp màn hình |
 | `components/sections/` | Từng section của landing page |
 | `components/mockups.tsx` | Mockup giao diện sản phẩm — thay bằng ảnh chụp thật khi có |
 | `components/anim/` | Hiệu ứng chữ chạy lên khi cuộn |

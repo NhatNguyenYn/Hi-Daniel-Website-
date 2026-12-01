@@ -1,0 +1,66 @@
+route,language,type,before,after,title_after,robots_after,in_sitemap
+/,vi,Landing,EXISTS,EXISTS,Hi Daniel! — Nền tảng học tập thế hệ mới,"index, follow",yes
+/404/,vi,System,EXISTS,EXISTS,404: This page could not be found.,noindex,no
+/about/,vi,Content,MISSING,EXISTS,Về Hi Daniel! — Công nghệ giáo dục lấy con người làm trung tâm,"index, follow",yes
+/blog/,vi,Blog index,EXISTS (placeholder),EXISTS,Blog — Hi Daniel!,"index, follow",yes
+/blog/ai-dang-thay-doi-cach-day-va-hoc/,vi,Blog article,MISSING,EXISTS,AI đang thay đổi cách chúng ta dạy và học như thế nào? — Hi Daniel!,"index, follow",yes
+/blog/beta-demo-la-gi-va-hi-daniel-huong-toi-trai-nghiem-nao/,vi,Blog article,MISSING,EXISTS,Beta Demo là gì và Hi Daniel! đang hướng tới những trải nghiệm nào? — Hi Daniel!,"index, follow",yes
+/blog/chuyen-doi-so-trong-truong-hoc-nen-bat-dau-tu-dau/,vi,Blog article,MISSING,EXISTS,Chuyển đổi số trong trường học nên bắt đầu từ đâu? — Hi Daniel!,"index, follow",yes
+/blog/du-lieu-giao-duc-va-vai-tro-trong-cai-thien-chat-luong-dao-tao/,vi,Blog article,MISSING,EXISTS,Dữ liệu giáo dục và vai trò trong cải thiện chất lượng đào tạo — Hi Daniel!,"index, follow",yes
+/blog/hi-daniel-va-dinh-huong-ho-tro-giao-vien-bang-cong-nghe/,vi,Blog article,MISSING,EXISTS,Hi Daniel! và định hướng hỗ trợ giáo viên bằng công nghệ — Hi Daniel!,"index, follow",yes
+/blog/ket-noi-hoc-lieu-giang-day-va-danh-gia/,vi,Blog article,MISSING,EXISTS,"Kết nối học liệu, hoạt động giảng dạy và đánh giá trong một hệ sinh thái — Hi Daniel!","index, follow",yes
+/blog/tam-nhin-phat-trien-he-sinh-thai-hi-daniel/,vi,Blog article,MISSING,EXISTS,Giới thiệu tầm nhìn phát triển hệ sinh thái Hi Daniel! — Hi Daniel!,"index, follow",yes
+/blog/tang-cuong-tuong-tac-trong-lop-hoc-hien-dai/,vi,Blog article,MISSING,EXISTS,Tăng cường tương tác trong lớp học hiện đại — Hi Daniel!,"index, follow",yes
+/blog/tu-cong-cu-ai-den-he-sinh-thai-hoc-tap-thong-minh/,vi,Blog article,MISSING,EXISTS,Từ công cụ AI đến hệ sinh thái học tập thông minh — Hi Daniel!,"index, follow",yes
+/blog/ung-dung-ai-co-trach-nhiem-trong-giao-duc/,vi,Blog article,MISSING,EXISTS,Ứng dụng AI có trách nhiệm trong giáo dục — Hi Daniel!,"index, follow",yes
+/blog/vai-tro-cua-giao-vien-trong-ky-nguyen-ai/,vi,Blog article,MISSING,EXISTS,Vai trò của giáo viên trong kỷ nguyên trí tuệ nhân tạo — Hi Daniel!,"index, follow",yes
+/blog/xay-dung-moi-truong-hoc-tap-so-hieu-qua/,vi,Blog article,MISSING,EXISTS,Xây dựng môi trường học tập số hiệu quả — Hi Daniel!,"index, follow",yes
+/careers/,vi,Content,MISSING,EXISTS,Tuyển dụng — Hi Daniel!,"index, follow",yes
+/contact/,vi,Content,MISSING,EXISTS,Liên hệ — Hi Daniel!,"index, follow",yes
+/cookies/,vi,Legal (draft),MISSING,EXISTS,Chính sách cookie (dự thảo) — Hi Daniel!,"noindex, follow",no
+/demo/,vi,Content,MISSING,EXISTS,Beta Demo — Hi Daniel!,"index, follow",yes
+/developers/,vi,Content,MISSING,EXISTS,Nhà phát triển — Hi Daniel!,"index, follow",yes
+/en/,en,Landing,EXISTS,EXISTS,Hi Daniel! — The next-generation learning platform,"index, follow",yes
+/en/about/,en,Content,MISSING,EXISTS,About Hi Daniel! — Human-centred education technology,"index, follow",yes
+/en/blog/,en,Blog index,MISSING,EXISTS,Blog — Hi Daniel!,"index, follow",yes
+/en/blog/boosting-engagement-in-the-modern-classroom/,en,Blog article,MISSING,EXISTS,Boosting engagement in the modern classroom — Hi Daniel!,"index, follow",yes
+/en/blog/building-an-effective-digital-learning-environment/,en,Blog article,MISSING,EXISTS,Building an effective digital learning environment — Hi Daniel!,"index, follow",yes
+/en/blog/connecting-materials-teaching-and-assessment/,en,Blog article,MISSING,EXISTS,"Connecting learning materials, teaching and assessment in one ecosystem — Hi Daniel!","index, follow",yes
+/en/blog/education-data-and-improving-training-quality/,en,Blog article,MISSING,EXISTS,Education data and its role in improving training quality — Hi Daniel!,"index, follow",yes
+/en/blog/from-ai-tools-to-a-smart-learning-ecosystem/,en,Blog article,MISSING,EXISTS,From AI tools to a smart learning ecosystem — Hi Daniel!,"index, follow",yes
+/en/blog/how-ai-is-changing-teaching-and-learning/,en,Blog article,MISSING,EXISTS,How is AI changing the way we teach and learn? — Hi Daniel!,"index, follow",yes
+/en/blog/how-hi-daniel-supports-teachers-with-technology/,en,Blog article,MISSING,EXISTS,Hi Daniel! and our approach to supporting teachers with technology — Hi Daniel!,"index, follow",yes
+/en/blog/responsible-ai-in-education/,en,Blog article,MISSING,EXISTS,Using AI responsibly in education — Hi Daniel!,"index, follow",yes
+/en/blog/the-teachers-role-in-the-age-of-ai/,en,Blog article,MISSING,EXISTS,The teacher&#x27;s role in the age of artificial intelligence — Hi Daniel!,"index, follow",yes
+/en/blog/the-vision-behind-the-hi-daniel-ecosystem/,en,Blog article,MISSING,EXISTS,Introducing the vision behind the Hi Daniel! ecosystem — Hi Daniel!,"index, follow",yes
+/en/blog/what-is-the-hi-daniel-beta-demo/,en,Blog article,MISSING,EXISTS,"What is the Beta Demo, and what experiences is Hi Daniel! working towards? — Hi Daniel!","index, follow",yes
+/en/blog/where-should-school-digital-transformation-start/,en,Blog article,MISSING,EXISTS,Where should digital transformation in schools start? — Hi Daniel!,"index, follow",yes
+/en/careers/,en,Content,MISSING,EXISTS,Careers — Hi Daniel!,"index, follow",yes
+/en/contact/,en,Content,MISSING,EXISTS,Contact — Hi Daniel!,"index, follow",yes
+/en/cookies/,en,Legal (draft),MISSING,EXISTS,Cookie policy (draft) — Hi Daniel!,"noindex, follow",no
+/en/demo/,en,Content,MISSING,EXISTS,Beta Demo — Hi Daniel!,"index, follow",yes
+/en/developers/,en,Content,MISSING,EXISTS,Developers — Hi Daniel!,"index, follow",yes
+/en/help/,en,Content,MISSING,EXISTS,Help Center — Hi Daniel!,"index, follow",yes
+/en/lms/,en,Product,EXISTS,EXISTS,Hi Daniel! LMS — Learning management system,"index, follow",yes
+/en/mobile/,en,Content,MISSING,EXISTS,Hi Daniel! on mobile devices,"index, follow",yes
+/en/press/,en,Content,MISSING,EXISTS,Press and media — Hi Daniel!,"index, follow",yes
+/en/privacy/,en,Legal (draft),MISSING,EXISTS,Privacy policy (draft) — Hi Daniel!,"noindex, follow",no
+/en/solutions/,en,Solution,MISSING,EXISTS,Solutions — Hi Daniel!,"index, follow",yes
+/en/solutions/academies/,en,Solution,MISSING,EXISTS,Solutions for training centres — Hi Daniel!,"index, follow",yes
+/en/solutions/business/,en,Solution,MISSING,EXISTS,Training solutions for companies — Hi Daniel!,"index, follow",yes
+/en/solutions/schools/,en,Solution,MISSING,EXISTS,Solutions for schools — Hi Daniel!,"index, follow",yes
+/en/solutions/teachers/,en,Solution,MISSING,EXISTS,Solutions for independent teachers and trainers — Hi Daniel!,"index, follow",yes
+/en/terms/,en,Legal (draft),MISSING,EXISTS,Terms of use (draft) — Hi Daniel!,"noindex, follow",no
+/en/webinars/,en,Content,MISSING,EXISTS,Webinars and events — Hi Daniel!,"index, follow",yes
+/help/,vi,Content,MISSING,EXISTS,Trung tâm trợ giúp — Hi Daniel!,"index, follow",yes
+/lms/,vi,Product,EXISTS,EXISTS,Hi Daniel! LMS — Hệ thống quản lý học tập,"index, follow",yes
+/mobile/,vi,Content,MISSING,EXISTS,Hi Daniel! trên thiết bị di động,"index, follow",yes
+/press/,vi,Content,MISSING,EXISTS,Báo chí và truyền thông — Hi Daniel!,"index, follow",yes
+/privacy/,vi,Legal (draft),MISSING,EXISTS,Chính sách bảo mật (dự thảo) — Hi Daniel!,"noindex, follow",no
+/solutions/,vi,Solution,MISSING,EXISTS,Giải pháp — Hi Daniel!,"index, follow",yes
+/solutions/academies/,vi,Solution,MISSING,EXISTS,Giải pháp cho trung tâm đào tạo — Hi Daniel!,"index, follow",yes
+/solutions/business/,vi,Solution,MISSING,EXISTS,Giải pháp đào tạo cho doanh nghiệp — Hi Daniel!,"index, follow",yes
+/solutions/schools/,vi,Solution,MISSING,EXISTS,Giải pháp cho trường học — Hi Daniel!,"index, follow",yes
+/solutions/teachers/,vi,Solution,MISSING,EXISTS,Giải pháp cho giáo viên và giảng viên độc lập — Hi Daniel!,"index, follow",yes
+/terms/,vi,Legal (draft),MISSING,EXISTS,Điều khoản sử dụng (dự thảo) — Hi Daniel!,"noindex, follow",no
+/webinars/,vi,Content,MISSING,EXISTS,Webinar và sự kiện — Hi Daniel!,"index, follow",yes

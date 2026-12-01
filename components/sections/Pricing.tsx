@@ -30,8 +30,10 @@ export default function Pricing({ t, locale }: { t: Dictionary; locale: Locale }
               {[p.monthly, p.yearly].map((label, i) => (
                 <button
                   key={label}
+                  type="button"
+                  aria-pressed={yearly === (i === 1)}
                   onClick={() => setYearly(i === 1)}
-                  className={`relative z-10 w-32 rounded-full py-2.5 text-sm font-semibold transition-colors duration-300 ${
+                  className={`relative z-10 w-32 rounded-full py-2.5 text-sm font-semibold transition-colors duration-300 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus ${
                     yearly === (i === 1) ? "text-white" : "text-navy-900/60"
                   }`}
                 >
@@ -39,7 +41,7 @@ export default function Pricing({ t, locale }: { t: Dictionary; locale: Locale }
                 </button>
               ))}
             </div>
-            <span className="rounded-full bg-mint-brand/15 px-3 py-1 text-xs font-bold text-[#0d9a78]">{p.save}</span>
+            <span className="badge bg-success-soft text-success">{p.save}</span>
           </div>
         </div>
 
@@ -76,8 +78,8 @@ export default function Pricing({ t, locale }: { t: Dictionary; locale: Locale }
                   </span>
                   {numeric && <span className={featured ? "text-white/50" : "text-navy-900/45"}>{p.perMonth}</span>}
                 </div>
-                {/* Plans without a real destination (trial, sales contact) keep "#" for now. */}
-                <SmartLink href={plan.href ? resolveHref(plan.href, locale) : "#"} className={`relative mt-8 w-full ${featured ? "btn-primary" : "btn-ghost !bg-navy-50 hover:!bg-navy-100"}`}>
+                {/* No sign-up, trial or payment during the Beta: every plan leads to solutions or contact. */}
+                <SmartLink href={resolveHref(plan.href, locale)} className={`relative mt-8 w-full ${featured ? "btn-primary" : "btn-ghost !bg-navy-50 hover:!bg-navy-100"}`}>
                   {plan.cta}
                 </SmartLink>
                 <ul className="relative mt-8 flex flex-col gap-3.5">
@@ -98,6 +100,9 @@ export default function Pricing({ t, locale }: { t: Dictionary; locale: Locale }
             );
           })}
         </div>
+        <p data-reveal className="mx-auto mt-12 max-w-[640px] text-center text-caption text-fg-muted">
+          {p.note}
+        </p>
       </div>
     </section>
   );

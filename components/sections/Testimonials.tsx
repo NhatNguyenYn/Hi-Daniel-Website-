@@ -1,4 +1,4 @@
-import { Quote } from "lucide-react";
+import { Lightbulb } from "lucide-react";
 import SplitReveal from "../anim/SplitReveal";
 import type { Dictionary } from "@/content";
 
@@ -11,11 +11,12 @@ const avatar = [
   "from-navy-500 to-navy-800",
 ];
 
+// Roles, not people: "Giáo viên phổ thông" → "GP".
 const initials = (name: string) =>
   name
     .split(" ")
-    .slice(-2)
-    .map((w) => w[0])
+    .slice(0, 2)
+    .map((w) => w[0].toUpperCase())
     .join("");
 
 export default function Testimonials({ t }: { t: Dictionary }) {
@@ -29,6 +30,9 @@ export default function Testimonials({ t }: { t: Dictionary }) {
           {t.testimonials.eyebrow}
         </span>
         <SplitReveal className="heading-lg mx-auto mt-5 max-w-[18ch] text-navy-900">{t.testimonials.title}</SplitReveal>
+        <p data-reveal className="mx-auto mt-5 max-w-[56ch] text-body text-fg-muted">
+          {t.testimonials.note}
+        </p>
       </div>
 
       <div data-reveal className="mask-fade-x mt-16 flex flex-col gap-5">
@@ -44,8 +48,8 @@ export default function Testimonials({ t }: { t: Dictionary }) {
                   key={i}
                   className="flex w-[340px] shrink-0 flex-col rounded-[24px] bg-paper p-6 text-left ring-1 ring-navy-900/5 transition-colors duration-300 hover:bg-flame-50 sm:w-[400px]"
                 >
-                  <Quote size={22} className="text-flame-500" />
-                  <blockquote className="mt-3 flex-1 text-[16px] leading-relaxed font-medium text-navy-900/85">{q.quote}</blockquote>
+                  <Lightbulb size={22} aria-hidden className="text-flame-500" />
+                  <p className="mt-3 flex-1 text-[16px] leading-relaxed font-medium text-navy-900/85">{q.quote}</p>
                   <figcaption className="mt-5 flex items-center gap-3">
                     <span
                       className={`grid h-10 w-10 place-items-center rounded-full bg-gradient-to-br text-sm font-bold text-white ${
@@ -56,7 +60,7 @@ export default function Testimonials({ t }: { t: Dictionary }) {
                     </span>
                     <span>
                       <span className="block text-sm font-bold text-navy-900">{q.name}</span>
-                      <span className="block text-xs text-navy-900/50">{q.role}</span>
+                      <span className="block text-xs text-fg-muted">{q.role}</span>
                     </span>
                   </figcaption>
                 </figure>

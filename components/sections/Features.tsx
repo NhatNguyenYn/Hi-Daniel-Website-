@@ -46,11 +46,15 @@ export default function Features({ t }: { t: Dictionary }) {
                   className="pointer-events-none absolute inset-0 opacity-0 transition-opacity duration-500 group-hover:opacity-100"
                   style={{ background: "radial-gradient(420px circle at var(--x) var(--y), rgb(255 106 19 / .09), transparent 60%)" }}
                 />
-                <span className="grid h-12 w-12 place-items-center rounded-2xl bg-navy-800 text-white transition-transform duration-500 ease-out-expo group-hover:rotate-[-8deg] group-hover:scale-110">
-                  <Icon size={22} />
-                </span>
+                <div className="flex items-start justify-between gap-3">
+                  <span className="grid h-12 w-12 place-items-center rounded-2xl bg-navy-800 text-white transition-transform duration-500 ease-out-expo group-hover:rotate-[-8deg] group-hover:scale-110">
+                    <Icon size={22} />
+                  </span>
+                  {/* Features still in development are labelled, never presented as available. */}
+                  {f.roadmap && <span className="badge relative bg-warning-soft text-warning">{t.features.roadmapLabel}</span>}
+                </div>
                 <h3 className="mt-5 text-[22px] font-bold tracking-tight text-navy-900">{f.title}</h3>
-                <p className="mt-2 max-w-[42ch] text-[15.5px] leading-relaxed text-navy-900/60">{f.text}</p>
+                <p className="mt-2 max-w-[42ch] text-[15.5px] leading-relaxed text-fg-muted">{f.text}</p>
                 <div className="mt-auto pt-8">
                   <Visual kind={f.icon} />
                 </div>

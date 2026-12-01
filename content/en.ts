@@ -12,14 +12,15 @@ const en: Dictionary = {
     links: [
       { label: "Products", href: "#products" },
       { label: "Features", href: "#features" },
+      { label: "Solutions", href: "/en/solutions/" },
       { label: "LMS", href: "/en/lms/" },
-      { label: "Courses", href: "lms:/courses" },
       { label: "Pricing", href: "#pricing" },
-      { label: "Blog", href: "/blog/" },
+      { label: "Blog", href: "/en/blog/" },
     ],
     login: "Log in",
     danLogin: "Log in to Dan Platform",
-    cta: "Sign up free",
+    cta: "Talk to us",
+    ctaHref: "/en/contact/",
     menu: "Menu",
   },
 
@@ -43,13 +44,17 @@ const en: Dictionary = {
   },
 
   hero: {
-    badge: "New · Hi Daniel! 2.0 with an AI teaching assistant",
+    badgeTag: "Beta",
+    badge: "Hi Daniel! is in its Beta Demo phase",
+    badgeHref: "/en/demo/",
     titleLines: ["Learning, lit up.", "Teaching, made light."],
     subtitle:
-      "One platform to build courses, teach live, grade work and follow every learner's progress — fast, fun and ridiculously easy to use.",
-    primary: "Get started free",
-    secondary: "Watch the 2-min demo",
-    note: "No credit card · 14-day free trial",
+      "One ecosystem to build courses, set and grade work and follow every learner's progress — growing into live online classes, AI-assisted authoring and learning analytics.",
+    primary: "Explore solutions",
+    primaryHref: "/en/solutions/",
+    secondary: "About the Beta Demo",
+    secondaryHref: "/en/demo/",
+    note: "Beta Demo phase · Public sign-up is not open yet",
   },
 
   mock: {
@@ -81,28 +86,29 @@ const en: Dictionary = {
 
   stats: {
     items: [
-      { value: 250, suffix: "K+", label: "Learners studying every day" },
-      { value: 1200, suffix: "+", label: "Schools & companies on board" },
-      { value: 98, suffix: "%", label: "Teachers satisfied after a month" },
-      { value: 40, suffix: "%", label: "Less time spent on lesson prep" },
+      // Only figures that can be verified from the product itself (no user, customer or impact numbers).
+      { value: 4, suffix: "", label: "Product lines in the Hi Daniel! ecosystem" },
+      { value: 7, suffix: "", label: "Feature areas in Hi Daniel! LMS (Beta)" },
+      { value: 5, suffix: "", label: "Modules in Dan Platform (Beta)" },
+      { value: 2, suffix: "", label: "Interface languages: Vietnamese and English" },
     ],
-    trustedBy: "Trusted by forward-thinking education teams",
+    trustedBy: "Designed for",
     logos: [
-      "Sao Mai Academy",
-      "EduNova",
-      "Lumos School",
-      "Bright Minds",
-      "Hanoi Tech Hub",
-      "Kite English",
-      "Vinh Quang College",
-      "Orbit Labs",
+      "Schools",
+      "Language centres",
+      "IT training centres",
+      "Skills centres",
+      "Companies",
+      "L&D teams",
+      "Independent teachers",
+      "Training experts",
     ],
   },
 
   products: {
     eyebrow: "The product family",
     title: "One platform. Four superpowers.",
-    subtitle: "Use each product on its own or all together — your data stays in sync.",
+    subtitle: "Hi Daniel! LMS is in Beta; Live, Studio and Insights are in development.",
     items: [
       {
         key: "lms",
@@ -110,7 +116,7 @@ const en: Dictionary = {
         tagline: "All-in-one learning management",
         description:
           "Build courses, organise classes, assign work and follow every learner's progress from one clear dashboard.",
-        points: ["Personalised learning paths", "Automatic gradebook", "iOS & Android apps"],
+        points: ["Courses, lessons and assignments", "Grading and gradebook", "Progress for every learner"],
       },
       {
         key: "live",
@@ -126,7 +132,7 @@ const en: Dictionary = {
         tagline: "Author lessons with AI",
         description:
           "Turn an idea into a complete lesson, slide deck and quiz in minutes with your AI co-author.",
-        points: ["Quiz question generation", "5,000+ templates", "SCORM / PDF export"],
+        points: ["Quiz question suggestions", "Lesson template library", "Export lessons to files"],
       },
       {
         key: "insights",
@@ -142,68 +148,77 @@ const en: Dictionary = {
   },
 
   features: {
+    roadmapLabel: "On the roadmap",
     eyebrow: "Features",
     title: "Everything you need. Not one click more.",
     items: [
       {
         icon: "bot",
-        title: "24/7 AI teaching assistant",
-        text: "Answers questions, suggests practice and summarises lessons for every learner.",
+        title: "AI teaching assistant",
+        text: "Answers questions, suggests practice and summarises lessons for every learner — always under the teacher's review.",
+        roadmap: true,
       },
       {
         icon: "trophy",
-        title: "Gamification",
-        text: "XP, badges, leaderboards and streaks bring learners back every day.",
+        title: "Interactive games",
+        text: "Dan Gamification runs games during sessions; badges and leaderboards in the LMS are in development.",
+        roadmap: false,
       },
       {
         icon: "check",
-        title: "Auto-grading",
-        text: "Multiple choice, fill-in, matching — scored instantly.",
+        title: "Automatic quiz grading",
+        text: "Quizzes are graded on the server as soon as learners submit.",
+        roadmap: false,
       },
       {
         icon: "phone",
         title: "Learn anywhere",
-        text: "Mobile apps with offline downloads.",
+        text: "Works right in the browser on phones, tablets and computers.",
+        roadmap: false,
       },
       {
         icon: "plug",
-        title: "Built-in integrations",
-        text: "Google Workspace, Microsoft 365, Zoom, Zalo and VNPay payments.",
+        title: "Integrations",
+        text: "Connections to popular learning and productivity tools, and single sign-on (SSO).",
+        roadmap: true,
       },
       {
         icon: "shield",
-        title: "Enterprise-grade security",
-        text: "Encryption, granular roles and daily backups.",
+        title: "Clear permissions",
+        text: "Separate spaces for learners, teachers and administrators; a log of important changes.",
+        roadmap: false,
       },
     ],
   },
 
   courses: {
-    eyebrow: "Featured courses",
-    title: "Hundreds of courses, ready when you are.",
-    lessons: "lessons",
-    students: "learners",
+    eyebrow: "Sample courses",
+    title: "Examples of courses you could build.",
+    sampleLabel: "Sample course · illustration",
+    structure: "Video · Reading · Quiz · Assignment",
     items: [
-      { title: "IELTS 7.0+ Bootcamp", teacher: "Daniel Nguyen", lessons: 48, students: "12.4K", rating: 4.9, price: "$49", tag: "English", hue: "flame" },
-      { title: "Python for Beginners", teacher: "Tran Hoang Long", lessons: 36, students: "8.9K", rating: 4.8, price: "$39", tag: "Tech", hue: "sky" },
-      { title: "Hands-on UI/UX Design", teacher: "Le Bao Ngoc", lessons: 30, students: "6.1K", rating: 4.9, price: "$59", tag: "Design", hue: "mint" },
-      { title: "Math Thinking, Grades 6–9", teacher: "Pham Minh Duc", lessons: 64, students: "15.2K", rating: 4.8, price: "$29", tag: "K-12", hue: "sun" },
-      { title: "Digital Marketing 2026", teacher: "Vo Thanh Ha", lessons: 28, students: "4.7K", rating: 4.7, price: "$45", tag: "Business", hue: "violet" },
-      { title: "Conversational Japanese N4", teacher: "Sato Yuki", lessons: 40, students: "3.8K", rating: 4.9, price: "$42", tag: "Languages", hue: "sky" },
+      { title: "IELTS 7.0+ Bootcamp", summary: "Weekly practice across the four skills, with review quizzes and essays for the teacher to grade.", tag: "English", hue: "flame" },
+      { title: "Python for Beginners", summary: "Step-by-step video tutorials and practice work submitted as files.", tag: "Tech", hue: "sky" },
+      { title: "Hands-on UI/UX Design", summary: "Small projects per module, with instructor feedback on every submission.", tag: "Design", hue: "mint" },
+      { title: "Math Thinking, Grades 6–9", summary: "Short lessons, instantly graded practice and a gradebook per student.", tag: "K-12", hue: "sun" },
+      { title: "Digital Marketing 2026", summary: "Real-world cases, curated readings and analysis assignments.", tag: "Business", hue: "violet" },
+      { title: "Conversational Japanese N4", summary: "Vocabulary and sentence patterns by topic, with reinforcement quizzes.", tag: "Languages", hue: "sky" },
     ],
-    viewAll: "Browse all courses",
+    viewAll: "See courses in the LMS",
+    viewAllFallback: "Discover Hi Daniel! LMS",
   },
 
   testimonials: {
-    eyebrow: "Loved by users",
-    title: "Teachers and learners can't stop talking.",
+    eyebrow: "Use cases",
+    title: "Hi Daniel! is built for needs like these.",
+    note: "The scenarios below are illustrative; they are not customer reviews.",
     items: [
-      { quote: "Since switching to Hi Daniel!, I save almost 6 hours of lesson prep every week.", name: "Nguyen Thu Trang", role: "English teacher, Le Quy Don High School" },
-      { quote: "Our learners show up on their own now, thanks to leaderboards and badges.", name: "Hoang Viet", role: "Director, Kite English" },
-      { quote: "So clean and simple that even grandparents can read the progress reports.", name: "Lan Phuong", role: "Parent of a Grade 8 student" },
-      { quote: "Rolled out to 2,000 employees in a single week. The support team is amazing.", name: "Minh Tuan", role: "HR Manager, Orbit Labs" },
-      { quote: "The AI assistant explained the lesson at 11pm — exactly when I needed it.", name: "Bao Anh", role: "IELTS learner" },
-      { quote: "Insights gives our leadership the whole school on a single screen.", name: "Tran Quoc Bao", role: "Vice Principal, Lumos School" },
+      { quote: "Teachers want to spend less time setting and grading work, and more time with their students.", name: "School teacher", role: "Illustrative scenario" },
+      { quote: "A centre needs to follow each learner's progress without compiling spreadsheets by hand.", name: "Centre manager", role: "Illustrative scenario" },
+      { quote: "A company wants new hires to learn processes quickly and to check they have understood.", name: "Training lead", role: "Illustrative scenario" },
+      { quote: "A lecturer wants livelier sessions with surveys, polls and interactive games.", name: "Lecturer", role: "Illustrative scenario" },
+      { quote: "A learner wants to know how far they have come and what to study next.", name: "Learner", role: "Illustrative scenario" },
+      { quote: "A school wants an overview of learning so it can support students in time.", name: "School leader", role: "Illustrative scenario" },
     ],
   },
 
@@ -215,40 +230,45 @@ const en: Dictionary = {
     save: "Save 20%",
     perMonth: "/mo",
     popular: "Most popular",
+    note: "Indicative pricing during the Beta Demo; no online sign-up or payment yet. Official prices and plans are confirmed with each organisation.",
     plans: [
       {
         name: "Starter",
         desc: "For teachers and small classes",
         monthly: "$0",
         yearly: "$0",
-        cta: "Start free",
-        href: "lms:/register",
-        features: ["Up to 50 learners", "3 courses", "Auto-grading", "Mobile apps"],
+        cta: "Explore solutions",
+        href: "/en/solutions/teachers/",
+        features: ["Up to 50 learners", "3 courses", "Automatic quiz grading", "Works in mobile browsers"],
       },
       {
         name: "Pro",
         desc: "For growing academies",
         monthly: "$21",
         yearly: "$17",
-        cta: "Try 14 days free",
-        features: ["Unlimited learners", "Hi Daniel! Live", "AI teaching assistant", "Advanced reports", "Custom domain"],
+        cta: "Talk to us",
+        href: "/en/contact/#consulting",
+        features: ["Unlimited learners", "Hi Daniel! Live (coming soon)", "AI teaching assistant (in development)", "Advanced reports (roadmap)", "Custom domain (by agreement)"],
       },
       {
         name: "Enterprise",
         desc: "For schools and companies",
         monthly: "Custom",
         yearly: "Custom",
-        cta: "Talk to us",
-        features: ["Everything in Pro", "SSO & advanced roles", "Private / on-premise deployment", "24/7 support & 99.9% SLA"],
+        cta: "Contact sales",
+        href: "/en/contact/#consulting",
+        features: ["Everything in Pro", "SSO & advanced roles (roadmap)", "Private deployment (by agreement)", "Priority support, service terms by contract"],
       },
     ],
   },
 
   cta: {
     title: "Ready to say “Hi” to a new way of learning?",
-    subtitle: "Create your first class in under 5 minutes. Free forever for small classes.",
-    primary: "Create a free account",
-    secondary: "Book a demo",
+    subtitle: "Hi Daniel! is in its Beta Demo phase. Tell us what your organisation needs and we will introduce the right solution.",
+    primary: "About the Beta Demo",
+    primaryHref: "/en/demo/",
+    secondary: "Request a demo",
+    secondaryHref: "/en/contact/#demo",
   },
 
   lmsPage: {
@@ -261,10 +281,10 @@ const en: Dictionary = {
     title: "Teach, learn and track progress in one place.",
     subtitle:
       "Hi Daniel! LMS helps teachers build courses, set and grade assignments, while learners follow a clear path and see how far they have come.",
-    register: "Sign up free",
+    contact: "Talk to us",
     login: "Log in",
     courses: "Browse courses",
-    notLive: "Hi Daniel! LMS is not open to the public yet. Sign-in and sign-up buttons will appear here once it is ready.",
+    notLive: "Hi Daniel! LMS is in Beta and not open to the public yet. A sign-in button for issued accounts will appear here once the system has a public address.",
     featuresTitle: "What the LMS does today",
     features: [
       {
@@ -309,7 +329,7 @@ const en: Dictionary = {
       { name: "Teachers", text: "Write assignments, grade, give feedback and follow the gradebook of the courses they run." },
       { name: "Administrators", text: "Manage every course, lesson, learner and access right." },
     ],
-    note: "Vietnamese interface, with English available.",
+    note: "Vietnamese interface, with English available. Public sign-up is not open yet.",
     ctaTitle: "Get started with Hi Daniel! LMS",
     ctaOpen: "Open the LMS",
     backHome: "Back to home",
@@ -317,6 +337,8 @@ const en: Dictionary = {
 
   footer: {
     tagline: "A fresh learning platform for a new generation.",
+    socials: [] as { label: "Facebook" | "YouTube" | "TikTok" | "LinkedIn"; href: string }[],
+    soon: "Coming soon",
     columns: [
       {
         title: "Product",
@@ -325,24 +347,44 @@ const en: Dictionary = {
           { label: "Live" },
           { label: "Studio" },
           { label: "Insights" },
-          { label: "Mobile apps" },
+          { label: "On mobile", href: "/en/mobile/" },
         ],
       },
       {
         title: "Solutions",
-        links: [{ label: "Schools" }, { label: "Academies" }, { label: "Companies" }, { label: "Independent teachers" }],
+        links: [
+          { label: "Schools", href: "/en/solutions/schools/" },
+          { label: "Training centres", href: "/en/solutions/academies/" },
+          { label: "Companies", href: "/en/solutions/business/" },
+          { label: "Independent teachers", href: "/en/solutions/teachers/" },
+          { label: "Beta Demo", href: "/en/demo/" },
+        ],
       },
       {
         title: "Resources",
-        links: [{ label: "Blog", href: "/blog/" }, { label: "Help center" }, { label: "Webinars" }, { label: "API docs" }],
+        links: [
+          { label: "Blog", href: "/en/blog/" },
+          { label: "Help Center", href: "/en/help/" },
+          { label: "Webinars", href: "/en/webinars/" },
+          { label: "Developers", href: "/en/developers/" },
+        ],
       },
       {
         title: "Company",
-        links: [{ label: "About" }, { label: "Careers" }, { label: "Contact" }, { label: "Press" }],
+        links: [
+          { label: "About us", href: "/en/about/" },
+          { label: "Careers", href: "/en/careers/" },
+          { label: "Contact", href: "/en/contact/" },
+          { label: "Press", href: "/en/press/" },
+        ],
       },
     ],
     rights: "© 2026 Hi Daniel! All rights reserved.",
-    legal: ["Terms", "Privacy", "Cookies"],
+    legal: [
+      { label: "Terms", href: "/en/terms/" },
+      { label: "Privacy", href: "/en/privacy/" },
+      { label: "Cookies", href: "/en/cookies/" },
+    ],
   },
 };
 

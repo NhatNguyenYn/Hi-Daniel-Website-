@@ -57,6 +57,10 @@ export function buildPageMetadata(opts: {
   canonicalPath: string;
   viPath: string;
   enPath: string | null;
+  /** Drafts (legal texts pending review) are reachable but not indexed. */
+  noindex?: boolean;
+  /** Blog posts use "article" with their publication date. */
+  article?: { publishedTime: string; modifiedTime?: string; section?: string };
 }): Metadata {
   const url = absoluteUrl(opts.canonicalPath);
   const ogLocale = opts.locale === "vi" ? "vi_VN" : "en_US";
@@ -65,8 +69,16 @@ export function buildPageMetadata(opts: {
     title: opts.title,
     description: opts.description,
     alternates: pageAlternates(opts.canonicalPath, opts.viPath, opts.enPath),
+    ...(opts.noindex ? { robots: { index: false, follow: true } } : {}),
     openGraph: {
-      type: "website",
+      ...(opts.article
+        ? {
+            type: "article" as const,
+            publishedTime: opts.article.publishedTime,
+            modifiedTime: opts.article.modifiedTime ?? opts.article.publishedTime,
+            section: opts.article.section,
+          }
+        : { type: "website" as const }),
       locale: ogLocale,
       alternateLocale: [otherLocale],
       url,
@@ -138,5 +150,64 @@ export function webPageJsonLd(opts: {
     inLanguage: opts.inLanguage,
     isPartOf: { "@id": `${SITE_URL}/#website` },
     about: { "@id": `${SITE_URL}/#organization` },
+  };
+}
+
+/** BreadcrumbList JSON-LD from (name, path) pairs, home first. */
+export function breadcrumbJsonLd(items: { name: string; path: string }[]): Record<string, unknown> {
+  return {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    itemListElement: items.map((it, i) => ({
+      "@type": "ListItem",
+      position: i + 1,
+      name: it.name,
+      item: absoluteUrl(it.path),
+    })),
+  };
+}
+
+/** BlogPosting JSON-LD. The author is the organisation (posts are written by the Hi Daniel! editorial team). */
+export function articleJsonLd(opts: {
+  path: string;
+  headline: string;
+  description: string;
+  datePublished: string;
+  dateModified?: string;
+  inLanguage: Locale;
+  section: string;
+  wordCount: number;
+}): Record<string, unknown> {
+  const url = absoluteUrl(opts.path);
+  return {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    "@id": url,
+    mainEntityOfPage: url,
+    url,
+    headline: opts.headline,
+    description: opts.description,
+    datePublished: opts.datePublished,
+    dateModified: opts.dateModified ?? opts.datePublished,
+    inLanguage: opts.inLanguage,
+    articleSection: opts.section,
+    wordCount: opts.wordCount,
+    image: OG_IMAGE_URL,
+    author: { "@id": `${SITE_URL}/#organization` },
+    publisher: { "@id": `${SITE_URL}/#organization` },
+    isPartOf: { "@id": `${SITE_URL}/#website` },
+  };
+}
+
+/** FAQPage JSON-LD — only for pages whose visible content is that exact list of questions and answers. */
+export function faqJsonLd(items: { q: string; a: string }[]): Record<string, unknown> {
+  return {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    mainEntity: items.map((f) => ({
+      "@type": "Question",
+      name: f.q,
+      acceptedAnswer: { "@type": "Answer", text: f.a },
+    })),
   };
 }

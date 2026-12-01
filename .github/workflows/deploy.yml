@@ -36,6 +36,9 @@ jobs:
           NEXT_PUBLIC_LMS_URL: ${{ vars.LMS_URL }}
           NEXT_PUBLIC_DAN_PLATFORM_LOGIN_URL: ${{ vars.DAN_PLATFORM_LOGIN_URL }}
           NEXT_PUBLIC_DAN_PLATFORM_URL: ${{ vars.DAN_PLATFORM_URL }}
+          # Verified official contact channel for /contact/ (repo Variables). Unset = no channel published.
+          NEXT_PUBLIC_CONTACT_EMAIL: ${{ vars.CONTACT_EMAIL }}
+          NEXT_PUBLIC_CONTACT_PHONE: ${{ vars.CONTACT_PHONE }}
       - run: touch out/.nojekyll
       - uses: actions/upload-pages-artifact@v3
         with:

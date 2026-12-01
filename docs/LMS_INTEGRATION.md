@@ -48,17 +48,27 @@ Phía LMS cần đặt `MAIN_SITE_URL` trỏ ngược về website để hiện 
 | Nút | Đích |
 |---|---|
 | Đăng nhập (header, menu mobile, trang /lms/) | LMS `/login` |
-| Đăng ký miễn phí (header, menu mobile), Bắt đầu miễn phí (hero, gói Starter), Tạo tài khoản miễn phí (CTA cuối trang) | LMS `/register` |
-| Khóa học (menu), Xem tất cả khóa học | LMS `/courses` |
+| Xem khóa học trên LMS (section khóa học mẫu), Xem khóa học (trang /lms/) | LMS `/courses` (khi chưa có LMS công khai: trang `/lms/`, nhãn "Tìm hiểu Hi Daniel! LMS") |
 | Trải nghiệm LMS (trang /lms/) | LMS `/` |
 | LMS (menu), Tìm hiểu thêm (Hi Daniel! LMS), LMS (footer) | Trang `/lms/` của website |
 
-Live, Studio, Insights chưa tồn tại, nên hiện nhãn "Sắp ra mắt" và không có link.
+**Cập nhật 2026-12-01 (Beta readiness):** đăng ký tài khoản công khai **chưa được chủ dự án phê duyệt**, nên website
+không còn nút nào dẫn tới LMS `/register` (đường dẫn vẫn có trong kiểu `LmsPath` nhưng không được dùng):
 
-Các nút chưa có đích thật vẫn trỏ `#`:
-- Dùng thử 14 ngày, Nói chuyện với chúng tôi, Đặt lịch demo;
-- phần lớn link footer và mạng xã hội.
+| Nút cũ | Nút mới → đích |
+|---|---|
+| Đăng ký miễn phí (header, menu mobile) | Liên hệ tư vấn → `/contact/` |
+| Bắt đầu miễn phí (hero) | Khám phá giải pháp → `/solutions/` |
+| Xem demo 2 phút (hero, không có video) | Tìm hiểu Beta Demo → `/demo/` |
+| Bắt đầu miễn phí (gói Starter) | Tìm hiểu giải pháp → `/solutions/teachers/` |
+| Dùng thử 14 ngày (gói Pro, trước là `#`) | Liên hệ tư vấn → `/contact/#consulting` |
+| Nói chuyện với chúng tôi (Enterprise, trước là `#`) | → `/contact/#consulting` |
+| Tạo tài khoản miễn phí (CTA cuối trang) | Tìm hiểu Beta Demo → `/demo/` |
+| Đặt lịch demo (CTA cuối trang, trước là `#`) | Đề nghị trình diễn → `/contact/#demo` |
+| Đăng ký miễn phí (trang /lms/) | Bỏ; CTA cuối trang → Liên hệ tư vấn |
 
-Cách xử lý các nút này chờ chủ dự án quyết định.
+Live, Studio, Insights chưa tồn tại: hiện nhãn "Sắp ra mắt" và không có link (kể cả ở footer).
+Mạng xã hội: ẩn cho đến khi có tài khoản chính thức (`footer.socials` trong `content/*.ts`).
+Không còn link `#` nào trên website.
 
 Thêm một đích LMS mới: trong `content/*.ts` viết `href: "lms:/đường-dẫn"` và thêm đường dẫn đó vào kiểu `LmsPath` trong `lib/lms.ts`.
