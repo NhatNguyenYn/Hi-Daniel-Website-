@@ -51,7 +51,12 @@ export default function Features({ t }: { t: Dictionary }) {
                     <Icon size={22} />
                   </span>
                   {/* Features still in development are labelled, never presented as available. */}
-                  {f.roadmap && <span className="badge relative bg-warning-soft text-warning">{t.features.roadmapLabel}</span>}
+                  {f.roadmap && (
+                    <span className="badge relative shrink-0 bg-warning-soft text-navy-900">
+                      <span aria-hidden className="h-1.5 w-1.5 rounded-full bg-warning" />
+                      {t.features.roadmapLabel}
+                    </span>
+                  )}
                 </div>
                 <h3 className="mt-5 text-[22px] font-bold tracking-tight text-navy-900">{f.title}</h3>
                 <p className="mt-2 max-w-[42ch] text-[15.5px] leading-relaxed text-fg-muted">{f.text}</p>

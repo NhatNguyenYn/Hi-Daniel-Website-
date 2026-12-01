@@ -1,0 +1,13 @@
+page,area,tag,text,result,note
+/,main,button,Quản lý học tập trọn góiHi Daniel! LMS,PASS,
+/,main,button,Lớp học trực tuyến sống độngHi Daniel! Live,PASS,
+/,main,button,Soạn bài cùng trợ lý AIHi Daniel! Studio,PASS,
+/,main,button,Phân tích dữ liệu học tậpHi Daniel! Insights,PASS,
+/,main,button,Theo tháng,PASS,
+/,main,button,Theo năm,PASS,
+/en/,main,button,All-in-one learning managementHi Daniel! LMS,PASS,
+/en/,main,button,Live classes that feel aliveHi Daniel! Live,PASS,
+/en/,main,button,Author lessons with AIHi Daniel! Studio,PASS,
+/en/,main,button,Learning analyticsHi Daniel! Insights,PASS,
+/en/,main,button,Monthly,PASS,
+/en/,main,button,Yearly,PASS,

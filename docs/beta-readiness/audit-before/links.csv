@@ -1,0 +1,168 @@
+page,area,text,href,status,note
+/,header,Hi Daniel!,/,PASS,
+/,header,Sản phẩm,#products,PASS,
+/,header,Tính năng,#features,PASS,
+/,header,LMS,/lms/,PASS,
+/,header,Khóa học,/lms/,PASS,
+/,header,Bảng giá,#pricing,PASS,
+/,header,Blog,/blog/,PASS,
+/,header,vi,/,PASS,
+/,header,en,/en/,PASS,
+/,header,Đăng nhập,/lms/,PASS,
+/,header,Đăng ký miễn phí,/lms/,PASS,
+/,main,AIMới · Hi Daniel! 2.0 với trợ giảng AI,#products,PASS,
+/,main,Bắt đầu miễn phí,/lms/,PASS,
+/,main,Xem demo 2 phút,#products,PASS,
+/,main,Tìm hiểu thêm,/lms/,PASS,
+/,main,Xem tất cả khóa học,/lms/,PASS,
+/,main,Bắt đầu miễn phí,/lms/,PASS,
+/,main,Dùng thử 14 ngày,#,PLACEHOLDER,"href is empty, # or javascript:"
+/,main,Nói chuyện với chúng tôi,#,PLACEHOLDER,"href is empty, # or javascript:"
+/,main,Tạo tài khoản miễn phí,/lms/,PASS,
+/,main,Đặt lịch demo,#,PLACEHOLDER,"href is empty, # or javascript:"
+/,footer,Facebook,#,PLACEHOLDER,"href is empty, # or javascript:"
+/,footer,YouTube,#,PLACEHOLDER,"href is empty, # or javascript:"
+/,footer,TikTok,#,PLACEHOLDER,"href is empty, # or javascript:"
+/,footer,LinkedIn,#,PLACEHOLDER,"href is empty, # or javascript:"
+/,footer,LMS,/lms/,PASS,
+/,footer,Live,#,PLACEHOLDER,"href is empty, # or javascript:"
+/,footer,Studio,#,PLACEHOLDER,"href is empty, # or javascript:"
+/,footer,Insights,#,PLACEHOLDER,"href is empty, # or javascript:"
+/,footer,Ứng dụng di động,#,PLACEHOLDER,"href is empty, # or javascript:"
+/,footer,Trường học,#,PLACEHOLDER,"href is empty, # or javascript:"
+/,footer,Trung tâm,#,PLACEHOLDER,"href is empty, # or javascript:"
+/,footer,Doanh nghiệp,#,PLACEHOLDER,"href is empty, # or javascript:"
+/,footer,Giáo viên tự do,#,PLACEHOLDER,"href is empty, # or javascript:"
+/,footer,Blog,/blog/,PASS,
+/,footer,Trung tâm trợ giúp,#,PLACEHOLDER,"href is empty, # or javascript:"
+/,footer,Webinar,#,PLACEHOLDER,"href is empty, # or javascript:"
+/,footer,Tài liệu API,#,PLACEHOLDER,"href is empty, # or javascript:"
+/,footer,Về chúng tôi,#,PLACEHOLDER,"href is empty, # or javascript:"
+/,footer,Tuyển dụng,#,PLACEHOLDER,"href is empty, # or javascript:"
+/,footer,Liên hệ,#,PLACEHOLDER,"href is empty, # or javascript:"
+/,footer,Báo chí,#,PLACEHOLDER,"href is empty, # or javascript:"
+/,footer,Điều khoản,#,PLACEHOLDER,"href is empty, # or javascript:"
+/,footer,Bảo mật,#,PLACEHOLDER,"href is empty, # or javascript:"
+/,footer,Cookie,#,PLACEHOLDER,"href is empty, # or javascript:"
+/,footer,English,/en/,PASS,
+/blog/,main,← Trang chủ,/,PASS,
+/en/,header,Hi Daniel!,/en/,PASS,
+/en/,header,Products,#products,PASS,
+/en/,header,Features,#features,PASS,
+/en/,header,LMS,/en/lms/,PASS,
+/en/,header,Courses,/en/lms/,PASS,
+/en/,header,Pricing,#pricing,PASS,
+/en/,header,Blog,/blog/,PASS,
+/en/,header,vi,/,PASS,
+/en/,header,en,/en/,PASS,
+/en/,header,Log in,/en/lms/,PASS,
+/en/,header,Sign up free,/en/lms/,PASS,
+/en/,main,AINew · Hi Daniel! 2.0 with an AI teaching assistant,#products,PASS,
+/en/,main,Get started free,/en/lms/,PASS,
+/en/,main,Watch the 2-min demo,#products,PASS,
+/en/,main,Learn more,/en/lms/,PASS,
+/en/,main,Browse all courses,/en/lms/,PASS,
+/en/,main,Start free,/en/lms/,PASS,
+/en/,main,Try 14 days free,#,PLACEHOLDER,"href is empty, # or javascript:"
+/en/,main,Talk to us,#,PLACEHOLDER,"href is empty, # or javascript:"
+/en/,main,Create a free account,/en/lms/,PASS,
+/en/,main,Book a demo,#,PLACEHOLDER,"href is empty, # or javascript:"
+/en/,footer,Facebook,#,PLACEHOLDER,"href is empty, # or javascript:"
+/en/,footer,YouTube,#,PLACEHOLDER,"href is empty, # or javascript:"
+/en/,footer,TikTok,#,PLACEHOLDER,"href is empty, # or javascript:"
+/en/,footer,LinkedIn,#,PLACEHOLDER,"href is empty, # or javascript:"
+/en/,footer,LMS,/en/lms/,PASS,
+/en/,footer,Live,#,PLACEHOLDER,"href is empty, # or javascript:"
+/en/,footer,Studio,#,PLACEHOLDER,"href is empty, # or javascript:"
+/en/,footer,Insights,#,PLACEHOLDER,"href is empty, # or javascript:"
+/en/,footer,Mobile apps,#,PLACEHOLDER,"href is empty, # or javascript:"
+/en/,footer,Schools,#,PLACEHOLDER,"href is empty, # or javascript:"
+/en/,footer,Academies,#,PLACEHOLDER,"href is empty, # or javascript:"
+/en/,footer,Companies,#,PLACEHOLDER,"href is empty, # or javascript:"
+/en/,footer,Independent teachers,#,PLACEHOLDER,"href is empty, # or javascript:"
+/en/,footer,Blog,/blog/,PASS,
+/en/,footer,Help center,#,PLACEHOLDER,"href is empty, # or javascript:"
+/en/,footer,Webinars,#,PLACEHOLDER,"href is empty, # or javascript:"
+/en/,footer,API docs,#,PLACEHOLDER,"href is empty, # or javascript:"
+/en/,footer,About,#,PLACEHOLDER,"href is empty, # or javascript:"
+/en/,footer,Careers,#,PLACEHOLDER,"href is empty, # or javascript:"
+/en/,footer,Contact,#,PLACEHOLDER,"href is empty, # or javascript:"
+/en/,footer,Press,#,PLACEHOLDER,"href is empty, # or javascript:"
+/en/,footer,Terms,#,PLACEHOLDER,"href is empty, # or javascript:"
+/en/,footer,Privacy,#,PLACEHOLDER,"href is empty, # or javascript:"
+/en/,footer,Cookies,#,PLACEHOLDER,"href is empty, # or javascript:"
+/en/,footer,Tiếng Việt,/,PASS,
+/en/lms/,header,Hi Daniel!,/en/,PASS,
+/en/lms/,header,Products,/en/#products,PASS,
+/en/lms/,header,Features,/en/#features,PASS,
+/en/lms/,header,LMS,/en/lms/,PASS,
+/en/lms/,header,Courses,/en/lms/,PASS,
+/en/lms/,header,Pricing,/en/#pricing,PASS,
+/en/lms/,header,Blog,/blog/,PASS,
+/en/lms/,header,vi,/lms/,PASS,
+/en/lms/,header,en,/en/lms/,PASS,
+/en/lms/,header,Log in,/en/lms/,PASS,
+/en/lms/,header,Sign up free,/en/lms/,PASS,
+/en/lms/,main,Back to home,/en/,PASS,
+/en/lms/,footer,Facebook,#,PLACEHOLDER,"href is empty, # or javascript:"
+/en/lms/,footer,YouTube,#,PLACEHOLDER,"href is empty, # or javascript:"
+/en/lms/,footer,TikTok,#,PLACEHOLDER,"href is empty, # or javascript:"
+/en/lms/,footer,LinkedIn,#,PLACEHOLDER,"href is empty, # or javascript:"
+/en/lms/,footer,LMS,/en/lms/,PASS,
+/en/lms/,footer,Live,#,PLACEHOLDER,"href is empty, # or javascript:"
+/en/lms/,footer,Studio,#,PLACEHOLDER,"href is empty, # or javascript:"
+/en/lms/,footer,Insights,#,PLACEHOLDER,"href is empty, # or javascript:"
+/en/lms/,footer,Mobile apps,#,PLACEHOLDER,"href is empty, # or javascript:"
+/en/lms/,footer,Schools,#,PLACEHOLDER,"href is empty, # or javascript:"
+/en/lms/,footer,Academies,#,PLACEHOLDER,"href is empty, # or javascript:"
+/en/lms/,footer,Companies,#,PLACEHOLDER,"href is empty, # or javascript:"
+/en/lms/,footer,Independent teachers,#,PLACEHOLDER,"href is empty, # or javascript:"
+/en/lms/,footer,Blog,/blog/,PASS,
+/en/lms/,footer,Help center,#,PLACEHOLDER,"href is empty, # or javascript:"
+/en/lms/,footer,Webinars,#,PLACEHOLDER,"href is empty, # or javascript:"
+/en/lms/,footer,API docs,#,PLACEHOLDER,"href is empty, # or javascript:"
+/en/lms/,footer,About,#,PLACEHOLDER,"href is empty, # or javascript:"
+/en/lms/,footer,Careers,#,PLACEHOLDER,"href is empty, # or javascript:"
+/en/lms/,footer,Contact,#,PLACEHOLDER,"href is empty, # or javascript:"
+/en/lms/,footer,Press,#,PLACEHOLDER,"href is empty, # or javascript:"
+/en/lms/,footer,Terms,#,PLACEHOLDER,"href is empty, # or javascript:"
+/en/lms/,footer,Privacy,#,PLACEHOLDER,"href is empty, # or javascript:"
+/en/lms/,footer,Cookies,#,PLACEHOLDER,"href is empty, # or javascript:"
+/en/lms/,footer,Tiếng Việt,/lms/,PASS,
+/lms/,header,Hi Daniel!,/,PASS,
+/lms/,header,Sản phẩm,/#products,PASS,
+/lms/,header,Tính năng,/#features,PASS,
+/lms/,header,LMS,/lms/,PASS,
+/lms/,header,Khóa học,/lms/,PASS,
+/lms/,header,Bảng giá,/#pricing,PASS,
+/lms/,header,Blog,/blog/,PASS,
+/lms/,header,vi,/lms/,PASS,
+/lms/,header,en,/en/lms/,PASS,
+/lms/,header,Đăng nhập,/lms/,PASS,
+/lms/,header,Đăng ký miễn phí,/lms/,PASS,
+/lms/,main,Về trang chủ,/,PASS,
+/lms/,footer,Facebook,#,PLACEHOLDER,"href is empty, # or javascript:"
+/lms/,footer,YouTube,#,PLACEHOLDER,"href is empty, # or javascript:"
+/lms/,footer,TikTok,#,PLACEHOLDER,"href is empty, # or javascript:"
+/lms/,footer,LinkedIn,#,PLACEHOLDER,"href is empty, # or javascript:"
+/lms/,footer,LMS,/lms/,PASS,
+/lms/,footer,Live,#,PLACEHOLDER,"href is empty, # or javascript:"
+/lms/,footer,Studio,#,PLACEHOLDER,"href is empty, # or javascript:"
+/lms/,footer,Insights,#,PLACEHOLDER,"href is empty, # or javascript:"
+/lms/,footer,Ứng dụng di động,#,PLACEHOLDER,"href is empty, # or javascript:"
+/lms/,footer,Trường học,#,PLACEHOLDER,"href is empty, # or javascript:"
+/lms/,footer,Trung tâm,#,PLACEHOLDER,"href is empty, # or javascript:"
+/lms/,footer,Doanh nghiệp,#,PLACEHOLDER,"href is empty, # or javascript:"
+/lms/,footer,Giáo viên tự do,#,PLACEHOLDER,"href is empty, # or javascript:"
+/lms/,footer,Blog,/blog/,PASS,
+/lms/,footer,Trung tâm trợ giúp,#,PLACEHOLDER,"href is empty, # or javascript:"
+/lms/,footer,Webinar,#,PLACEHOLDER,"href is empty, # or javascript:"
+/lms/,footer,Tài liệu API,#,PLACEHOLDER,"href is empty, # or javascript:"
+/lms/,footer,Về chúng tôi,#,PLACEHOLDER,"href is empty, # or javascript:"
+/lms/,footer,Tuyển dụng,#,PLACEHOLDER,"href is empty, # or javascript:"
+/lms/,footer,Liên hệ,#,PLACEHOLDER,"href is empty, # or javascript:"
+/lms/,footer,Báo chí,#,PLACEHOLDER,"href is empty, # or javascript:"
+/lms/,footer,Điều khoản,#,PLACEHOLDER,"href is empty, # or javascript:"
+/lms/,footer,Bảo mật,#,PLACEHOLDER,"href is empty, # or javascript:"
+/lms/,footer,Cookie,#,PLACEHOLDER,"href is empty, # or javascript:"
+/lms/,footer,English,/en/lms/,PASS,

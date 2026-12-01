@@ -93,7 +93,7 @@ async function newPage(viewport) {
   return { ctx, page, errors };
 }
 
-for (const route of routes) {
+async function auditRoute(route) {
   const { ctx, page, errors } = await newPage({ width: 1440, height: 900 });
   const resp = await page.goto(ORIGIN + route, { waitUntil: "networkidle" });
   // Scroll through the page so scroll-triggered code runs too.
@@ -222,11 +222,11 @@ for (const route of routes) {
 
   for (const vp of VIEWPORTS) {
     const v = await newPage(vp);
-    await v.page.goto(ORIGIN + route, { waitUntil: "networkidle" });
+    await v.page.goto(ORIGIN + route, { waitUntil: "load" });
     await v.page.evaluate(async () => {
-      for (let y = 0; y < document.body.scrollHeight; y += 600) {
+      for (let y = 0; y < document.body.scrollHeight; y += 900) {
         window.scrollTo(0, y);
-        await new Promise((r) => setTimeout(r, 25));
+        await new Promise((r) => setTimeout(r, 15));
       }
     });
     await v.page.waitForTimeout(250);
@@ -258,6 +258,16 @@ for (const route of routes) {
     await v.ctx.close();
   }
 }
+
+// Several routes at a time (each route uses its own browser contexts).
+const CONCURRENCY = Number(args.concurrency || 4);
+const queue = [...routes];
+await Promise.all(
+  Array.from({ length: CONCURRENCY }, async () => {
+    while (queue.length) await auditRoute(queue.shift());
+  }),
+);
+routeRows.sort((a, b) => a.route.localeCompare(b.route));
 
 // Targeted interaction checks.
 const checks = [];

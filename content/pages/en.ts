@@ -1184,7 +1184,7 @@ const en: SitePages = {
 
   demo: {
     meta: {
-      title: "Beta Demo — Hi Daniel!",
+      title: "The Beta Demo programme — Hi Daniel!",
       description: "What the Hi Daniel! Beta Demo is, who it suits, what can be demonstrated, the limits of the Beta, and guidance for people who already have access.",
     },
     crumb: "Beta Demo",

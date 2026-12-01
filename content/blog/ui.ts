@@ -2,7 +2,7 @@ import type { BlogUi } from "./types";
 
 export const blogUiVi: BlogUi = {
   meta: {
-    title: "Blog — Hi Daniel!",
+    title: "Blog Hi Daniel! — Dạy, học và công nghệ",
     description:
       "Bài viết về AI trong giáo dục, chuyển đổi số trong dạy và học, và hành trình xây dựng hệ sinh thái Hi Daniel!.",
   },
@@ -32,7 +32,7 @@ export const blogUiVi: BlogUi = {
 
 export const blogUiEn: BlogUi = {
   meta: {
-    title: "Blog — Hi Daniel!",
+    title: "Hi Daniel! Blog — Teaching, learning and technology",
     description: "Articles on AI in education, digital transformation in teaching and learning, and building the Hi Daniel! ecosystem.",
   },
   crumb: "Blog",

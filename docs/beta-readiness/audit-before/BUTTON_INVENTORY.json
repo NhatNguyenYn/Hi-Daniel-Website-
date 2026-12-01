@@ -1,0 +1,98 @@
+[
+  {
+    "page": "/",
+    "area": "main",
+    "tag": "button",
+    "text": "Quản lý học tập trọn góiHi Daniel! LMS",
+    "result": "PASS",
+    "note": ""
+  },
+  {
+    "page": "/",
+    "area": "main",
+    "tag": "button",
+    "text": "Lớp học trực tuyến sống độngHi Daniel! Live",
+    "result": "PASS",
+    "note": ""
+  },
+  {
+    "page": "/",
+    "area": "main",
+    "tag": "button",
+    "text": "Soạn bài cùng trợ lý AIHi Daniel! Studio",
+    "result": "PASS",
+    "note": ""
+  },
+  {
+    "page": "/",
+    "area": "main",
+    "tag": "button",
+    "text": "Phân tích dữ liệu học tậpHi Daniel! Insights",
+    "result": "PASS",
+    "note": ""
+  },
+  {
+    "page": "/",
+    "area": "main",
+    "tag": "button",
+    "text": "Theo tháng",
+    "result": "PASS",
+    "note": ""
+  },
+  {
+    "page": "/",
+    "area": "main",
+    "tag": "button",
+    "text": "Theo năm",
+    "result": "PASS",
+    "note": ""
+  },
+  {
+    "page": "/en/",
+    "area": "main",
+    "tag": "button",
+    "text": "All-in-one learning managementHi Daniel! LMS",
+    "result": "PASS",
+    "note": ""
+  },
+  {
+    "page": "/en/",
+    "area": "main",
+    "tag": "button",
+    "text": "Live classes that feel aliveHi Daniel! Live",
+    "result": "PASS",
+    "note": ""
+  },
+  {
+    "page": "/en/",
+    "area": "main",
+    "tag": "button",
+    "text": "Author lessons with AIHi Daniel! Studio",
+    "result": "PASS",
+    "note": ""
+  },
+  {
+    "page": "/en/",
+    "area": "main",
+    "tag": "button",
+    "text": "Learning analyticsHi Daniel! Insights",
+    "result": "PASS",
+    "note": ""
+  },
+  {
+    "page": "/en/",
+    "area": "main",
+    "tag": "button",
+    "text": "Monthly",
+    "result": "PASS",
+    "note": ""
+  },
+  {
+    "page": "/en/",
+    "area": "main",
+    "tag": "button",
+    "text": "Yearly",
+    "result": "PASS",
+    "note": ""
+  }
+]

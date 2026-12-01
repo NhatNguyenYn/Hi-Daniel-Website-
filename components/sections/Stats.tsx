@@ -40,12 +40,12 @@ export default function Stats({ t, locale }: { t: Dictionary; locale: Locale }) 
                 <span data-count={s.value}>0</span>
                 <span className="text-flame-500">{s.suffix}</span>
               </div>
-              <p className="mt-3 max-w-[22ch] text-[15px] leading-snug text-navy-900/60">{s.label}</p>
+              <p className="mt-3 max-w-[22ch] text-[15px] leading-snug text-fg-muted">{s.label}</p>
             </div>
           ))}
         </div>
 
-        <p data-reveal className="mt-24 text-center text-sm font-semibold tracking-wide text-navy-900/45">
+        <p data-reveal className="mt-24 text-center text-sm font-semibold tracking-wide text-fg-muted">
           {t.stats.trustedBy}
         </p>
       </div>
@@ -53,7 +53,7 @@ export default function Stats({ t, locale }: { t: Dictionary; locale: Locale }) 
       <div data-reveal className="mask-fade-x mt-8 overflow-hidden">
         <div className="flex w-max animate-marquee gap-14 [--marquee-duration:38s] hover:[animation-play-state:paused]">
           {[...t.stats.logos, ...t.stats.logos].map((name, i) => (
-            <span key={i} className="flex items-center gap-2.5 text-[22px] font-extrabold whitespace-nowrap text-navy-900/30 transition-colors hover:text-navy-900">
+            <span key={i} className="flex items-center gap-2.5 text-[22px] font-extrabold whitespace-nowrap text-navy-900/65 transition-colors hover:text-navy-900">
               <span className={`h-6 w-6 ${["rounded-full", "rounded-md", "rotate-45 rounded-sm", "rounded-[40%_10%]"][i % 4]} bg-current`} />
               {name}
             </span>

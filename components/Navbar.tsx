@@ -214,7 +214,7 @@ function LangSwitch({ locale, alternates }: { locale: Locale; alternates: Record
           aria-label={l === "vi" ? "Tiếng Việt" : "English"}
           aria-current={l === locale ? "true" : undefined}
           className={`relative z-10 w-9 rounded-full py-1.5 text-center uppercase transition-colors ${
-            l === locale ? "text-navy-900" : "text-navy-900/45 hover:text-navy-900/80"
+            l === locale ? "text-navy-900" : "text-navy-900/75 hover:text-navy-900"
           }`}
         >
           {l}

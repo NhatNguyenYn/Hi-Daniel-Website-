@@ -1,0 +1,8 @@
+check,result,note
+"Mobile menu opens, lists links, closes (390px, /)",PASS,
+Mobile menu link navigates to its page (390px),PASS,
+Language switch keeps the current page (vi → en),PASS,
+Pricing monthly/yearly toggle changes the Pro price,PASS,
+Blog category filter,FAIL,locator.click: Timeout 5000ms exceeded.
+Unknown URL serves the custom 404,PASS,
+Site sets no cookies and no storage on normal pages,PASS,

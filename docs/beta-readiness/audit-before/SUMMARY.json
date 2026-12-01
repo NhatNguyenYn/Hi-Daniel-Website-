@@ -1,0 +1,30 @@
+{
+  "site": "/tmp/claude-0/-home-user-Hi-Daniel-Website-/18c45e73-a55f-5181-b0a1-bfeb5ddb37ea/scratchpad/out-before",
+  "routes": 6,
+  "routesNon200": [],
+  "links": 167,
+  "internalLinks": 167,
+  "uniqueLinks": 33,
+  "linksBroken": 0,
+  "linksPlaceholder": 94,
+  "linksExternalNotTested": 0,
+  "buttons": 12,
+  "buttonsPass": 12,
+  "buttonsNoChange": 0,
+  "buttonsFail": 0,
+  "overflowFail": 0,
+  "overflowChecks": 42,
+  "consoleErrors": 0,
+  "focusNotVisible": 0,
+  "focusChecked": 54,
+  "interactionChecks": [
+    "PASS: Mobile menu opens, lists links, closes (390px, /)",
+    "PASS: Mobile menu link navigates to its page (390px)",
+    "PASS: Language switch keeps the current page (vi → en)",
+    "PASS: Pricing monthly/yearly toggle changes the Pro price",
+    "FAIL: Blog category filter — locator.click: Timeout 5000ms exceeded.",
+    "PASS: Unknown URL serves the custom 404",
+    "PASS: Site sets no cookies and no storage on normal pages"
+  ],
+  "lorem": []
+}

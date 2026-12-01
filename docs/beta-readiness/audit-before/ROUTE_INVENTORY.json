@@ -1,0 +1,154 @@
+[
+  {
+    "route": "/",
+    "status": 200,
+    "title": "Hi Daniel! — Nền tảng học tập thế hệ mới",
+    "h1": [
+      "Học tập bừng sáng.Giảng dạy nhẹ tênh."
+    ],
+    "lang": "vi",
+    "canonical": "https://www.hidaniel.io.vn/",
+    "robots": "index, follow",
+    "description": "Hệ sinh thái LMS trẻ trung, thông minh cho trường học, trung tâm và doanh nghiệp: quản lý học tập, lớp học trực tuyến, soạn bài bằng AI và phân tích dữ liệu.",
+    "hreflang": [
+      "vi=https://www.hidaniel.io.vn/",
+      "en=https://www.hidaniel.io.vn/en/",
+      "x-default=https://www.hidaniel.io.vn/"
+    ],
+    "jsonld": [
+      "Organization",
+      "WebSite",
+      "WebPage"
+    ],
+    "words": 1921,
+    "lorem": false,
+    "imgsNoAlt": 0,
+    "linkCount": 46,
+    "buttonCount": 7
+  },
+  {
+    "route": "/404/",
+    "status": 200,
+    "title": "Hi Daniel! — Nền tảng học tập thế hệ mới",
+    "h1": [
+      "404"
+    ],
+    "lang": "vi",
+    "canonical": "",
+    "robots": "noindex",
+    "description": "Hệ sinh thái LMS trẻ trung, thông minh cho trường học, trung tâm và doanh nghiệp: quản lý học tập, lớp học trực tuyến, soạn bài bằng AI và phân tích dữ liệu.",
+    "hreflang": [],
+    "jsonld": [
+      "Organization",
+      "WebSite"
+    ],
+    "words": 0,
+    "lorem": false,
+    "imgsNoAlt": 0,
+    "linkCount": 0,
+    "buttonCount": 0
+  },
+  {
+    "route": "/blog/",
+    "status": 200,
+    "title": "Blog — Hi Daniel!",
+    "h1": [
+      "Blog — sắp ra mắt"
+    ],
+    "lang": "vi",
+    "canonical": "",
+    "robots": "index, follow",
+    "description": "Hệ sinh thái LMS trẻ trung, thông minh cho trường học, trung tâm và doanh nghiệp: quản lý học tập, lớp học trực tuyến, soạn bài bằng AI và phân tích dữ liệu.",
+    "hreflang": [],
+    "jsonld": [
+      "Organization",
+      "WebSite"
+    ],
+    "words": 12,
+    "lorem": false,
+    "imgsNoAlt": 0,
+    "linkCount": 1,
+    "buttonCount": 0
+  },
+  {
+    "route": "/en/",
+    "status": 200,
+    "title": "Hi Daniel! — The next-generation learning platform",
+    "h1": [
+      "Learning, lit up.Teaching, made light."
+    ],
+    "lang": "en",
+    "canonical": "https://www.hidaniel.io.vn/en/",
+    "robots": "index, follow",
+    "description": "A fresh, smart LMS ecosystem for schools, academies and companies: learning management, live classes, AI course authoring and learning analytics.",
+    "hreflang": [
+      "vi=https://www.hidaniel.io.vn/",
+      "en=https://www.hidaniel.io.vn/en/",
+      "x-default=https://www.hidaniel.io.vn/"
+    ],
+    "jsonld": [
+      "Organization",
+      "WebSite",
+      "WebPage"
+    ],
+    "words": 1441,
+    "lorem": false,
+    "imgsNoAlt": 0,
+    "linkCount": 46,
+    "buttonCount": 7
+  },
+  {
+    "route": "/en/lms/",
+    "status": 200,
+    "title": "Hi Daniel! LMS — Learning management system",
+    "h1": [
+      "Teach, learn and track progress in one place."
+    ],
+    "lang": "en",
+    "canonical": "https://www.hidaniel.io.vn/en/lms/",
+    "robots": "index, follow",
+    "description": "Create courses, manage lessons and learners, set assignments, grade them and follow learning progress with Hi Daniel! LMS.",
+    "hreflang": [
+      "vi=https://www.hidaniel.io.vn/lms/",
+      "en=https://www.hidaniel.io.vn/en/lms/",
+      "x-default=https://www.hidaniel.io.vn/lms/"
+    ],
+    "jsonld": [
+      "Organization",
+      "WebSite",
+      "WebPage"
+    ],
+    "words": 257,
+    "lorem": false,
+    "imgsNoAlt": 0,
+    "linkCount": 37,
+    "buttonCount": 1
+  },
+  {
+    "route": "/lms/",
+    "status": 200,
+    "title": "Hi Daniel! LMS — Hệ thống quản lý học tập",
+    "h1": [
+      "Dạy, học và theo dõi tiến độ ở cùng một nơi."
+    ],
+    "lang": "vi",
+    "canonical": "https://www.hidaniel.io.vn/lms/",
+    "robots": "index, follow",
+    "description": "Tạo khóa học, quản lý bài học và học viên, giao bài tập, chấm điểm và theo dõi tiến độ học tập trên Hi Daniel! LMS.",
+    "hreflang": [
+      "vi=https://www.hidaniel.io.vn/lms/",
+      "en=https://www.hidaniel.io.vn/en/lms/",
+      "x-default=https://www.hidaniel.io.vn/lms/"
+    ],
+    "jsonld": [
+      "Organization",
+      "WebSite",
+      "WebPage"
+    ],
+    "words": 353,
+    "lorem": false,
+    "imgsNoAlt": 0,
+    "linkCount": 37,
+    "buttonCount": 1
+  }
+]

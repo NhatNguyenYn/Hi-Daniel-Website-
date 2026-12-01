@@ -67,7 +67,7 @@ export default function LmsPage({ locale }: { locale: Locale }) {
             ) : (
               <NotLive text={p.notLive} />
             )}
-            <p className="mt-5 text-[13px] text-navy-900/45">{p.note}</p>
+            <p className="mt-5 text-[13px] text-fg-muted">{p.note}</p>
           </div>
         </section>
 
@@ -97,7 +97,7 @@ export default function LmsPage({ locale }: { locale: Locale }) {
             <ol className="mt-14 grid gap-6 lg:grid-cols-3">
               {p.roles.map((r, i) => (
                 <li key={r.name} className="rounded-[28px] bg-white p-7 ring-1 ring-navy-900/5">
-                  <span className="text-sm font-bold text-flame-500">0{i + 1}</span>
+                  <span className="text-sm font-bold text-flame-700">0{i + 1}</span>
                   <h3 className="mt-2 text-2xl font-extrabold tracking-tight text-navy-900">{r.name}</h3>
                   <p className="mt-3 text-[15px] leading-relaxed text-navy-900/65">{r.text}</p>
                 </li>

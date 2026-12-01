@@ -71,12 +71,12 @@ export default function Pricing({ t, locale }: { t: Dictionary; locale: Locale }
                   </>
                 )}
                 <h3 className="relative text-xl font-bold">{plan.name}</h3>
-                <p className={`relative mt-1 text-sm ${featured ? "text-white/60" : "text-navy-900/55"}`}>{plan.desc}</p>
+                <p className={`relative mt-1 text-sm ${featured ? "text-white/70" : "text-fg-muted"}`}>{plan.desc}</p>
                 <div className="relative mt-7 flex items-baseline gap-1">
                   <span key={price} className="animate-fade-up text-[42px] leading-none font-extrabold tracking-tight">
                     {price}
                   </span>
-                  {numeric && <span className={featured ? "text-white/50" : "text-navy-900/45"}>{p.perMonth}</span>}
+                  {numeric && <span className={featured ? "text-white/70" : "text-fg-muted"}>{p.perMonth}</span>}
                 </div>
                 {/* No sign-up, trial or payment during the Beta: every plan leads to solutions or contact. */}
                 <SmartLink href={resolveHref(plan.href, locale)} className={`relative mt-8 w-full ${featured ? "btn-primary" : "btn-ghost !bg-navy-50 hover:!bg-navy-100"}`}>

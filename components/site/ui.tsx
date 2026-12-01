@@ -19,14 +19,21 @@ export function IconChip({ name, className = "" }: { name: IconName; className?:
   );
 }
 
-const statusTone: Record<Status, string> = {
-  available: "bg-success-soft text-success",
-  beta: "bg-info-soft text-info",
-  roadmap: "bg-warning-soft text-warning",
+// Tinted background + coloured dot; the label itself is navy so small text keeps ≥ 4.5:1 on every surface.
+const statusTone: Record<Status, [string, string]> = {
+  available: ["bg-success-soft", "bg-success"],
+  beta: ["bg-info-soft", "bg-info"],
+  roadmap: ["bg-warning-soft", "bg-warning"],
 };
 
 export function StatusBadge({ status, labels }: { status: Status; labels: SitePages["ui"]["status"] }) {
-  return <span className={`badge ${statusTone[status]}`}>{labels[status]}</span>;
+  const [bg, dot] = statusTone[status];
+  return (
+    <span className={`badge shrink-0 text-navy-900 ${bg}`}>
+      <span aria-hidden className={`h-1.5 w-1.5 rounded-full ${dot}`} />
+      {labels[status]}
+    </span>
+  );
 }
 
 export function Breadcrumbs({ items, label }: { items: { name: string; href?: string }[]; label: string }) {
