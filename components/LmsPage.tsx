@@ -20,9 +20,12 @@ const icons = {
 } as const;
 
 /**
- * Product page for Hi Daniel! LMS. Describes only features the LMS has today
- * (no figures, testimonials or screenshots). Without NEXT_PUBLIC_LMS_URL the
- * LMS is not public, so the page says so instead of showing dead buttons.
+ * Product page for Hi Daniel! LMS. Every capability listed here is PLANNED,
+ * not verified (REM-005 U10, patch 21): REM-013 was never authorized, so no
+ * LMS capability has executed evidence. Each feature/role card carries a
+ * "coming soon" pill and the hero states the LMS is not open to the public
+ * yet. Without NEXT_PUBLIC_LMS_URL the LMS is not public, so the page says
+ * so instead of showing dead buttons.
  */
 export default function LmsPage({ locale }: { locale: Locale }) {
   const t = dictionaries[locale];
@@ -68,7 +71,12 @@ export default function LmsPage({ locale }: { locale: Locale }) {
                 </a>
               </div>
             ) : (
+              <>
+                {/* REM-005 U10 (patch 21): the features below are planned, not
+                    verified — shown only while the LMS is not public. */}
+                <NotLive text={p.plannedNote} />
               <NotLive text={p.notLive} />
+              </>
             )}
             <p className="mt-5 text-[13px] text-navy-900/45">{p.note}</p>
           </div>
@@ -86,6 +94,11 @@ export default function LmsPage({ locale }: { locale: Locale }) {
                       <Icon size={20} />
                     </span>
                     <h3 className="mt-5 text-xl font-bold text-navy-900">{f.title}</h3>
+                    {/* REM-005 U10 (patch 21): every LMS feature is planned —
+                        no executed verification (REM-013 not authorized). */}
+                    <span className="mt-3 inline-flex w-fit rounded-full bg-navy-900/5 px-3 py-1 text-[13px] font-semibold text-navy-900/55">
+                      {p.comingSoon}
+                    </span>
                     <p className="mt-2 text-[15px] leading-relaxed text-navy-900/65">{f.text}</p>
                   </li>
                 );
@@ -102,6 +115,11 @@ export default function LmsPage({ locale }: { locale: Locale }) {
                 <li key={r.name} className="rounded-[28px] bg-white p-7 ring-1 ring-navy-900/5">
                   <span className="text-sm font-bold text-flame-500">0{i + 1}</span>
                   <h3 className="mt-2 text-2xl font-extrabold tracking-tight text-navy-900">{r.name}</h3>
+                  {/* REM-005 U10 (patch 21): every LMS role space is planned —
+                      no executed verification (REM-013 not authorized). */}
+                  <span className="mt-3 inline-flex w-fit rounded-full bg-navy-900/5 px-3 py-1 text-[13px] font-semibold text-navy-900/55">
+                    {p.comingSoon}
+                  </span>
                   <p className="mt-3 text-[15px] leading-relaxed text-navy-900/65">{r.text}</p>
                 </li>
               ))}
@@ -114,6 +132,11 @@ export default function LmsPage({ locale }: { locale: Locale }) {
             <LogoMark dark className="h-[50vmin] w-[50vmin]" />
           </div>
           <div className="container-x relative">
+            {/* REM-005 U10 (patch 21): the CTA is planned while the LMS is not
+                public — dark-section variant of the "coming soon" pill. */}
+            {register && home ? null : (
+              <span className="mb-5 inline-flex w-fit rounded-full bg-white/10 px-3 py-1 text-[13px] font-semibold text-white/70">{p.comingSoon}</span>
+            )}
             <h2 className="heading-lg max-w-[16ch]">{p.ctaTitle}</h2>
             {register && home ? (
               <div className="mt-10 flex flex-col gap-3 sm:flex-row">

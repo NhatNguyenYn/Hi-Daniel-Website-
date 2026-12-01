@@ -1,7 +1,7 @@
 "use client";
 
 import { useRef } from "react";
-import { ArrowRight, Calendar } from "lucide-react";
+import { ArrowRight } from "lucide-react";
 import { gsap, useGSAP, MOTION_OK } from "@/lib/gsap";
 import SplitReveal from "../anim/SplitReveal";
 import { LogoMark } from "../Logo";
@@ -64,9 +64,9 @@ export default function FinalCTA({ t, locale }: { t: Dictionary; locale: Locale 
               {t.cta.primary}
               <ArrowRight size={18} className="transition-transform group-hover:translate-x-1" />
             </SmartLink>
-            <a href="#" className="btn-ghost-dark !bg-white/15 hover:!bg-white/25">
-              <Calendar size={17} /> {t.cta.secondary}
-            </a>
+            {/* REM-021 (L-08): the demo-booking button had no booking flow and
+                pointed at "#"; the button and its claim are removed instead of
+                faking a destination. */}
           </div>
         </div>
       </div>

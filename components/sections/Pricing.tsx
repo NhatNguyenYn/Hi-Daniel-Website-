@@ -76,10 +76,14 @@ export default function Pricing({ t, locale }: { t: Dictionary; locale: Locale }
                   </span>
                   {numeric && <span className={featured ? "text-white/50" : "text-navy-900/45"}>{p.perMonth}</span>}
                 </div>
-                {/* Plans without a real destination (trial, sales contact) keep "#" for now. */}
-                <SmartLink href={plan.href ? resolveHref(plan.href, locale) : "#"} className={`relative mt-8 w-full ${featured ? "btn-primary" : "btn-ghost !bg-navy-50 hover:!bg-navy-100"}`}>
-                  {plan.cta}
-                </SmartLink>
+                {/* REM-021 (L-06): a plan with no real destination has no CTA button
+                    at all — the trial and sales-contact claims are removed with
+                    their dead "#" links instead of pointing anywhere fake. */}
+                {plan.href ? (
+                  <SmartLink href={resolveHref(plan.href, locale)} className={`relative mt-8 w-full ${featured ? "btn-primary" : "btn-ghost !bg-navy-50 hover:!bg-navy-100"}`}>
+                    {plan.cta}
+                  </SmartLink>
+                ) : null}
                 <ul className="relative mt-8 flex flex-col gap-3.5">
                   {plan.features.map((f) => (
                     <li key={f} className={`flex items-start gap-3 text-[15px] ${featured ? "text-white/85" : "text-navy-900/75"}`}>

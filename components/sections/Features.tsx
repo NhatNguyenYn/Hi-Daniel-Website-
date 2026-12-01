@@ -6,11 +6,11 @@ import type { Dictionary } from "@/content";
 
 const icons = { bot: Bot, trophy: Trophy, check: CircleCheck, phone: Smartphone, plug: Plug, shield: ShieldCheck };
 
-// Bento layout: [AI (wide)] [Gamification (tall)] / [Grading] [Mobile] / [Integrations (wide)] [Security]
+// Bento layout: [AI (wide)] [Gamification (tall)] / [Grading] / [Integrations (wide)] [Security]
+// Bento layout for the 5 remaining items (mobile-app card removed, REM-005).
 const layout = [
   "lg:col-span-2",
   "lg:row-span-2",
-  "",
   "",
   "lg:col-span-2",
   "",
@@ -50,6 +50,14 @@ export default function Features({ t }: { t: Dictionary }) {
                   <Icon size={22} />
                 </span>
                 <h3 className="mt-5 text-[22px] font-bold tracking-tight text-navy-900">{f.title}</h3>
+                {/* REM-005 U3 (MP08 consolidation): a planned feature carries the
+                    same "coming soon" pill as the Products section — never
+                    presented as live. */}
+                {f.planned ? (
+                  <span className="mt-3 inline-flex w-fit rounded-full bg-navy-900/5 px-3 py-1 text-[13px] font-semibold text-navy-900/55">
+                    {t.features.comingSoon}
+                  </span>
+                ) : null}
                 <p className="mt-2 max-w-[42ch] text-[15.5px] leading-relaxed text-navy-900/60">{f.text}</p>
                 <div className="mt-auto pt-8">
                   <Visual kind={f.icon} />
@@ -145,15 +153,14 @@ function Visual({ kind }: { kind: string }) {
         </div>
       );
     case "plug":
+      // REM-005 U6 (MP08 consolidation): only Zoom (Live, link-based) and
+      // VNPay (LMS payments) are implemented — no tiles for the integrations
+      // that do not exist (Google, Microsoft, Zalo).
       return (
         <div className="flex flex-wrap items-center gap-3">
           {[
-            ["G", "bg-white text-[#4285f4]"],
-            ["M", "bg-white text-[#f25022]"],
             ["Z", "bg-[#2d8cff] text-white"],
-            ["Za", "bg-[#0068ff] text-white"],
             ["VN", "bg-white text-[#e30019]"],
-            ["+", "bg-navy-800 text-white"],
           ].map(([l, c], i) => (
             <span
               key={l}

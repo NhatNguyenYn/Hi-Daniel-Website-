@@ -45,13 +45,13 @@ const vi = {
   },
 
   hero: {
-    badge: "Mới · Hi Daniel! 2.0 với trợ giảng AI",
+    badge: "Mới · Hi Daniel! 2.0",
     titleLines: ["Học tập bừng sáng.", "Giảng dạy nhẹ tênh."],
     subtitle:
       "Một nền tảng duy nhất để tạo khóa học, dạy trực tuyến, chấm bài và theo dõi tiến bộ của từng học viên — nhanh, vui và cực kỳ dễ dùng.",
     primary: "Bắt đầu miễn phí",
-    secondary: "Xem demo 2 phút",
-    note: "Không cần thẻ tín dụng · Dùng thử 14 ngày",
+    secondary: "Khám phá sản phẩm",
+    note: "Không cần thẻ tín dụng",
   },
 
   mock: {
@@ -81,30 +81,10 @@ const vi = {
     highlight: ["cuộc trò chuyện", "một nơi", "học trò"],
   },
 
-  stats: {
-    items: [
-      { value: 250, suffix: "K+", label: "Học viên đang học mỗi ngày" },
-      { value: 1200, suffix: "+", label: "Trường học & doanh nghiệp tin dùng" },
-      { value: 98, suffix: "%", label: "Giáo viên hài lòng sau 1 tháng" },
-      { value: 40, suffix: "%", label: "Thời gian soạn bài được tiết kiệm" },
-    ],
-    trustedBy: "Được tin dùng bởi các đơn vị giáo dục hàng đầu",
-    logos: [
-      "Sao Mai Academy",
-      "EduNova",
-      "Lumos School",
-      "Bright Minds",
-      "Hanoi Tech Hub",
-      "Kite English",
-      "Vinh Quang College",
-      "Orbit Labs",
-    ],
-  },
-
   products: {
     eyebrow: "Hệ sinh thái sản phẩm",
-    title: "Một nền tảng. Bốn siêu năng lực.",
-    subtitle: "Dùng riêng từng sản phẩm hoặc kết hợp tất cả — dữ liệu luôn đồng bộ.",
+    title: "Một nền tảng. Bốn sản phẩm.",
+    subtitle: "Dùng riêng từng sản phẩm hoặc kết hợp tất cả — khi từng sản phẩm ra mắt.",
     items: [
       {
         key: "lms",
@@ -112,7 +92,7 @@ const vi = {
         tagline: "Quản lý học tập trọn gói",
         description:
           "Tạo khóa học, phân lớp, giao bài và theo dõi tiến độ từng học viên trên một bảng điều khiển trực quan.",
-        points: ["Lộ trình học cá nhân hóa", "Sổ điểm tự động", "Ứng dụng di động iOS & Android"],
+        points: ["Lộ trình học cá nhân hóa", "Sổ điểm tự động"],
       },
       {
         key: "live",
@@ -128,7 +108,7 @@ const vi = {
         tagline: "Soạn bài cùng trợ lý AI",
         description:
           "Biến một ý tưởng thành bài giảng, slide và đề kiểm tra hoàn chỉnh chỉ trong vài phút với trợ lý AI.",
-        points: ["Sinh câu hỏi trắc nghiệm", "Thư viện 5.000+ mẫu", "Xuất SCORM / PDF"],
+        points: ["Sinh câu hỏi trắc nghiệm"],
       },
       {
         key: "insights",
@@ -146,66 +126,48 @@ const vi = {
   features: {
     eyebrow: "Tính năng",
     title: "Mọi thứ bạn cần. Không thừa một cú nhấp.",
+    // REM-005 U3 (MP08 consolidation): the AI teaching assistant is not
+    // implemented yet — its card is labelled planned, not presented as live.
+    comingSoon: "Sắp ra mắt",
     items: [
       {
         icon: "bot",
         title: "Trợ giảng AI 24/7",
         text: "Giải đáp thắc mắc, gợi ý bài tập và tóm tắt bài giảng cho từng học viên.",
+        planned: true,
       },
       {
         icon: "trophy",
         title: "Gamification",
-        text: "XP, huy hiệu, bảng xếp hạng và chuỗi ngày học giúp học viên quay lại mỗi ngày.",
+        // REM-005 U4: only the leaderboard (Live classroom) and active-day
+        // count (LMS) are implemented — XP and achievement badges are not.
+        text: "Bảng xếp hạng trong lớp học trực tiếp và số ngày học của từng học viên.",
+        planned: false,
       },
       {
         icon: "check",
         title: "Chấm bài tự động",
-        text: "Trắc nghiệm, điền từ, nối cặp — có điểm ngay lập tức.",
-      },
-      {
-        icon: "phone",
-        title: "Học mọi lúc",
-        text: "Ứng dụng di động tải bài để học offline.",
+        // REM-005 U5: server-side grading exists for multiple-choice quizzes
+        // only (LMS grading.ts) — fill-in and matching do not exist yet.
+        text: "Trắc nghiệm — có điểm ngay lập tức.",
+        planned: false,
       },
       {
         icon: "plug",
         title: "Tích hợp sẵn",
-        text: "Google Workspace, Microsoft 365, Zoom, Zalo và cổng thanh toán VNPay.",
+        // REM-005 U6: only Zoom (Live, link-based) and VNPay (LMS payments)
+        // are implemented — Google Workspace, Microsoft 365 and Zalo are not.
+        text: "Lớp học trực tuyến qua Zoom, thanh toán qua VNPay.",
+        planned: false,
       },
       {
         icon: "shield",
         title: "Bảo mật chuẩn doanh nghiệp",
-        text: "Mã hóa dữ liệu, phân quyền chi tiết, sao lưu hằng ngày.",
+        // REM-005 U7: password hashing (scrypt) + TLS + role-based access are
+        // implemented — daily backups are not evidenced, so not claimed.
+        text: "Mật khẩu được băm an toàn, kết nối mã hóa, phân quyền theo vai trò.",
+        planned: false,
       },
-    ],
-  },
-
-  courses: {
-    eyebrow: "Khóa học nổi bật",
-    title: "Hàng trăm khóa học sẵn sàng để bắt đầu.",
-    lessons: "bài học",
-    students: "học viên",
-    items: [
-      { title: "IELTS 7.0+ Cấp tốc", teacher: "Daniel Nguyễn", lessons: 48, students: "12.4K", rating: 4.9, price: "1.290.000đ", tag: "Tiếng Anh", hue: "flame" },
-      { title: "Lập trình Python cho người mới", teacher: "Trần Hoàng Long", lessons: 36, students: "8.9K", rating: 4.8, price: "990.000đ", tag: "Công nghệ", hue: "sky" },
-      { title: "Thiết kế UI/UX thực chiến", teacher: "Lê Bảo Ngọc", lessons: 30, students: "6.1K", rating: 4.9, price: "1.490.000đ", tag: "Thiết kế", hue: "mint" },
-      { title: "Toán tư duy lớp 6–9", teacher: "Phạm Minh Đức", lessons: 64, students: "15.2K", rating: 4.8, price: "790.000đ", tag: "Phổ thông", hue: "sun" },
-      { title: "Marketing số 2026", teacher: "Võ Thanh Hà", lessons: 28, students: "4.7K", rating: 4.7, price: "1.190.000đ", tag: "Kinh doanh", hue: "violet" },
-      { title: "Giao tiếp tiếng Nhật N4", teacher: "Sato Yuki", lessons: 40, students: "3.8K", rating: 4.9, price: "1.090.000đ", tag: "Ngoại ngữ", hue: "sky" },
-    ],
-    viewAll: "Xem tất cả khóa học",
-  },
-
-  testimonials: {
-    eyebrow: "Người dùng nói gì",
-    title: "Được yêu thích bởi giáo viên và học viên.",
-    items: [
-      { quote: "Từ ngày dùng Hi Daniel!, tôi tiết kiệm gần 6 tiếng soạn bài mỗi tuần.", name: "Cô Nguyễn Thu Trang", role: "Giáo viên Tiếng Anh, THPT Lê Quý Đôn" },
-      { quote: "Học viên của trung tâm chủ động vào học hơn hẳn nhờ bảng xếp hạng và huy hiệu.", name: "Anh Hoàng Việt", role: "Giám đốc, Kite English" },
-      { quote: "Giao diện đẹp, dễ dùng đến mức phụ huynh lớn tuổi cũng xem được báo cáo.", name: "Chị Lan Phương", role: "Phụ huynh học sinh lớp 8" },
-      { quote: "Triển khai cho 2.000 nhân viên chỉ trong một tuần. Đội hỗ trợ cực nhiệt tình.", name: "Anh Minh Tuấn", role: "HR Manager, Orbit Labs" },
-      { quote: "Trợ giảng AI giải thích bài cho em lúc 11 giờ đêm, đúng lúc em cần nhất.", name: "Bảo Anh", role: "Học viên IELTS" },
-      { quote: "Báo cáo Insights giúp ban giám hiệu nắm tình hình toàn trường chỉ trong 1 màn hình.", name: "Thầy Trần Quốc Bảo", role: "Hiệu phó, Lumos School" },
     ],
   },
 
@@ -225,22 +187,20 @@ const vi = {
         yearly: "0đ",
         cta: "Bắt đầu miễn phí",
         href: "lms:/register",
-        features: ["Tối đa 50 học viên", "3 khóa học", "Chấm bài tự động", "Ứng dụng di động"],
+        features: ["Tối đa 50 học viên", "3 khóa học", "Chấm bài tự động"],
       },
       {
         name: "Pro",
         desc: "Cho trung tâm đang phát triển",
         monthly: "499.000đ",
         yearly: "399.000đ",
-        cta: "Dùng thử 14 ngày",
-        features: ["Không giới hạn học viên", "Hi Daniel! Live", "Trợ giảng AI", "Báo cáo nâng cao", "Tên miền riêng"],
+        features: ["Không giới hạn học viên", "Hi Daniel! Live", "Báo cáo nâng cao", "Tên miền riêng"],
       },
       {
         name: "Enterprise",
         desc: "Cho trường học và doanh nghiệp",
         monthly: "Liên hệ",
         yearly: "Liên hệ",
-        cta: "Nói chuyện với chúng tôi",
         features: ["Toàn bộ tính năng Pro", "SSO & phân quyền nâng cao", "Triển khai riêng (on-premise)", "Hỗ trợ 24/7 & SLA 99.9%"],
       },
     ],
@@ -248,27 +208,37 @@ const vi = {
 
   cta: {
     title: "Sẵn sàng nói “Hi” với cách học mới?",
-    subtitle: "Tạo lớp học đầu tiên trong chưa đầy 5 phút. Miễn phí mãi mãi cho lớp nhỏ.",
+    subtitle: "Tạo lớp học đầu tiên của bạn. Miễn phí cho lớp nhỏ.",
     primary: "Tạo tài khoản miễn phí",
-    secondary: "Đặt lịch demo",
   },
 
-  // Trang giới thiệu Hi Daniel! LMS (/lms/). Chỉ mô tả chức năng đã có và đã được kiểm thử.
+  // REM-005 U10 (MP08 final stabilization, patch 21): the LMS capabilities
+  // below are PLANNED, not verified — REM-013 (LMS staging verification) was
+  // never authorized, so no LMS capability on this page has executed
+  // evidence. The page labels every capability "Sắp ra mắt" and states the
+  // LMS is not open to the public yet. When REM-013 verifies a capability,
+  // drop its pill and reword to present tense.
   lmsPage: {
     meta: {
       title: "Hi Daniel! LMS — Hệ thống quản lý học tập",
       description:
-        "Tạo khóa học, quản lý bài học và học viên, giao bài tập, chấm điểm và theo dõi tiến độ học tập trên Hi Daniel! LMS.",
+        "Hi Daniel! LMS là hệ thống quản lý học tập đang được phát triển — tạo khóa học, quản lý bài học và học viên, giao bài tập, chấm điểm và theo dõi tiến độ học tập.",
     },
     eyebrow: "Hi Daniel! LMS",
     title: "Dạy, học và theo dõi tiến độ ở cùng một nơi.",
     subtitle:
       "Hi Daniel! LMS giúp giáo viên xây dựng khóa học, giao bài và chấm điểm, còn học viên học theo lộ trình và thấy rõ mình đã đi được bao xa.",
+    // REM-005 U10 (patch 21): every capability on this page is planned —
+    // shown with the "Sắp ra mắt" pill; the note states the LMS is not open
+    // to the public yet and the features are unverified on any release.
+    comingSoon: "Sắp ra mắt",
+    plannedNote:
+      "Hi Daniel! LMS đang được phát triển và chưa mở công khai. Các tính năng dưới đây là kế hoạch — chưa được kiểm chứng trên bản phát hành.",
     register: "Đăng ký miễn phí",
     login: "Đăng nhập",
     courses: "Xem khóa học",
     notLive: "Hi Daniel! LMS chưa mở công khai. Các nút đăng nhập và đăng ký sẽ xuất hiện tại đây khi hệ thống sẵn sàng.",
-    featuresTitle: "Những gì LMS làm được hôm nay",
+    featuresTitle: "Những gì LMS sẽ mang lại",
     features: [
       {
         icon: "course",
@@ -312,7 +282,8 @@ const vi = {
       { name: "Giáo viên", text: "Soạn bài tập, chấm điểm, nhận xét và theo dõi bảng điểm của khóa học mình phụ trách." },
       { name: "Quản trị viên", text: "Quản lý toàn bộ khóa học, bài học, học viên và quyền truy cập." },
     ],
-    note: "Giao diện tiếng Việt, có thể chuyển sang tiếng Anh.",
+    // REM-005 U10 (patch 21): the interface language is planned, not verified.
+    note: "Dự kiến: giao diện tiếng Việt, có thể chuyển sang tiếng Anh.",
     ctaTitle: "Bắt đầu với Hi Daniel! LMS",
     ctaOpen: "Trải nghiệm LMS",
     backHome: "Về trang chủ",
@@ -321,7 +292,7 @@ const vi = {
   footer: {
     tagline: "Nền tảng học tập trẻ trung cho thế hệ mới.",
     columns: [
-      // Links without `href` have no destination yet and keep pointing to "#".
+      // Links without `href` have no destination yet and render as plain text, not links.
       {
         title: "Sản phẩm",
         links: [
@@ -329,7 +300,6 @@ const vi = {
           { label: "Live" },
           { label: "Studio" },
           { label: "Insights" },
-          { label: "Ứng dụng di động" },
         ],
       },
       {
@@ -346,7 +316,6 @@ const vi = {
       },
     ],
     rights: "© 2026 Hi Daniel! Bảo lưu mọi quyền.",
-    legal: ["Điều khoản", "Bảo mật", "Cookie"],
   },
 };
 

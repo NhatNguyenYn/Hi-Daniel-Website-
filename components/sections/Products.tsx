@@ -128,15 +128,24 @@ export default function Products({ t, locale }: { t: Dictionary; locale: Locale 
                           </li>
                         ))}
                       </ul>
-                      {/* Only the LMS exists today; the other modules are labelled, not linked. */}
+                      {/* REM-005 U10 (patch 21): the LMS has a real product page
+                          (/lms/) so it keeps its link — but like the other
+                          modules it is not publicly available yet and no LMS
+                          capability is verified (REM-013 not authorized), so
+                          it carries the same "coming soon" pill next to the link. */}
                       {p.key === "lms" ? (
-                        <SmartLink
-                          href={lmsProductPath[locale]}
-                          className={`inline-flex items-center gap-1.5 text-[15px] font-semibold ${a.text} group/link`}
-                        >
-                          {t.products.learnMore}
-                          <ArrowRight size={16} className="transition-transform group-hover/link:translate-x-1" />
-                        </SmartLink>
+                        <span className="inline-flex flex-wrap items-center gap-3">
+                          <SmartLink
+                            href={lmsProductPath[locale]}
+                            className={`inline-flex items-center gap-1.5 text-[15px] font-semibold ${a.text} group/link`}
+                          >
+                            {t.products.learnMore}
+                            <ArrowRight size={16} className="transition-transform group-hover/link:translate-x-1" />
+                          </SmartLink>
+                          <span className="inline-flex rounded-full bg-navy-900/5 px-3 py-1 text-[13px] font-semibold text-navy-900/55">
+                            {t.products.comingSoon}
+                          </span>
+                        </span>
                       ) : (
                         <span className="inline-flex rounded-full bg-navy-900/5 px-3 py-1 text-[13px] font-semibold text-navy-900/55">
                           {t.products.comingSoon}

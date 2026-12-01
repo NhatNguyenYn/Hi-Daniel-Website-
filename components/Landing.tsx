@@ -7,12 +7,9 @@ import SmoothScroll from "./SmoothScroll";
 import Navbar from "./Navbar";
 import Hero from "./sections/Hero";
 import Manifesto from "./sections/Manifesto";
-import Stats from "./sections/Stats";
 import Products from "./sections/Products";
 import DanPlatform from "./sections/DanPlatform";
 import Features from "./sections/Features";
-import Courses from "./sections/Courses";
-import Testimonials from "./sections/Testimonials";
 import Pricing from "./sections/Pricing";
 import FinalCTA from "./sections/FinalCTA";
 import Footer from "./sections/Footer";
@@ -66,12 +63,9 @@ export default function Landing({ locale }: { locale: Locale }) {
         <main>
           <Hero t={t} locale={locale} />
           <Manifesto t={t} />
-          <Stats t={t} locale={locale} />
           <Products t={t} locale={locale} />
           <DanPlatform t={t} />
           <Features t={t} />
-          <Courses t={t} locale={locale} />
-          <Testimonials t={t} />
           <Pricing t={t} locale={locale} />
           <FinalCTA t={t} locale={locale} />
         </main>
