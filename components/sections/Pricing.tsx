@@ -19,6 +19,9 @@ export default function Pricing({ t, locale }: { t: Dictionary; locale: Locale }
             {p.eyebrow}
           </span>
           <SplitReveal className="heading-lg mx-auto mt-5 max-w-[17ch] text-navy-900">{p.title}</SplitReveal>
+          <p data-reveal role="note" className="mx-auto mt-5 max-w-[560px] rounded-control bg-surface-muted px-4 py-2.5 text-[14px] font-medium text-fg">
+            {p.note}
+          </p>
 
           <div data-reveal className="mt-10 inline-flex items-center gap-3">
             <div className="relative flex rounded-full bg-white p-1 ring-1 ring-navy-900/10">

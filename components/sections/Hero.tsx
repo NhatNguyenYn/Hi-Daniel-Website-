@@ -5,7 +5,7 @@ import { ArrowRight, Play, Sparkles, Trophy, CircleCheck, Bell } from "lucide-re
 import { gsap, SplitText, useGSAP, MOTION_OK } from "@/lib/gsap";
 import { ProductScreen } from "../mockups";
 import SmartLink from "../SmartLink";
-import { resolveHref } from "@/lib/lms";
+import { pagePath } from "@/content";
 import type { Dictionary, Locale } from "@/content";
 
 export default function Hero({ t, locale }: { t: Dictionary; locale: Locale }) {
@@ -118,7 +118,7 @@ export default function Hero({ t, locale }: { t: Dictionary; locale: Locale }) {
         </p>
 
         <div data-hero-fade className="mt-9 flex flex-col items-center justify-center gap-3 sm:flex-row">
-          <SmartLink href={resolveHref("lms:/register", locale)} className="btn-primary group">
+          <SmartLink href={pagePath("beta", locale)} className="btn-primary group">
             {t.hero.primary}
             <ArrowRight size={18} className="transition-transform duration-300 group-hover:translate-x-1" />
           </SmartLink>
