@@ -142,12 +142,12 @@ export default function Products({ t, locale }: { t: Dictionary; locale: Locale 
                             {t.products.learnMore}
                             <ArrowRight size={16} className="transition-transform group-hover/link:translate-x-1" />
                           </SmartLink>
-                          <span className="inline-flex rounded-full bg-navy-900/5 px-3 py-1 text-[13px] font-semibold text-navy-900/55">
+                          <span className="inline-flex rounded-full bg-navy-900/5 px-3 py-1 text-[13px] font-semibold text-navy-900/70">
                             {t.products.comingSoon}
                           </span>
                         </span>
                       ) : (
-                        <span className="inline-flex rounded-full bg-navy-900/5 px-3 py-1 text-[13px] font-semibold text-navy-900/55">
+                        <span className="inline-flex rounded-full bg-navy-900/5 px-3 py-1 text-[13px] font-semibold text-navy-900/70">
                           {t.products.comingSoon}
                         </span>
                       )}

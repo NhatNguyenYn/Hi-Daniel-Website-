@@ -71,7 +71,16 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           dangerouslySetInnerHTML={{ __html: JSON.stringify(siteJsonLd(vi.meta.description)) }}
         />
       </head>
-      <body>{children}</body>
+      <body>
+        {/* Keyboard users jump past the navigation (WCAG 2.4.1). Bilingual: the root layout is language-neutral. */}
+        <a
+          href="#main"
+          className="sr-only z-[100] rounded-full bg-navy-900 px-5 py-3 text-sm font-semibold text-white focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus"
+        >
+          Bỏ qua tới nội dung chính / Skip to main content
+        </a>
+        {children}
+      </body>
     </html>
   );
 }
