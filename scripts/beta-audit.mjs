@@ -203,7 +203,10 @@ async function auditRoute(route) {
       await handle.click({ timeout: 3000 });
       await t.page.waitForTimeout(400);
       const after = await t.page.evaluate(() => document.body.innerHTML.length + "|" + location.href + "|" + [...document.querySelectorAll("[aria-expanded],[aria-pressed],[aria-selected],details")].map((e) => e.getAttribute("aria-expanded") + e.getAttribute("aria-pressed") + e.getAttribute("aria-selected") + (e.open ?? "")).join(""));
-      if (before === after) {
+      const alreadyActive = (await handle.getAttribute("aria-pressed")) === "true";
+      if (before === after && alreadyActive) {
+        note = "already the active option (aria-pressed=true): no change expected";
+      } else if (before === after) {
         // A button that re-selects the current state (e.g. the active tab) changes nothing; flag for review.
         result = "NO VISIBLE CHANGE";
         note = "click changed neither DOM, URL nor ARIA state (may already be the active option)";
@@ -385,7 +388,8 @@ await check("Mobile menu works on an English sub-page (375px, /en/help/)", async
   await p.goto(ORIGIN + "/en/help/", { waitUntil: "networkidle" });
   await p.click("header button[aria-expanded]");
   await p.waitForTimeout(1800);
-  const links = await p.locator("[data-lenis-prevent] a").evaluateAll((as) => as.map((a) => a.getAttribute("href")));
+  // The language switch (hreflang) is the one link that intentionally points to the other language.
+  const links = await p.locator("[data-lenis-prevent] a:not([hreflang])").evaluateAll((as) => as.map((a) => a.getAttribute("href")));
   const vi = links.filter((h) => h && h.startsWith("/") && !h.startsWith("/en/") && h !== "/");
   return links.length >= 6 && vi.length === 0 ? true : `links=${links.length} non-English=${vi.join(" ")}`;
 }, { width: 375, height: 812 });

@@ -2,6 +2,7 @@
 // Design rules: design-system/DESIGN.md (tokens only, one orange button per screen, cards without shadow at rest).
 import { ArrowRight, ChevronDown, CircleCheck, Download, Info, TriangleAlert } from "lucide-react";
 import SmartLink from "../SmartLink";
+import { asset } from "@/lib/asset";
 import { LogoMark } from "../Logo";
 import type { Action, Block, CardItem, IconName, SitePages, Status } from "@/content/pages/types";
 import { ICONS } from "./icons";
@@ -334,13 +335,14 @@ export function Blocks({ blocks, labels }: { blocks: Block[]; labels: SitePages[
                       <li key={d.href} className={`flex flex-col rounded-card p-7 ring-1 ring-line ${onWhite ? "bg-paper" : "bg-surface"}`}>
                         <p className="font-bold text-navy-900">{d.label}</p>
                         <p className="mt-1 text-caption text-fg-muted">{d.note}</p>
-                        <SmartLink
-                          href={d.href}
+                        {/* Plain <a>: files are not pages, so next/link must not prefetch them (it requested *.txt RSC payloads → 404). */}
+                        <a
+                          href={asset(d.href)}
                           download
                           className="mt-5 inline-flex items-center gap-2 self-start rounded-full text-[15px] font-semibold text-link hover:underline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus"
                         >
                           <Download size={16} aria-hidden /> {d.href.split("/").pop()}
-                        </SmartLink>
+                        </a>
                       </li>
                     ))}
                   </ul>
