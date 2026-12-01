@@ -79,9 +79,11 @@ async function htmlOf(path) {
   return htmlCache.get(path);
 }
 
-async function newPage(viewport) {
-  const ctx = await browser.newContext({ viewport, reducedMotion: "no-preference" });
+async function newPage(viewport, opts = {}) {
+  const ctx = await browser.newContext({ viewport, reducedMotion: opts.reducedMotion ?? "no-preference" });
   const page = await ctx.newPage();
+  page.setDefaultTimeout(15000);
+  page.setDefaultNavigationTimeout(30000);
   const errors = [];
   page.on("console", (m) => m.type() === "error" && errors.push(`console: ${m.text()}`));
   page.on("pageerror", (e) => errors.push(`pageerror: ${e.message}`));
@@ -93,8 +95,10 @@ async function newPage(viewport) {
   return { ctx, page, errors };
 }
 
+let done = 0;
 async function auditRoute(route) {
   const { ctx, page, errors } = await newPage({ width: 1440, height: 900 });
+  process.stderr.write(`route ${++done}/${routes.length}: ${route}\n`);
   const resp = await page.goto(ORIGIN + route, { waitUntil: "networkidle" });
   // Scroll through the page so scroll-triggered code runs too.
   await page.evaluate(async () => {
@@ -128,7 +132,9 @@ async function auditRoute(route) {
       words: document.querySelector("main")?.innerText.split(/\s+/).filter(Boolean).length ?? 0,
       lorem: /lorem ipsum/i.test(document.body.innerText),
       imgsNoAlt: [...document.querySelectorAll("img")].filter((i) => !i.hasAttribute("alt")).length,
-      links: [...document.querySelectorAll("a")].map((a) => ({ href: a.getAttribute("href"), text: text(a), area: area(a), target: a.target })),
+      imgsBroken: [...document.querySelectorAll("img")].filter((i) => i.complete && i.naturalWidth === 0).length,
+      hrefHash: [...document.querySelectorAll('a[href="#"]')].length,
+      links: [...document.querySelectorAll("a")].map((a) => ({ href: a.getAttribute("href"), text: text(a), area: area(a), target: a.target, hreflang: a.getAttribute("hreflang") })),
       buttons: [...document.querySelectorAll("button, [role=button], summary")].map((b, i) => ({
         i,
         tag: b.tagName.toLowerCase(),
@@ -157,7 +163,17 @@ async function auditRoute(route) {
     } else {
       const u = new URL(href, ORIGIN + route);
       const target = await htmlOf(u.pathname);
-      if (target.status >= 400) {
+      // Language consistency: an /en/ page must link to /en/ pages (and vice versa), except the language switch and asset files.
+      const pageEn = route.startsWith("/en/");
+      const isPage = u.pathname.endsWith("/");
+      const targetEn = u.pathname.startsWith("/en/");
+      if (isPage && !l.hreflang && route !== "/404/" && pageEn !== targetEn) {
+        status = "WRONG LANGUAGE";
+        note = `${pageEn ? "EN" : "VI"} page links to ${targetEn ? "EN" : "VI"} page`;
+      }
+      if (status === "WRONG LANGUAGE") {
+        /* keep */
+      } else if (target.status >= 400) {
         status = "BROKEN";
         note = `HTTP ${target.status}`;
       } else if (u.hash && u.hash.length > 1) {
@@ -271,10 +287,14 @@ routeRows.sort((a, b) => a.route.localeCompare(b.route));
 
 // Targeted interaction checks.
 const checks = [];
-async function check(name, fn) {
-  const t = await newPage({ width: 390, height: 844 });
+let sitemapCount = 0;
+async function check(name, fn, viewport = { width: 390, height: 844 }, opts = {}) {
+  const t = await newPage(viewport, opts);
+  t.page.setDefaultTimeout(15000);
+  process.stderr.write(`check: ${name}\n`);
   try {
-    const r = await fn(t.page);
+    // Every check is bounded: a hung check is reported as FAIL instead of stalling the audit.
+    const r = await Promise.race([fn(t.page), new Promise((_, rej) => setTimeout(() => rej(new Error("check timed out after 90s")), 90000))]);
     const errors = t.errors.filter((e) => !(name.includes("404") && /404/.test(e)));
     checks.push({ check: name, result: errors.length ? "FAIL" : r === true ? "PASS" : "FAIL", note: (r === true ? "" : String(r)) + (errors.length ? " errors: " + errors.join(" | ") : "") });
   } catch (e) {
@@ -361,6 +381,86 @@ await check("Site sets no cookies and no storage on normal pages", async (p) => 
   return cookies.length === 0 && ls === 0 ? true : `cookies=${cookies.length} storageKeys=${ls}`;
 });
 
+await check("Mobile menu works on an English sub-page (375px, /en/help/)", async (p) => {
+  await p.goto(ORIGIN + "/en/help/", { waitUntil: "networkidle" });
+  await p.click("header button[aria-expanded]");
+  await p.waitForTimeout(1800);
+  const links = await p.locator("[data-lenis-prevent] a").evaluateAll((as) => as.map((a) => a.getAttribute("href")));
+  const vi = links.filter((h) => h && h.startsWith("/") && !h.startsWith("/en/") && h !== "/");
+  return links.length >= 6 && vi.length === 0 ? true : `links=${links.length} non-English=${vi.join(" ")}`;
+}, { width: 375, height: 812 });
+await check("Language switch on a blog post opens the translated article", async (p) => {
+  await p.goto(ORIGIN + "/blog/ai-dang-thay-doi-cach-day-va-hoc/", { waitUntil: "networkidle" });
+  await p.waitForTimeout(1500);
+  await p.click('header a:text-is("en")');
+  await p.waitForURL((u) => u.pathname.startsWith("/en/blog/"), { timeout: 8000 }).catch(() => {});
+  return new URL(p.url()).pathname === "/en/blog/how-ai-is-changing-teaching-and-learning/" ? true : `got ${p.url()}`;
+}, { width: 1440, height: 900 });
+await check("Blog search filters articles and shows the empty state", async (p) => {
+  await p.goto(ORIGIN + "/blog/", { waitUntil: "networkidle" });
+  await p.fill("#blog-search", "giao vien");
+  await p.waitForTimeout(300);
+  const some = await p.locator("[data-post]:visible").count();
+  await p.fill("#blog-search", "zzzzqqq");
+  await p.waitForTimeout(300);
+  const none = await p.locator("[data-post]:visible").count();
+  return some > 0 && some < 12 && none === 0 ? true : `some=${some} none=${none}`;
+});
+await check("Related article card opens another article", async (p) => {
+  await p.goto(ORIGIN + "/en/blog/responsible-ai-in-education/", { waitUntil: "networkidle" });
+  const link = p.locator("section[aria-labelledby=related] ul a").first();
+  const href = await link.getAttribute("href");
+  await link.click();
+  await p.waitForURL((u) => u.pathname === href, { timeout: 8000 }).catch(() => {});
+  return new URL(p.url()).pathname === href && href !== "/en/blog/responsible-ai-in-education/" ? true : `href=${href} got ${p.url()}`;
+});
+await check("Breadcrumb link returns to the parent page", async (p) => {
+  await p.goto(ORIGIN + "/solutions/schools/", { waitUntil: "networkidle" });
+  await p.locator("nav[aria-label] ol a").nth(1).click();
+  await p.waitForURL((u) => u.pathname === "/solutions/", { timeout: 8000 }).catch(() => {});
+  return new URL(p.url()).pathname === "/solutions/" ? true : `got ${p.url()}`;
+});
+await check("Reduced motion: content is visible without animation", async (p) => {
+  await p.goto(ORIGIN + "/solutions/schools/", { waitUntil: "networkidle" });
+  const hidden = await p.evaluate(() => [...document.querySelectorAll("[data-reveal]")].filter((e) => getComputedStyle(e).opacity !== "1").length);
+  const lenis = await p.evaluate(() => document.documentElement.classList.contains("lenis"));
+  return hidden === 0 && !lenis ? true : `hidden=${hidden} lenis=${lenis}`;
+}, { width: 1440, height: 900 }, { reducedMotion: "reduce" });
+await check("Contact page without configured email: transparent notice, no mailto, no form", async (p) => {
+  await p.goto(ORIGIN + "/contact/", { waitUntil: "networkidle" });
+  const mail = await p.locator('a[href^="mailto:"]').count();
+  const forms = await p.locator("form").count();
+  const notice = await p.locator('[role="note"]').count();
+  return (mail === 0 && notice > 0) || mail > 0 ? (forms === 0 ? true : `forms=${forms}`) : `mailto=${mail} notice=${notice}`;
+});
+await check("Every sitemap URL exists, is indexable and self-canonical", async (p) => {
+  const xml = readFileSync(join(SITE, "sitemap.xml"), "utf8");
+  const locs = [...xml.matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => new URL(m[1]).pathname);
+  const bad = [];
+  for (const path of locs) {
+    const r = await htmlOf(path);
+    const canon = (r.html.match(/rel="canonical" href="([^"]+)"/) || [])[1] || "";
+    if (r.status !== 200 || /noindex/.test(r.html.match(/name="robots" content="([^"]+)"/)?.[1] ?? "") || !canon.endsWith(path)) bad.push(path);
+  }
+  sitemapCount = locs.length;
+  return bad.length === 0 && new Set(locs).size === locs.length ? true : `bad=${bad.join(" ")} dup=${locs.length - new Set(locs).size}`;
+});
+
+// Optional: axe-core WCAG 2 A/AA scan of every route (pass --axe <path to axe.min.js>; axe-core is not a project dependency).
+const axeRows = [];
+if (args.axe) {
+  const axeSrc = readFileSync(resolve(args.axe), "utf8");
+  for (const route of routes) {
+    const { ctx, page } = await newPage({ width: 1440, height: 900 }, { reducedMotion: "reduce" });
+    await page.goto(ORIGIN + route, { waitUntil: "networkidle" });
+    await page.addScriptTag({ content: axeSrc });
+    const res = await page.evaluate(() => window.axe.run(document, { runOnly: { type: "tag", values: ["wcag2a", "wcag2aa"] } }));
+    for (const v of res.violations)
+      for (const n of v.nodes) axeRows.push({ page: route, rule: v.id, impact: v.impact, target: n.target.join(" ").slice(0, 120), html: n.html.slice(0, 120), message: (n.any[0]?.message ?? "").slice(0, 140) });
+    await ctx.close();
+  }
+}
+
 await browser.close();
 server.close();
 
@@ -384,6 +484,7 @@ writeFileSync(join(REPORT, "responsive.csv"), csv(overflowRows));
 writeFileSync(join(REPORT, "console.csv"), csv(consoleRows.length ? consoleRows : [{ page: "", viewport: "", error: "none" }]));
 writeFileSync(join(REPORT, "focus.csv"), csv(focusRows));
 writeFileSync(join(REPORT, "interactions.csv"), csv(checks));
+if (args.axe) writeFileSync(join(REPORT, "a11y-axe.csv"), csv(axeRows.length ? axeRows : [{ page: "", rule: "none" }]));
 
 const count = (rows, k, v) => rows.filter((r) => r[k] === v).length;
 const uniq = (rows) => new Set(rows.map((r) => r.page + "|" + r.href)).size;
@@ -396,6 +497,7 @@ const summary = {
   uniqueLinks: uniq(linkRows),
   linksBroken: count(linkRows, "status", "BROKEN"),
   linksPlaceholder: count(linkRows, "status", "PLACEHOLDER"),
+  linksWrongLanguage: count(linkRows, "status", "WRONG LANGUAGE"),
   linksExternalNotTested: count(linkRows, "status", "NOT TESTED"),
   buttons: buttonRows.length,
   buttonsPass: count(buttonRows, "result", "PASS"),
@@ -408,6 +510,12 @@ const summary = {
   focusChecked: focusRows.length,
   interactionChecks: checks.map((c) => `${c.result}: ${c.check}${c.note ? " — " + c.note : ""}`),
   lorem: routeRows.filter((r) => r.lorem).map((r) => r.route),
+  imagesBroken: routeRows.reduce((n, r) => n + r.imgsBroken, 0),
+  hrefHashPlaceholders: routeRows.reduce((n, r) => n + r.hrefHash, 0),
+  sitemapUrls: sitemapCount,
+  checksPass: checks.filter((c) => c.result === "PASS").length,
+  checksFail: checks.filter((c) => c.result !== "PASS").length,
+  axeViolationNodes: args.axe ? axeRows.length : "not run",
 };
 writeFileSync(join(REPORT, "SUMMARY.json"), JSON.stringify(summary, null, 2));
 console.log(JSON.stringify(summary, null, 2));
