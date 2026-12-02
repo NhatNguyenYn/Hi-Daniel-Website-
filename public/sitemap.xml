@@ -6,7 +6,7 @@
     <xhtml:link rel="alternate" hreflang="vi" href="https://www.hidaniel.io.vn/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.hidaniel.io.vn/en/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hidaniel.io.vn/"/>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
@@ -15,7 +15,7 @@
     <xhtml:link rel="alternate" hreflang="vi" href="https://www.hidaniel.io.vn/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.hidaniel.io.vn/en/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hidaniel.io.vn/"/>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
@@ -24,7 +24,7 @@
     <xhtml:link rel="alternate" hreflang="vi" href="https://www.hidaniel.io.vn/products/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.hidaniel.io.vn/en/products/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hidaniel.io.vn/products/"/>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -33,7 +33,7 @@
     <xhtml:link rel="alternate" hreflang="vi" href="https://www.hidaniel.io.vn/products/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.hidaniel.io.vn/en/products/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hidaniel.io.vn/products/"/>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -42,7 +42,7 @@
     <xhtml:link rel="alternate" hreflang="vi" href="https://www.hidaniel.io.vn/solutions/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.hidaniel.io.vn/en/solutions/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hidaniel.io.vn/solutions/"/>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -51,7 +51,25 @@
     <xhtml:link rel="alternate" hreflang="vi" href="https://www.hidaniel.io.vn/solutions/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.hidaniel.io.vn/en/solutions/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hidaniel.io.vn/solutions/"/>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.hidaniel.io.vn/pricing/</loc>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://www.hidaniel.io.vn/pricing/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.hidaniel.io.vn/en/pricing/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hidaniel.io.vn/pricing/"/>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.hidaniel.io.vn/en/pricing/</loc>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://www.hidaniel.io.vn/pricing/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.hidaniel.io.vn/en/pricing/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hidaniel.io.vn/pricing/"/>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -60,7 +78,7 @@
     <xhtml:link rel="alternate" hreflang="vi" href="https://www.hidaniel.io.vn/about/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.hidaniel.io.vn/en/about/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hidaniel.io.vn/about/"/>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -69,7 +87,7 @@
     <xhtml:link rel="alternate" hreflang="vi" href="https://www.hidaniel.io.vn/about/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.hidaniel.io.vn/en/about/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hidaniel.io.vn/about/"/>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -78,7 +96,7 @@
     <xhtml:link rel="alternate" hreflang="vi" href="https://www.hidaniel.io.vn/contact/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.hidaniel.io.vn/en/contact/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hidaniel.io.vn/contact/"/>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -87,7 +105,7 @@
     <xhtml:link rel="alternate" hreflang="vi" href="https://www.hidaniel.io.vn/contact/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.hidaniel.io.vn/en/contact/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hidaniel.io.vn/contact/"/>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -96,7 +114,7 @@
     <xhtml:link rel="alternate" hreflang="vi" href="https://www.hidaniel.io.vn/beta/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.hidaniel.io.vn/en/beta/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hidaniel.io.vn/beta/"/>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -105,7 +123,7 @@
     <xhtml:link rel="alternate" hreflang="vi" href="https://www.hidaniel.io.vn/beta/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.hidaniel.io.vn/en/beta/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hidaniel.io.vn/beta/"/>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -114,7 +132,7 @@
     <xhtml:link rel="alternate" hreflang="vi" href="https://www.hidaniel.io.vn/help/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.hidaniel.io.vn/en/help/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hidaniel.io.vn/help/"/>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -123,7 +141,7 @@
     <xhtml:link rel="alternate" hreflang="vi" href="https://www.hidaniel.io.vn/help/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.hidaniel.io.vn/en/help/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hidaniel.io.vn/help/"/>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -132,7 +150,7 @@
     <xhtml:link rel="alternate" hreflang="vi" href="https://www.hidaniel.io.vn/blog/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.hidaniel.io.vn/en/blog/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hidaniel.io.vn/blog/"/>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -141,7 +159,7 @@
     <xhtml:link rel="alternate" hreflang="vi" href="https://www.hidaniel.io.vn/blog/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.hidaniel.io.vn/en/blog/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hidaniel.io.vn/blog/"/>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -150,7 +168,7 @@
     <xhtml:link rel="alternate" hreflang="vi" href="https://www.hidaniel.io.vn/lms/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.hidaniel.io.vn/en/lms/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hidaniel.io.vn/lms/"/>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -159,7 +177,7 @@
     <xhtml:link rel="alternate" hreflang="vi" href="https://www.hidaniel.io.vn/lms/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.hidaniel.io.vn/en/lms/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hidaniel.io.vn/lms/"/>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>

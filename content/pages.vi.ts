@@ -139,6 +139,23 @@ export const pagesVi: Record<PageSlug, Page> = {
     cta: { label: "Xem trang Liên hệ", href: "/contact/" },
   },
 
+  pricing: {
+    meta: { title: "Bảng giá — Hi Daniel!", description: "Bảng giá V1.0 của Hi Daniel!: Free, Plus, Pro, Ultra và Enterprise." },
+    eyebrow: "Bảng giá",
+    title: "Bảng giá V1.0",
+    subtitle: "Năm gói: Free, Plus, Pro, Ultra và Enterprise.",
+    sections: [
+      { id: "plans", cards: [] },
+      {
+        notice: {
+          title: "Quyền lợi chi tiết từng gói",
+          text: "Các gói chưa mở đăng ký công khai và chi tiết quyền lợi từng gói chưa được công bố. Nội dung này sẽ được cập nhật tại đây khi sẵn sàng. Giá ghi theo tháng.",
+        },
+      },
+    ],
+    cta: { label: "Tìm hiểu về Beta", href: "/beta/" },
+  },
+
   about: {
     meta: {
       title: "Về Hi Daniel!",

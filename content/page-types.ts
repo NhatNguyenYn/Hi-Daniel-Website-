@@ -1,7 +1,7 @@
 // Shape shared by the content-driven sub-pages (products, solutions, about, contact, beta, help, blog).
 // vi.ts and en.ts must both provide every slug; TypeScript fails the build otherwise.
 
-export const PAGE_SLUGS = ["products", "solutions", "about", "contact", "beta", "help", "blog"] as const;
+export const PAGE_SLUGS = ["products", "solutions", "pricing", "about", "contact", "beta", "help", "blog"] as const;
 export type PageSlug = (typeof PAGE_SLUGS)[number];
 
 /** Availability labels. Only these five may be shown next to a product (Owner directive). */
@@ -16,6 +16,8 @@ export type PageCard = {
   points?: string[];
   /** Small caption, e.g. "Giới hạn hiện tại". */
   caption?: string;
+  /** Plan price line (pricing page only; filled from the dictionary so the numbers exist in one place). */
+  price?: string;
   /** Internal link (absolute path incl. locale). */
   href?: string;
   linkLabel?: string;

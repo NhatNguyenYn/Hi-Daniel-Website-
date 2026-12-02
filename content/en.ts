@@ -82,8 +82,8 @@ const en: Dictionary = {
 
   products: {
     eyebrow: "The product family",
-    title: "One platform. Four products.",
-    subtitle: "Use each product on its own or all together — as each one launches.",
+    title: "One platform. Five major tools.",
+    subtitle: "Dan Platform plus five tools: LMS, Insight, Studio, Live and Access. Use them on their own or together — as each one launches.",
     items: [
       {
         key: "lms",
@@ -117,7 +117,15 @@ const en: Dictionary = {
           "Real-time reports spot learners who need help early and measure the impact of every course.",
         points: ["At-risk learner alerts", "Parent reports", "Leadership dashboards"],
       },
+      {
+        key: "access",
+        name: "Hi Daniel! Access",
+        tagline: "The fifth major tool",
+        description: "One of the five major tools of the ecosystem, being finished. Its features and launch timing will be published when it is ready.",
+        points: [],
+      },
     ],
+    inProgress: "Being finished",
     learnMore: "Learn more",
     comingSoon: "Coming soon",
   },
@@ -172,37 +180,17 @@ const en: Dictionary = {
 
   pricing: {
     eyebrow: "Pricing",
-    note: "Indicative prices — not an official price list. Plans and prices are not on sale yet.",
-    title: "Simple, transparent, built for every size.",
-    monthly: "Monthly",
-    yearly: "Yearly",
-    save: "Save 20%",
+    title: "Pricing V1.0.",
+    note: "Pricing V1.0. Plans are not open for public sign-up yet; the detailed benefits of each plan will be published.",
     perMonth: "/mo",
-    popular: "Most popular",
+    contact: "Contact us",
+    more: "See more details",
     plans: [
-      {
-        name: "Starter",
-        desc: "For teachers and small classes",
-        monthly: "$0",
-        yearly: "$0",
-        cta: "About the Beta",
-        href: "/en/beta/",
-        features: ["Up to 50 learners", "3 courses", "Auto-grading"],
-      },
-      {
-        name: "Pro",
-        desc: "For growing academies",
-        monthly: "$21",
-        yearly: "$17",
-        features: ["Unlimited learners", "Hi Daniel! Live", "Advanced reports", "Custom domain"],
-      },
-      {
-        name: "Enterprise",
-        desc: "For schools and companies",
-        monthly: "Custom",
-        yearly: "Custom",
-        features: ["Everything in Pro", "SSO & advanced roles", "Private / on-premise deployment", "24/7 support & 99.9% SLA"],
-      },
+      { name: "Free", price: "0đ" },
+      { name: "Plus", price: "149,000đ" },
+      { name: "Pro", price: "349,000đ" },
+      { name: "Ultra", price: "549,000đ" },
+      { name: "Enterprise", price: "Contact us" },
     ],
   },
 
@@ -298,7 +286,7 @@ const en: Dictionary = {
           { label: "All products", href: "/en/products/" },
           { label: "Dan Platform", href: "/en/products/#dan-platform" },
           { label: "LMS", href: "/en/lms/" },
-          { label: "Pricing", href: "/en/#pricing" },
+          { label: "Pricing", href: "/en/pricing/" },
         ],
       },
       {

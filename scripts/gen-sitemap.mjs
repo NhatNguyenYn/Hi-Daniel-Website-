@@ -4,7 +4,7 @@ import { writeFileSync } from "node:fs";
 
 const HOST = "https://www.hidaniel.io.vn";
 const lastmod = process.argv[2] ?? new Date().toISOString().slice(0, 10);
-const slugs = ["products", "solutions", "about", "contact", "beta", "help", "blog", "lms"];
+const slugs = ["products", "solutions", "pricing", "about", "contact", "beta", "help", "blog", "lms"];
 const entries = [
   { vi: "/", en: "/en/", freq: "weekly", prio: "1.0" },
   ...slugs.map((s) => ({ vi: `/${s}/`, en: `/en/${s}/`, freq: s === "blog" ? "weekly" : "monthly", prio: s === "products" ? "0.8" : "0.7" })),

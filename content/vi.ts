@@ -84,8 +84,8 @@ const vi = {
 
   products: {
     eyebrow: "Hệ sinh thái sản phẩm",
-    title: "Một nền tảng. Bốn sản phẩm.",
-    subtitle: "Dùng riêng từng sản phẩm hoặc kết hợp tất cả — khi từng sản phẩm ra mắt.",
+    title: "Một nền tảng. Năm công cụ lớn.",
+    subtitle: "Dan Platform cùng năm công cụ: LMS, Insight, Studio, Live và Access. Dùng riêng hoặc kết hợp — khi từng công cụ ra mắt.",
     items: [
       {
         key: "lms",
@@ -121,7 +121,15 @@ const vi = {
           "Báo cáo thời gian thực giúp phát hiện sớm học viên cần hỗ trợ và đo hiệu quả từng khóa học.",
         points: ["Cảnh báo học viên tụt lại", "Báo cáo cho phụ huynh", "Dashboard cho ban giám hiệu"],
       },
+      {
+        key: "access",
+        name: "Hi Daniel! Access",
+        tagline: "Công cụ lớn thứ năm",
+        description: "Một trong năm công cụ lớn của hệ sinh thái, đang được hoàn thiện. Chức năng và thời điểm ra mắt sẽ được công bố khi sẵn sàng.",
+        points: [],
+      },
     ],
+    inProgress: "Đang được hoàn thiện",
     learnMore: "Tìm hiểu thêm",
     comingSoon: "Sắp ra mắt",
   },
@@ -176,38 +184,18 @@ const vi = {
 
   pricing: {
     eyebrow: "Bảng giá",
-    title: "Đơn giản, minh bạch, phù hợp mọi quy mô.",
-    // D-021-3: figures below are placeholders until the Owner confirms real pricing.
-    note: "Giá tham khảo — chưa phải bảng giá chính thức. Các gói và mức giá chưa được mở bán.",
-    monthly: "Theo tháng",
-    yearly: "Theo năm",
-    save: "Tiết kiệm 20%",
+    title: "Bảng giá V1.0.",
+    // Pricing V1.0 confirmed by the Owner. Plan benefits are NOT specified yet, so none are invented here.
+    note: "Bảng giá V1.0. Các gói chưa mở đăng ký công khai; chi tiết quyền lợi từng gói sẽ được công bố.",
     perMonth: "/tháng",
-    popular: "Phổ biến nhất",
+    contact: "Liên hệ",
+    more: "Xem thêm chi tiết",
     plans: [
-      {
-        name: "Starter",
-        desc: "Cho giáo viên và lớp học nhỏ",
-        monthly: "0đ",
-        yearly: "0đ",
-        cta: "Tìm hiểu về Beta",
-        href: "/beta/",
-        features: ["Tối đa 50 học viên", "3 khóa học", "Chấm bài tự động"],
-      },
-      {
-        name: "Pro",
-        desc: "Cho trung tâm đang phát triển",
-        monthly: "499.000đ",
-        yearly: "399.000đ",
-        features: ["Không giới hạn học viên", "Hi Daniel! Live", "Báo cáo nâng cao", "Tên miền riêng"],
-      },
-      {
-        name: "Enterprise",
-        desc: "Cho trường học và doanh nghiệp",
-        monthly: "Liên hệ",
-        yearly: "Liên hệ",
-        features: ["Toàn bộ tính năng Pro", "SSO & phân quyền nâng cao", "Triển khai riêng (on-premise)", "Hỗ trợ 24/7 & SLA 99.9%"],
-      },
+      { name: "Free", price: "0đ" },
+      { name: "Plus", price: "149.000đ" },
+      { name: "Pro", price: "349.000đ" },
+      { name: "Ultra", price: "549.000đ" },
+      { name: "Enterprise", price: "Liên hệ" },
     ],
   },
 
@@ -304,7 +292,7 @@ const vi = {
           { label: "Tất cả sản phẩm", href: "/products/" },
           { label: "Dan Platform", href: "/products/#dan-platform" },
           { label: "LMS", href: "/lms/" },
-          { label: "Bảng giá", href: "/#pricing" },
+          { label: "Bảng giá", href: "/pricing/" },
         ],
       },
       {
