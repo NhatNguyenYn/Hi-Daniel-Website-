@@ -26,7 +26,7 @@ export const pagesVi: Record<PageSlug, Page> = {
     meta: {
       title: "Sản phẩm — Hi Daniel!",
       description:
-        "Các sản phẩm trong hệ sinh thái Hi Daniel! và tình trạng hiện tại của từng sản phẩm: Dan Platform, PLAY, LIVE, STUDIO, Insight, Access và LMS.",
+        "Các sản phẩm trong hệ sinh thái Hi Daniel! và tình trạng hiện tại của từng sản phẩm: Dan Platform (gồm module PLAY) và 05 công cụ lớn: LMS, Insight, Studio, Live, Access.",
     },
     eyebrow: "Hệ sinh thái",
     title: "Các sản phẩm của Hi Daniel!",
@@ -40,14 +40,8 @@ export const pagesVi: Record<PageSlug, Page> = {
             title: "Dan Platform",
             status: "closedBeta",
             text: "Nền tảng quản lý đào tạo và tương tác cho giáo viên, giảng viên và đơn vị đào tạo: lớp học, bài kiểm tra, khảo sát, biểu quyết, thảo luận và trò chơi tương tác.",
-            points: ["Dan Training · Dan Survey · Dan Polling · Dan Discussion · Dan Gamification", "Người chơi vào phòng bằng mã PIN hoặc mã QR"],
+            points: ["Dan Training · Dan Survey · Dan Polling · Dan Discussion · Dan Gamification", "Người chơi vào phòng bằng mã PIN hoặc mã QR", "Dan PLAY: module trò chơi tương tác nằm trong Dan Platform (sắp ra mắt)"],
             caption: "Giới hạn hiện tại: chưa mở công khai; chưa kiểm chứng ở quy mô lớp rất đông.",
-          },
-          {
-            title: "Hi Daniel! PLAY",
-            status: "comingSoon",
-            text: "Trải nghiệm học qua trò chơi tương tác trong lớp học, kết nối với Dan Platform. Đang được hoàn thiện cho giai đoạn thử nghiệm.",
-            caption: "Chi tiết chức năng sẽ được công bố khi có bản thử nghiệm.",
           },
           {
             title: "Hi Daniel! LIVE",
@@ -64,12 +58,12 @@ export const pagesVi: Record<PageSlug, Page> = {
           {
             title: "Hi Daniel! Insight",
             status: "planned",
-            text: "Phân tích dữ liệu học tập cho giáo viên và nhà trường. Chưa mở; sẽ chỉ ra mắt sau khi hoàn tất các hạng mục an toàn dữ liệu.",
+            text: "Một trong 05 công cụ lớn: phân tích dữ liệu học tập cho giáo viên và nhà trường. Chưa mở; sẽ chỉ ra mắt sau khi hoàn tất các hạng mục an toàn dữ liệu.",
           },
           {
             title: "Hi Daniel! Access",
             status: "planned",
-            text: "Chấm bài thi tự động bằng AI. Đang chờ phiên bản chính thức; chi tiết sẽ được công bố khi phạm vi được chốt.",
+            text: "Một trong 05 công cụ lớn: chấm bài thi tự động bằng AI. Đang được hoàn thiện; chi tiết sẽ được công bố khi sẵn sàng.",
           },
           {
             title: "Hi Daniel! LMS",
@@ -108,7 +102,7 @@ export const pagesVi: Record<PageSlug, Page> = {
           {
             title: "Trường học",
             text: "Quản lý lớp, kiểm tra nhanh trên lớp, khảo sát ý kiến và tạo không khí thi đua lành mạnh trong giờ học.",
-            points: ["Dan Platform: lớp học, bài kiểm tra, khảo sát", "PLAY: học qua trò chơi (sắp ra mắt)"],
+            points: ["Dan Platform: lớp học, bài kiểm tra, khảo sát", "Dan PLAY: học qua trò chơi, module trong Dan Platform (sắp ra mắt)"],
             href: "/products/",
             linkLabel: "Xem sản phẩm",
           },
@@ -205,7 +199,7 @@ export const pagesVi: Record<PageSlug, Page> = {
         title: "Những điều cần biết",
         cards: [
           { title: "Chưa mở đăng ký công khai", text: "Hiện chưa có tài khoản tự đăng ký. Quyền truy cập Beta do Hi Daniel! cấp cho nhóm được mời." },
-          { title: "Phạm vi thử nghiệm", text: "Beta tập trung vào Dan Platform và PLAY. Các sản phẩm khác chưa nằm trong phạm vi này." },
+          { title: "Phạm vi thử nghiệm", text: "Beta tập trung vào Dan Platform (gồm module PLAY). Các sản phẩm khác chưa nằm trong phạm vi này." },
           { title: "Dữ liệu thử nghiệm", text: "Vui lòng không đưa dữ liệu quan trọng thật vào giai đoạn Beta." },
         ],
       },
@@ -227,7 +221,7 @@ export const pagesVi: Record<PageSlug, Page> = {
     sections: [
       {
         faq: [
-          { q: "Hi Daniel! là gì?", a: "Là hệ sinh thái công cụ cho việc dạy và học, gồm Dan Platform, PLAY, LIVE, STUDIO, Insight, Access và LMS. Mỗi sản phẩm có tình trạng riêng, xem ở trang Sản phẩm." },
+          { q: "Hi Daniel! là gì?", a: "Là hệ sinh thái công cụ cho việc dạy và học, gồm Dan Platform (gồm module PLAY) và 05 công cụ lớn: LMS, Insight, Studio, Live, Access. Mỗi sản phẩm có tình trạng riêng, xem ở trang Sản phẩm." },
           { q: "Tôi có thể tạo tài khoản ngay không?", a: "Chưa. Hiện không mở đăng ký công khai. Quyền truy cập Beta do Hi Daniel! cấp cho nhóm được mời." },
           { q: "Beta kín là gì?", a: "Là giai đoạn thử nghiệm có kiểm soát với một nhóm người dùng được mời, trước khi mở rộng." },
           { q: "LMS đã sử dụng được chưa?", a: "Chưa. LMS đang được lên kế hoạch và chưa mở công khai; các tính năng ở trang LMS chưa được kiểm chứng trên bản phát hành." },

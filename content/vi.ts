@@ -84,8 +84,8 @@ const vi = {
 
   products: {
     eyebrow: "Hệ sinh thái sản phẩm",
-    title: "Một nền tảng. Bốn sản phẩm.",
-    subtitle: "Dùng riêng từng sản phẩm hoặc kết hợp tất cả — khi từng sản phẩm ra mắt.",
+    title: "Một nền tảng. Năm công cụ lớn.",
+    subtitle: "Dan Platform cùng năm công cụ: LMS, Insight, Studio, Live và Access. Dùng riêng hoặc kết hợp — khi từng công cụ ra mắt.",
     items: [
       {
         key: "lms",
@@ -121,7 +121,15 @@ const vi = {
           "Báo cáo thời gian thực giúp phát hiện sớm học viên cần hỗ trợ và đo hiệu quả từng khóa học.",
         points: ["Cảnh báo học viên tụt lại", "Báo cáo cho phụ huynh", "Dashboard cho ban giám hiệu"],
       },
+      {
+        key: "access",
+        name: "Hi Daniel! Access",
+        tagline: "Công cụ lớn thứ năm",
+        description: "Một trong năm công cụ lớn của hệ sinh thái, đang được hoàn thiện. Chức năng và thời điểm ra mắt sẽ được công bố khi sẵn sàng.",
+        points: [],
+      },
     ],
+    inProgress: "Đang được hoàn thiện",
     learnMore: "Tìm hiểu thêm",
     comingSoon: "Sắp ra mắt",
   },

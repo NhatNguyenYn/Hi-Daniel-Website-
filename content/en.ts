@@ -82,8 +82,8 @@ const en: Dictionary = {
 
   products: {
     eyebrow: "The product family",
-    title: "One platform. Four products.",
-    subtitle: "Use each product on its own or all together — as each one launches.",
+    title: "One platform. Five major tools.",
+    subtitle: "Dan Platform plus five tools: LMS, Insight, Studio, Live and Access. Use them on their own or together — as each one launches.",
     items: [
       {
         key: "lms",
@@ -117,7 +117,15 @@ const en: Dictionary = {
           "Real-time reports spot learners who need help early and measure the impact of every course.",
         points: ["At-risk learner alerts", "Parent reports", "Leadership dashboards"],
       },
+      {
+        key: "access",
+        name: "Hi Daniel! Access",
+        tagline: "The fifth major tool",
+        description: "One of the five major tools of the ecosystem, being finished. Its features and launch timing will be published when it is ready.",
+        points: [],
+      },
     ],
+    inProgress: "Being finished",
     learnMore: "Learn more",
     comingSoon: "Coming soon",
   },

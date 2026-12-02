@@ -14,12 +14,25 @@ const accents = {
   live: { text: "text-sky-brand", bg: "bg-sky-brand", glow: "rgb(61 139 255 / .35)" },
   studio: { text: "text-violet-brand", bg: "bg-violet-brand", glow: "rgb(139 92 246 / .35)" },
   insights: { text: "text-mint-brand", bg: "bg-mint-brand", glow: "rgb(31 200 160 / .35)" },
+  access: { text: "text-navy-800", bg: "bg-navy-800", glow: "rgb(14 36 96 / .3)" },
 } as const;
 
 type Key = keyof typeof accents;
 
 function Screen({ p, t, locale }: { p: Dictionary["products"]["items"][number]; t: Dictionary; locale: Locale }) {
-  return <ProductScreen k={p.key as Key} m={t.mock} locale={locale} alt={p.name} />;
+  // Access has no product screen yet: show its honest status instead of an invented mock-up.
+  if (p.key === "access") {
+    return (
+      <div className="grid aspect-[16/10] place-items-center rounded-window bg-navy-950 p-8 text-center text-white ring-1 ring-line">
+        <div>
+          <p className="text-caption font-semibold tracking-wide text-flame-400 uppercase">{p.tagline}</p>
+          <p className="heading-lg mt-3">{p.name}</p>
+          <p className="mx-auto mt-4 max-w-[34ch] text-body text-white/70">{t.products.inProgress}</p>
+        </div>
+      </div>
+    );
+  }
+  return <ProductScreen k={p.key as Exclude<Key, "access">} m={t.mock} locale={locale} alt={p.name} />;
 }
 
 /** Pinned "one product per scroll step" showcase on desktop; a simple stack on mobile. */
@@ -148,7 +161,7 @@ export default function Products({ t, locale }: { t: Dictionary; locale: Locale 
                         </span>
                       ) : (
                         <span className="inline-flex rounded-full bg-navy-900/5 px-3 py-1 text-[13px] font-semibold text-navy-900/70">
-                          {t.products.comingSoon}
+                          {p.key === "access" ? t.products.inProgress : t.products.comingSoon}
                         </span>
                       )}
                       <div data-reveal className="mt-8 lg:hidden">

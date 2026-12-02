@@ -56,6 +56,24 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://www.hidaniel.io.vn/pricing/</loc>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://www.hidaniel.io.vn/pricing/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.hidaniel.io.vn/en/pricing/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hidaniel.io.vn/pricing/"/>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.hidaniel.io.vn/en/pricing/</loc>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://www.hidaniel.io.vn/pricing/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.hidaniel.io.vn/en/pricing/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hidaniel.io.vn/pricing/"/>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://www.hidaniel.io.vn/about/</loc>
     <xhtml:link rel="alternate" hreflang="vi" href="https://www.hidaniel.io.vn/about/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.hidaniel.io.vn/en/about/"/>
@@ -159,24 +177,6 @@
     <xhtml:link rel="alternate" hreflang="vi" href="https://www.hidaniel.io.vn/lms/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.hidaniel.io.vn/en/lms/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hidaniel.io.vn/lms/"/>
-    <lastmod>2026-12-02</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://www.hidaniel.io.vn/pricing/</loc>
-    <xhtml:link rel="alternate" hreflang="vi" href="https://www.hidaniel.io.vn/pricing/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.hidaniel.io.vn/en/pricing/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hidaniel.io.vn/pricing/"/>
-    <lastmod>2026-12-02</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://www.hidaniel.io.vn/en/pricing/</loc>
-    <xhtml:link rel="alternate" hreflang="vi" href="https://www.hidaniel.io.vn/pricing/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.hidaniel.io.vn/en/pricing/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hidaniel.io.vn/pricing/"/>
     <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
