@@ -51,6 +51,24 @@ export default function PricingPage({ locale }: { locale: Locale }) {
   useEffect(() => {
     const b = billingFromSearch(window.location.search);
     if (b) setBilling(b);
+    // Arriving on #plans: land on the cards once the page is laid out (scroll-mt clears the header),
+    // instead of trusting whatever scroll position the previous page left behind.
+    // (The hash is read when landing, not now: on client navigation the URL may update after this effect.)
+    // Re-check briefly (late layout or leftover scroll from the previous page), but never fight the visitor.
+    let userMoved = false;
+    const stop = () => (userMoved = true);
+    const events = ["wheel", "touchstart", "keydown", "pointerdown"] as const;
+    events.forEach((e) => window.addEventListener(e, stop, { passive: true, once: true }));
+    const land = () => {
+      if (!userMoved && window.location.hash === `#${PLANS_ANCHOR}`) document.getElementById(PLANS_ANCHOR)?.scrollIntoView({ block: "start", behavior: "instant" });
+    };
+    let frame = requestAnimationFrame(() => (frame = requestAnimationFrame(land)));
+    const timers = [250, 700].map((ms) => window.setTimeout(land, ms));
+    return () => {
+      cancelAnimationFrame(frame);
+      timers.forEach(clearTimeout);
+      events.forEach((e) => window.removeEventListener(e, stop));
+    };
   }, []);
 
   // Same reveal as the landing page: fade up on enter, instant with reduced motion.
