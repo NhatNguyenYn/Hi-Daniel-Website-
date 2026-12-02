@@ -32,12 +32,7 @@ const statusDot: Record<StatusKey, string> = {
  */
 export default function InfoPage({ locale, slug }: { locale: Locale; slug: PageSlug }) {
   const t = dictionaries[locale];
-  const base = pages[locale][slug];
-  // Pricing numbers live only in the dictionary (content/vi.ts, en.ts); the page reuses them.
-  const page =
-    slug === "pricing"
-      ? { ...base, sections: base.sections.map((s) => (s.id === "plans" ? { ...s, cards: t.pricing.plans.map((pl) => ({ title: pl.name, text: "", price: /\d/.test(pl.price) && pl.price !== "0đ" ? `${pl.price}${t.pricing.perMonth}` : pl.price })) } : s)) }
-      : base;
+  const page = pages[locale][slug];
   const common = pagesCommonByLocale[locale];
 
   useEffect(() => {
@@ -137,8 +132,7 @@ export default function InfoPage({ locale, slug }: { locale: Locale; slug: PageS
             </span>
           )}
         </div>
-        {c.price && <p className="mt-3 text-[28px] leading-none font-extrabold tracking-tight text-navy-900">{c.price}</p>}
-        {c.text && <p className="mt-3 text-body text-fg-muted">{c.text}</p>}
+        <p className="mt-3 text-body text-fg-muted">{c.text}</p>
         {c.points && (
           <ul className="mt-4 flex flex-col gap-1.5 text-[14.5px] text-fg">
             {c.points.map((p) => (

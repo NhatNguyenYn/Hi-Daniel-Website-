@@ -66,7 +66,7 @@ export default function Landing({ locale }: { locale: Locale }) {
           <Products t={t} locale={locale} />
           <DanPlatform t={t} />
           <Features t={t} />
-          <Pricing t={t} locale={locale} />
+          <Pricing locale={locale} />
           <FinalCTA t={t} locale={locale} />
         </main>
         <Footer t={t} locale={locale} />

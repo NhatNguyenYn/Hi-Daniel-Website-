@@ -62,7 +62,7 @@ export const pagesEn: Record<PageSlug, Page> = {
           {
             title: "Hi Daniel! Access",
             status: "planned",
-            text: "One of the 5 major tools, being finished. Details will be published when it is ready.",
+            text: "One of the 5 major tools: AI-powered exam grading. Being finished; details will be published when it is ready.",
           },
           {
             title: "Hi Daniel! LMS",
@@ -136,23 +136,6 @@ export const pagesEn: Record<PageSlug, Page> = {
       },
     ],
     cta: { label: "Go to Contact", href: "/en/contact/" },
-  },
-
-  pricing: {
-    meta: { title: "Pricing — Hi Daniel!", description: "Hi Daniel! Pricing V1.0: Free, Plus, Pro, Ultra and Enterprise." },
-    eyebrow: "Pricing",
-    title: "Pricing V1.0",
-    subtitle: "Five plans: Free, Plus, Pro, Ultra and Enterprise.",
-    sections: [
-      { id: "plans", cards: [] },
-      {
-        notice: {
-          title: "Detailed benefits of each plan",
-          text: "Plans are not open for public sign-up and the detailed benefits of each plan have not been published. They will be added here when ready. Prices are per month.",
-        },
-      },
-    ],
-    cta: { label: "About the Beta", href: "/en/beta/" },
   },
 
   about: {

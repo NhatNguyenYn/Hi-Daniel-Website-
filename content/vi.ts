@@ -13,16 +13,55 @@ const vi = {
     links: [
       { label: "Sản phẩm", href: "#products" },
       { label: "Tính năng", href: "#features" },
-      { label: "Giải pháp", href: "/solutions/" },
+      { label: "LMS", href: "/lms/" },
       { label: "Khóa học", href: "lms:/courses" },
-      { label: "Bảng giá", href: "#pricing" },
+      { label: "Bảng giá", href: "/pricing/" },
       { label: "Blog", href: "/blog/" },
-      { label: "Trợ giúp", href: "/help/" },
     ],
     login: "Đăng nhập",
     danLogin: "Đăng nhập Dan Platform",
-    cta: "Quan tâm Beta",
+    cta: "Đăng ký miễn phí",
     menu: "Menu",
+  },
+
+  // "Đăng ký miễn phí": request an Early Beta test account (components/BetaRequestDialog.tsx).
+  betaForm: {
+    eyebrow: "Early Beta",
+    title: "Đăng ký tài khoản dùng thử",
+    intro:
+      "Hi Daniel! đang trong giai đoạn Early Beta. Để lại thông tin, đội ngũ Hi Daniel! sẽ xem xét và liên hệ với bạn để cấp tài khoản thử nghiệm.",
+    name: "Họ và tên",
+    email: "Email",
+    phone: "Số điện thoại",
+    role: "Bạn là",
+    choose: "Chọn một mục",
+    roles: {
+      teacher: "Giáo viên",
+      tutor: "Gia sư",
+      lecturer: "Giảng viên",
+      school: "Trường học",
+      center: "Trung tâm đào tạo",
+      business: "Doanh nghiệp",
+      other: "Khác",
+    },
+    organization: "Trường / tổ chức",
+    message: "Nhu cầu của bạn",
+    messagePlaceholder: "Ví dụ: số lớp, số học viên, công cụ bạn muốn dùng thử…",
+    optional: "không bắt buộc",
+    required: "Vui lòng điền thông tin này.",
+    invalidEmail: "Vui lòng nhập email hợp lệ.",
+    invalidPhone: "Vui lòng nhập số điện thoại hợp lệ.",
+    privacy: "Thông tin chỉ được dùng để xét cấp tài khoản thử nghiệm và liên hệ với bạn.",
+    submit: "Gửi yêu cầu",
+    sending: "Đang gửi…",
+    cancel: "Hủy",
+    close: "Đóng",
+    sentTitle: "Đã gửi yêu cầu.",
+    sentText: "Cảm ơn bạn. Đội ngũ Hi Daniel! sẽ xem xét và liên hệ với bạn qua email.",
+    error: "Chưa gửi được yêu cầu. Vui lòng kiểm tra kết nối và thử lại sau ít phút.",
+    notConnected: "Biểu mẫu chưa được kết nối nên chưa thể gửi yêu cầu.",
+    betaPage: "Xem trang Beta",
+    subject: "Yêu cầu tài khoản Early Beta",
   },
 
   // Dan Platform: hệ thống độc lập, chỉ giới thiệu chức năng; không công bố số liệu chưa kiểm chứng.
@@ -182,22 +221,6 @@ const vi = {
     ],
   },
 
-  pricing: {
-    eyebrow: "Bảng giá",
-    title: "Bảng giá V1.0.",
-    // Pricing V1.0 confirmed by the Owner. Plan benefits are NOT specified yet, so none are invented here.
-    note: "Bảng giá V1.0. Các gói chưa mở đăng ký công khai; chi tiết quyền lợi từng gói sẽ được công bố.",
-    perMonth: "/tháng",
-    contact: "Liên hệ",
-    more: "Xem thêm chi tiết",
-    plans: [
-      { name: "Free", price: "0đ" },
-      { name: "Plus", price: "149.000đ" },
-      { name: "Pro", price: "349.000đ" },
-      { name: "Ultra", price: "549.000đ" },
-      { name: "Enterprise", price: "Liên hệ" },
-    ],
-  },
 
   cta: {
     title: "Sẵn sàng nói “Hi” với cách học mới?",

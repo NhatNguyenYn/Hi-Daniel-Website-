@@ -22,6 +22,9 @@ export default function SmoothScroll({ children }: { children: React.ReactNode }
       syncTouch: false,
       // Every in-page "#section" link glides instead of jumping.
       anchors: { offset: -72, duration: 1.4 },
+      // Clicking a link to another page stops the glide; otherwise the last frames of the homepage's
+      // inertia would scroll the next page to the old (much larger) offset, i.e. to its bottom.
+      stopInertiaOnNavigate: true,
     });
     instance.on("scroll", ScrollTrigger.update);
     const raf = (time: number) => instance.raf(time * 1000);

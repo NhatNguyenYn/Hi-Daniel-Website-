@@ -6,7 +6,9 @@
     "dev": "next dev",
     "build": "next build",
     "postbuild": "node error-404/build.mjs",
-    "start": "npx serve out"
+    "start": "npx serve out",
+    "typecheck": "tsc --noEmit",
+    "test": "node --test scripts/pricing.test.mjs"
   },
   "dependencies": {
     "@gsap/react": "^2.1.2",

@@ -63,7 +63,7 @@ export const pagesVi: Record<PageSlug, Page> = {
           {
             title: "Hi Daniel! Access",
             status: "planned",
-            text: "Một trong 05 công cụ lớn, đang được hoàn thiện. Chi tiết sẽ được công bố khi sẵn sàng.",
+            text: "Một trong 05 công cụ lớn: chấm bài thi tự động bằng AI. Đang được hoàn thiện; chi tiết sẽ được công bố khi sẵn sàng.",
           },
           {
             title: "Hi Daniel! LMS",
@@ -137,23 +137,6 @@ export const pagesVi: Record<PageSlug, Page> = {
       },
     ],
     cta: { label: "Xem trang Liên hệ", href: "/contact/" },
-  },
-
-  pricing: {
-    meta: { title: "Bảng giá — Hi Daniel!", description: "Bảng giá V1.0 của Hi Daniel!: Free, Plus, Pro, Ultra và Enterprise." },
-    eyebrow: "Bảng giá",
-    title: "Bảng giá V1.0",
-    subtitle: "Năm gói: Free, Plus, Pro, Ultra và Enterprise.",
-    sections: [
-      { id: "plans", cards: [] },
-      {
-        notice: {
-          title: "Quyền lợi chi tiết từng gói",
-          text: "Các gói chưa mở đăng ký công khai và chi tiết quyền lợi từng gói chưa được công bố. Nội dung này sẽ được cập nhật tại đây khi sẵn sàng. Giá ghi theo tháng.",
-        },
-      },
-    ],
-    cta: { label: "Tìm hiểu về Beta", href: "/beta/" },
   },
 
   about: {

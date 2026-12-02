@@ -5,15 +5,16 @@
 // - claim guard: wording that would promise open registration / unverified capability must not return
 import { readdirSync, readFileSync, statSync, existsSync } from "node:fs";
 import { join, relative } from "node:path";
+import { fileURLToPath } from "node:url";
 
-const OUT = new URL("../out/", import.meta.url).pathname;
+const OUT = fileURLToPath(new URL("../out/", import.meta.url));
 const HOST = "https://www.hidaniel.io.vn";
 const errors = [];
 const fail = (m) => errors.push(m);
 
 const walk = (d) => readdirSync(d).flatMap((f) => (statSync(join(d, f)).isDirectory() ? walk(join(d, f)) : [join(d, f)]));
 const files = walk(OUT);
-const pages = files.filter((f) => f.endsWith("index.html")).map((f) => ({ file: f, path: "/" + relative(OUT, f).replace(/index\.html$/, "") }));
+const pages = files.filter((f) => f.endsWith("index.html")).map((f) => ({ file: f, path: "/" + relative(OUT, f).replaceAll("\\", "/").replace(/index\.html$/, "") }));
 
 const resolves = (p) => {
   const clean = decodeURI(p.split("#")[0].split("?")[0]);
@@ -40,7 +41,12 @@ for (const { file, path } of pages) {
     if (!resolves(m[1])) fail(`${path}: dead link ${m[1]}`);
   }
   // Claim guard (visible text only).
-  const text = html.replace(/<script[\s\S]*?<\/script>|<style[\s\S]*?<\/style>/g, " ").replace(/<[^>]+>/g, " ");
+  // The navbar's "Đăng ký miễn phí" / "Sign up free" button is allowed (Owner, 2026-12-02): it only opens the
+  // Early Beta account *request* form (aria-haspopup="dialog"), not a self sign-up. Everywhere else the guard stands.
+  const text = html
+    .replace(/<script[\s\S]*?<\/script>|<style[\s\S]*?<\/style>/g, " ")
+    .replace(/<button[^>]*aria-haspopup="dialog"[^>]*>[\s\S]*?<\/button>/g, " ")
+    .replace(/<[^>]+>/g, " ");
   for (const bad of [/đăng ký miễn phí/i, /sign up free/i, /không cần thẻ/i, /no credit card/i, /tạo tài khoản miễn phí/i, /create a free account/i, /Bảng trắng cộng tác/i, /Breakout rooms/i, /HD video/i])
     if (bad.test(text) && !path.includes("404")) fail(`${path}: forbidden claim ${bad}`);
 }
