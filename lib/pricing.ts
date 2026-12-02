@@ -62,3 +62,17 @@ export const notOnSale = !(SALES.checkoutEnabled && SALES.checkoutUrl);
 
 /** Path of the pricing page in each language. */
 export const pricingPath: Record<Locale, string> = { vi: "/pricing/", en: "/en/pricing/" };
+
+/** Anchor of the plan cards on the pricing page. */
+export const PLANS_ANCHOR = "plans";
+
+/** Link from the homepage preview to the pricing page: same language, same billing choice, lands on the cards. */
+export function pricingDetailsHref(locale: Locale, billing: "monthly" | "yearly"): string {
+  return `${pricingPath[locale]}${billing === "yearly" ? "?billing=yearly" : ""}#${PLANS_ANCHOR}`;
+}
+
+/** Billing choice passed in the URL (?billing=yearly), or null. */
+export function billingFromSearch(search: string): "monthly" | "yearly" | null {
+  const v = new URLSearchParams(search).get("billing");
+  return v === "yearly" || v === "monthly" ? v : null;
+}

@@ -26,7 +26,7 @@ import {
   type LimitKey,
   type PlanId,
 } from "@/config/pricing";
-import { enterpriseCta, fill, pricingCopy, pricingPath, pricingVars } from "@/lib/pricing";
+import { PLANS_ANCHOR, billingFromSearch, enterpriseCta, fill, pricingCopy, pricingPath, pricingVars } from "@/lib/pricing";
 import { dictionaries, pagePath, type Locale } from "@/content";
 import type { PricingCopy } from "@/content/pricing.vi";
 
@@ -46,6 +46,12 @@ export default function PricingPage({ locale }: { locale: Locale }) {
   useEffect(() => {
     document.documentElement.lang = locale;
   }, [locale]);
+
+  // Keep the billing choice made on the homepage preview (?billing=yearly).
+  useEffect(() => {
+    const b = billingFromSearch(window.location.search);
+    if (b) setBilling(b);
+  }, []);
 
   // Same reveal as the landing page: fade up on enter, instant with reduced motion.
   useGSAP(
@@ -93,7 +99,7 @@ export default function PricingPage({ locale }: { locale: Locale }) {
               </p>
             </div>
 
-            <div className="mt-10">
+            <div id={PLANS_ANCHOR} className="mt-10 scroll-mt-28">
               <BillingToggle billing={billing} onChange={setBilling} copy={copy} locale={locale} />
             </div>
 

@@ -150,6 +150,50 @@ export const ENTERPRISE = {
   ] satisfies { key: string; status: Availability }[],
 };
 
+// ---------------------------------------------------------------- Homepage preview
+/**
+ * The few highlights the homepage quick-pricing cards show (readable in 15–30 s). Keys map to
+ * content/pricing.*.ts → preview.highlights; `tool` adds that tool's availability pill.
+ * Prices, CTAs and statuses still come from PLANS / ENTERPRISE / AVAILABILITY above.
+ */
+export const PREVIEW_HIGHLIGHTS: Record<PlanId | "enterprise", { key: string; tool?: ToolId }[]> = {
+  free: [
+    { key: "platformBasic", tool: "danPlatform" },
+    { key: "classes", tool: "danPlatform" },
+    { key: "onlineTests", tool: "danPlatform" },
+    { key: "toolsTrial" },
+  ],
+  plus: [
+    { key: "everythingFree" },
+    { key: "platformAdvanced", tool: "danPlatform" },
+    { key: "importWordExcel", tool: "danPlatform" },
+    { key: "toolsStandard" },
+    { key: "aiStandard" },
+  ],
+  pro: [
+    { key: "everythingPlus" },
+    { key: "toolsPro" },
+    { key: "aiOcr" },
+    { key: "reportsAutomation" },
+    { key: "resourcesExpanded" },
+    { key: "prioritySupport" },
+  ],
+  ultra: [
+    { key: "everythingPro" },
+    { key: "aiExpanded" },
+    { key: "batch" },
+    { key: "storageLarger" },
+    { key: "priorityPolicy" },
+  ],
+  enterprise: [
+    { key: "orgSolutions" },
+    { key: "multiTeacher" },
+    { key: "orgAdmin" },
+    { key: "customResources" },
+    { key: "onboarding" },
+  ],
+};
+
 // ---------------------------------------------------------------- Feature comparison
 /** Entitlement levels. `tbd`: the Owner has not decided this cell yet — never guess it. */
 export type Level =

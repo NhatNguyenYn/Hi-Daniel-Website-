@@ -39,7 +39,20 @@ export function StatusPill({ status, copy, className = "" }: { status: Availabil
 }
 
 /** Monthly / Yearly switch: a radio group (arrow keys move between options). */
-export function BillingToggle({ billing, onChange, copy, locale }: { billing: Billing; onChange: (b: Billing) => void; copy: PricingCopy; locale: Locale }) {
+export function BillingToggle({
+  billing,
+  onChange,
+  copy,
+  locale,
+  compact = false,
+}: {
+  billing: Billing;
+  onChange: (b: Billing) => void;
+  copy: PricingCopy;
+  locale: Locale;
+  /** Homepage variant: savings badge beside the switch, no hint line. */
+  compact?: boolean;
+}) {
   const refs = useRef<(HTMLButtonElement | null)[]>([]);
   const options: Billing[] = ["monthly", "yearly"];
   const vars = pricingVars(locale);
@@ -53,7 +66,7 @@ export function BillingToggle({ billing, onChange, copy, locale }: { billing: Bi
   };
 
   return (
-    <div className="flex flex-col items-center gap-3">
+    <div className={compact ? "flex flex-wrap items-center justify-center gap-3" : "flex flex-col items-center gap-3"}>
       <div role="radiogroup" aria-label={copy.billing.label} onKeyDown={onKey} className="relative flex rounded-full bg-surface p-1 ring-1 ring-line">
         <span
           aria-hidden
@@ -80,10 +93,14 @@ export function BillingToggle({ billing, onChange, copy, locale }: { billing: Bi
           </button>
         ))}
       </div>
-      <p className="flex flex-wrap items-center justify-center gap-x-2 gap-y-1 text-center text-caption text-fg-muted">
-        <span className="badge bg-success-soft text-success">{fill(copy.billing.save, vars)}</span>
-        {copy.billing.hint}
-      </p>
+      {compact ? (
+        <span className="badge bg-success-soft text-success">{fill(copy.preview.save, vars)}</span>
+      ) : (
+        <p className="flex flex-wrap items-center justify-center gap-x-2 gap-y-1 text-center text-caption text-fg-muted">
+          <span className="badge bg-success-soft text-success">{fill(copy.billing.save, vars)}</span>
+          {copy.billing.hint}
+        </p>
+      )}
     </div>
   );
 }

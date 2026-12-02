@@ -90,6 +90,10 @@ test("every config key has copy in both languages", () => {
     for (const k of Object.keys(P.LIMITS)) assert.ok(c.limits.rows[k], `limit ${k}`);
     for (const cap of P.ENTERPRISE.capabilities) assert.ok(c.enterprise.capabilities[cap.key], `capability ${cap.key}`);
     for (const k of P.AI_CREDITS.plannedUi) assert.ok(c.ai.plannedUi[k], `ai ui ${k}`);
+    for (const [plan, items] of Object.entries(P.PREVIEW_HIGHLIGHTS)) {
+      for (const h of items) assert.ok(c.preview.highlights[h.key], `preview highlight ${h.key}`);
+      if (plan !== "enterprise") assert.ok(c.preview.audiences[plan], `preview audience ${plan}`);
+    }
     for (const s of ["available", "closedBeta", "comingSoon", "planned", "notVerified"]) assert.ok(c.status[s] && c.statusLegend[s]);
   }
 });
@@ -110,4 +114,26 @@ test("no stale prices anywhere in the site source", () => {
     const s = readFileSync(f, "utf8");
     for (const re of stale) assert.ok(!re.test(s), `${f} contains ${re}`);
   }
+});
+
+test("homepage preview reads the shared config and links to the pricing page", () => {
+  assert.deepEqual(Object.keys(P.PREVIEW_HIGHLIGHTS).sort(), [...P.PLAN_IDS, "enterprise"].sort());
+  assert.equal(pricingVi.preview.title, "Đơn giản, minh bạch, phù hợp mọi quy mô.");
+  assert.equal(pricingEn.preview.title, "Simple, transparent pricing for every scale.");
+  assert.equal(pricingVi.preview.details, "Xem thêm chi tiết");
+  assert.equal(pricingEn.preview.details, "View Full Pricing Details");
+  assert.ok(!/\d/.test(pricingVi.preview.save.replace("{percent}", "")), "save badge takes its % from config");
+  const home = readFileSync(join(root, "components/sections/Pricing.tsx"), "utf8");
+  assert.ok(home.includes("@/config/pricing"), "preview imports the central config");
+  assert.ok(!/\d{2,3}[.,_]\d{3}/.test(home), "no hard-coded prices in the preview");
+  assert.ok(!/Phổ biến nhất|Most popular/i.test(home));
+});
+
+test("details link keeps language and billing choice", () => {
+  // lib/pricing.ts uses the @/ alias (not loadable by plain Node), so check its source; the browser check covers runtime.
+  const lib = readFileSync(join(root, "lib/pricing.ts"), "utf8");
+  assert.match(lib, /pricingPath\[locale\]\}\$\{billing === "yearly" \? "\?billing=yearly" : ""\}#\$\{PLANS_ANCHOR\}/);
+  assert.match(lib, /PLANS_ANCHOR = "plans"/);
+  const page = readFileSync(join(root, "components/PricingPage.tsx"), "utf8");
+  assert.ok(page.includes("id={PLANS_ANCHOR}") && page.includes("billingFromSearch(window.location.search)"));
 });
