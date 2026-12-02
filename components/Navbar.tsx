@@ -7,9 +7,13 @@ import Logo from "./Logo";
 import SmartLink from "./SmartLink";
 import { useLenis, useScrollTo } from "./SmoothScroll";
 import { gsap, useGSAP } from "@/lib/gsap";
-import { resolveHref, LMS_URL } from "@/lib/lms";
+import { resolveHref } from "@/lib/lms";
 import { danLoginHref } from "@/lib/dan-platform";
-import { localePath, pagePath, type Dictionary, type Locale } from "@/content";
+import { localePath, type Dictionary, type Locale } from "@/content";
+import BetaRequestDialog from "./BetaRequestDialog";
+
+/** The LMS "Đăng nhập" link is hidden for now (Owner: only the Dan Platform log-in is live). */
+const SHOW_LMS_LOGIN = false;
 
 type NavbarProps = {
   t: Dictionary;
@@ -26,6 +30,7 @@ export default function Navbar({ t, locale, onLanding = true, alternates = local
   const [scrolled, setScrolled] = useState(false);
   const [hidden, setHidden] = useState(false);
   const [open, setOpen] = useState(false);
+  const [requestOpen, setRequestOpen] = useState(false);
   const scrollTo = useScrollTo();
   const lenis = useLenis();
 
@@ -80,12 +85,13 @@ export default function Navbar({ t, locale, onLanding = true, alternates = local
 
   const other: Locale = locale === "vi" ? "en" : "vi";
   const hrefOf = (href: string) => (href.startsWith("#") && !onLanding ? localePath[locale] + href : resolveHref(href, locale));
-  // Public registration is NOT authorized: the main button leads to the Beta page, and the
-  // LMS log-in link exists only once a real LMS address is configured.
-  const loginHref = LMS_URL ? resolveHref("lms:/login", locale) : null;
-  const registerHref = pagePath("beta", locale);
-  // "lms:" links (e.g. Courses) would just loop back to the LMS info page without a real LMS.
-  const links = t.nav.links.filter((l) => LMS_URL || !l.href.startsWith("lms:"));
+  // "Đăng ký miễn phí" opens the Early Beta account request form (no public self sign-up).
+  const loginHref = SHOW_LMS_LOGIN ? resolveHref("lms:/login", locale) : null;
+  const links = t.nav.links;
+  const openRequest = () => {
+    setOpen(false);
+    setRequestOpen(true);
+  };
   const danHref = danLoginHref;
 
   return (
@@ -129,9 +135,9 @@ export default function Navbar({ t, locale, onLanding = true, alternates = local
                   {t.nav.login}
                 </SmartLink>
               )}
-              <SmartLink href={registerHref} className="btn-primary hidden !px-5 !py-2.5 !text-sm whitespace-nowrap sm:inline-flex">
+              <button type="button" onClick={openRequest} aria-haspopup="dialog" className="btn-primary hidden !px-5 !py-2.5 !text-sm whitespace-nowrap sm:inline-flex">
                 {t.nav.cta}
-              </SmartLink>
+              </button>
               {danHref && (
                 <SmartLink
                   href={danHref}
@@ -174,9 +180,9 @@ export default function Navbar({ t, locale, onLanding = true, alternates = local
               </li>
             ))}
             <li data-mobile-link className="pt-6">
-              <SmartLink href={registerHref} className="btn-primary w-full">
+              <button type="button" onClick={openRequest} aria-haspopup="dialog" className="btn-primary w-full">
                 {t.nav.cta}
-              </SmartLink>
+              </button>
             </li>
             {loginHref && (
               <li data-mobile-link className="pt-2">
@@ -201,6 +207,8 @@ export default function Navbar({ t, locale, onLanding = true, alternates = local
           </ul>
         </div>
       )}
+
+      <BetaRequestDialog open={requestOpen} onClose={() => setRequestOpen(false)} t={t} locale={locale} />
     </>
   );
 }
