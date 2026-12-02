@@ -26,7 +26,7 @@ export const pagesVi: Record<PageSlug, Page> = {
     meta: {
       title: "Sản phẩm — Hi Daniel!",
       description:
-        "Các sản phẩm trong hệ sinh thái Hi Daniel! và tình trạng hiện tại của từng sản phẩm: Dan Platform, PLAY, LIVE, STUDIO, Insights, Access và LMS.",
+        "Các sản phẩm trong hệ sinh thái Hi Daniel! và tình trạng hiện tại của từng sản phẩm: Dan Platform, PLAY, LIVE, STUDIO, Insight, Access và LMS.",
     },
     eyebrow: "Hệ sinh thái",
     title: "Các sản phẩm của Hi Daniel!",
@@ -62,14 +62,14 @@ export const pagesVi: Record<PageSlug, Page> = {
             caption: "Giới hạn hiện tại: chưa xuất được gói SCORM hay PDF.",
           },
           {
-            title: "Hi Daniel! Insights",
+            title: "Hi Daniel! Insight",
             status: "planned",
             text: "Phân tích dữ liệu học tập cho giáo viên và nhà trường. Chưa mở; sẽ chỉ ra mắt sau khi hoàn tất các hạng mục an toàn dữ liệu.",
           },
           {
             title: "Hi Daniel! Access",
             status: "planned",
-            text: "Lớp truy cập chung cho cả hệ sinh thái. Chi tiết sẽ được công bố khi phạm vi được chốt.",
+            text: "Chấm bài thi tự động bằng AI. Đang chờ phiên bản chính thức; chi tiết sẽ được công bố khi phạm vi được chốt.",
           },
           {
             title: "Hi Daniel! LMS",
@@ -227,7 +227,7 @@ export const pagesVi: Record<PageSlug, Page> = {
     sections: [
       {
         faq: [
-          { q: "Hi Daniel! là gì?", a: "Là hệ sinh thái công cụ cho việc dạy và học, gồm Dan Platform, PLAY, LIVE, STUDIO, Insights, Access và LMS. Mỗi sản phẩm có tình trạng riêng, xem ở trang Sản phẩm." },
+          { q: "Hi Daniel! là gì?", a: "Là hệ sinh thái công cụ cho việc dạy và học, gồm Dan Platform, PLAY, LIVE, STUDIO, Insight, Access và LMS. Mỗi sản phẩm có tình trạng riêng, xem ở trang Sản phẩm." },
           { q: "Tôi có thể tạo tài khoản ngay không?", a: "Chưa. Hiện không mở đăng ký công khai. Quyền truy cập Beta do Hi Daniel! cấp cho nhóm được mời." },
           { q: "Beta kín là gì?", a: "Là giai đoạn thử nghiệm có kiểm soát với một nhóm người dùng được mời, trước khi mở rộng." },
           { q: "LMS đã sử dụng được chưa?", a: "Chưa. LMS đang được lên kế hoạch và chưa mở công khai; các tính năng ở trang LMS chưa được kiểm chứng trên bản phát hành." },

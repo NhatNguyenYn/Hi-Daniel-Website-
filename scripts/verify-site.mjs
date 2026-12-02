@@ -5,15 +5,16 @@
 // - claim guard: wording that would promise open registration / unverified capability must not return
 import { readdirSync, readFileSync, statSync, existsSync } from "node:fs";
 import { join, relative } from "node:path";
+import { fileURLToPath } from "node:url";
 
-const OUT = new URL("../out/", import.meta.url).pathname;
+const OUT = fileURLToPath(new URL("../out/", import.meta.url));
 const HOST = "https://www.hidaniel.io.vn";
 const errors = [];
 const fail = (m) => errors.push(m);
 
 const walk = (d) => readdirSync(d).flatMap((f) => (statSync(join(d, f)).isDirectory() ? walk(join(d, f)) : [join(d, f)]));
 const files = walk(OUT);
-const pages = files.filter((f) => f.endsWith("index.html")).map((f) => ({ file: f, path: "/" + relative(OUT, f).replace(/index\.html$/, "") }));
+const pages = files.filter((f) => f.endsWith("index.html")).map((f) => ({ file: f, path: "/" + relative(OUT, f).replaceAll("\\", "/").replace(/index\.html$/, "") }));
 
 const resolves = (p) => {
   const clean = decodeURI(p.split("#")[0].split("?")[0]);

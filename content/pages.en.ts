@@ -25,7 +25,7 @@ export const pagesEn: Record<PageSlug, Page> = {
     meta: {
       title: "Products — Hi Daniel!",
       description:
-        "The products in the Hi Daniel! ecosystem and the current status of each: Dan Platform, PLAY, LIVE, STUDIO, Insights, Access and LMS.",
+        "The products in the Hi Daniel! ecosystem and the current status of each: Dan Platform, PLAY, LIVE, STUDIO, Insight, Access and LMS.",
     },
     eyebrow: "Ecosystem",
     title: "The Hi Daniel! products",
@@ -61,14 +61,14 @@ export const pagesEn: Record<PageSlug, Page> = {
             caption: "Current limits: no SCORM or PDF export yet.",
           },
           {
-            title: "Hi Daniel! Insights",
+            title: "Hi Daniel! Insight",
             status: "planned",
             text: "Learning analytics for teachers and schools. Not open; it will launch only after the data-safety items are done.",
           },
           {
             title: "Hi Daniel! Access",
             status: "planned",
-            text: "A shared access layer for the whole ecosystem. Details will be published once the scope is settled.",
+            text: "AI-powered exam grading. Waiting for its official release; details will be published once the scope is settled.",
           },
           {
             title: "Hi Daniel! LMS",
@@ -226,7 +226,7 @@ export const pagesEn: Record<PageSlug, Page> = {
     sections: [
       {
         faq: [
-          { q: "What is Hi Daniel!?", a: "An ecosystem of tools for teaching and learning: Dan Platform, PLAY, LIVE, STUDIO, Insights, Access and LMS. Each product has its own status; see the Products page." },
+          { q: "What is Hi Daniel!?", a: "An ecosystem of tools for teaching and learning: Dan Platform, PLAY, LIVE, STUDIO, Insight, Access and LMS. Each product has its own status; see the Products page." },
           { q: "Can I create an account now?", a: "Not yet. Public sign-up is not open. Beta access is granted by Hi Daniel! to an invited group." },
           { q: "What is a closed Beta?", a: "A controlled testing phase with a group of invited users, before wider access." },
           { q: "Can I use the LMS yet?", a: "No. The LMS is planned and not open to the public; the features on the LMS page are not verified on a release." },

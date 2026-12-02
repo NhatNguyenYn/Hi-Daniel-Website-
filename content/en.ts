@@ -14,7 +14,7 @@ const en: Dictionary = {
       { label: "Features", href: "#features" },
       { label: "Solutions", href: "/en/solutions/" },
       { label: "Courses", href: "lms:/courses" },
-      { label: "Pricing", href: "#pricing" },
+      { label: "Pricing", href: "/en/pricing/" },
       { label: "Blog", href: "/en/blog/" },
       { label: "Help", href: "/en/help/" },
     ],
@@ -111,7 +111,7 @@ const en: Dictionary = {
       },
       {
         key: "insights",
-        name: "Hi Daniel! Insights",
+        name: "Hi Daniel! Insight",
         tagline: "Learning analytics",
         description:
           "Real-time reports spot learners who need help early and measure the impact of every course.",
@@ -170,41 +170,6 @@ const en: Dictionary = {
     ],
   },
 
-  pricing: {
-    eyebrow: "Pricing",
-    note: "Indicative prices — not an official price list. Plans and prices are not on sale yet.",
-    title: "Simple, transparent, built for every size.",
-    monthly: "Monthly",
-    yearly: "Yearly",
-    save: "Save 20%",
-    perMonth: "/mo",
-    popular: "Most popular",
-    plans: [
-      {
-        name: "Starter",
-        desc: "For teachers and small classes",
-        monthly: "$0",
-        yearly: "$0",
-        cta: "About the Beta",
-        href: "/en/beta/",
-        features: ["Up to 50 learners", "3 courses", "Auto-grading"],
-      },
-      {
-        name: "Pro",
-        desc: "For growing academies",
-        monthly: "$21",
-        yearly: "$17",
-        features: ["Unlimited learners", "Hi Daniel! Live", "Advanced reports", "Custom domain"],
-      },
-      {
-        name: "Enterprise",
-        desc: "For schools and companies",
-        monthly: "Custom",
-        yearly: "Custom",
-        features: ["Everything in Pro", "SSO & advanced roles", "Private / on-premise deployment", "24/7 support & 99.9% SLA"],
-      },
-    ],
-  },
 
   cta: {
     title: "Ready to say “Hi” to a new way of learning?",
@@ -298,7 +263,7 @@ const en: Dictionary = {
           { label: "All products", href: "/en/products/" },
           { label: "Dan Platform", href: "/en/products/#dan-platform" },
           { label: "LMS", href: "/en/lms/" },
-          { label: "Pricing", href: "/en/#pricing" },
+          { label: "Pricing", href: "/en/pricing/" },
         ],
       },
       {

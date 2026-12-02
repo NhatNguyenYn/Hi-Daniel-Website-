@@ -15,7 +15,7 @@ const vi = {
       { label: "Tính năng", href: "#features" },
       { label: "Giải pháp", href: "/solutions/" },
       { label: "Khóa học", href: "lms:/courses" },
-      { label: "Bảng giá", href: "#pricing" },
+      { label: "Bảng giá", href: "/pricing/" },
       { label: "Blog", href: "/blog/" },
       { label: "Trợ giúp", href: "/help/" },
     ],
@@ -115,7 +115,7 @@ const vi = {
       },
       {
         key: "insights",
-        name: "Hi Daniel! Insights",
+        name: "Hi Daniel! Insight",
         tagline: "Phân tích dữ liệu học tập",
         description:
           "Báo cáo thời gian thực giúp phát hiện sớm học viên cần hỗ trợ và đo hiệu quả từng khóa học.",
@@ -174,42 +174,6 @@ const vi = {
     ],
   },
 
-  pricing: {
-    eyebrow: "Bảng giá",
-    title: "Đơn giản, minh bạch, phù hợp mọi quy mô.",
-    // D-021-3: figures below are placeholders until the Owner confirms real pricing.
-    note: "Giá tham khảo — chưa phải bảng giá chính thức. Các gói và mức giá chưa được mở bán.",
-    monthly: "Theo tháng",
-    yearly: "Theo năm",
-    save: "Tiết kiệm 20%",
-    perMonth: "/tháng",
-    popular: "Phổ biến nhất",
-    plans: [
-      {
-        name: "Starter",
-        desc: "Cho giáo viên và lớp học nhỏ",
-        monthly: "0đ",
-        yearly: "0đ",
-        cta: "Tìm hiểu về Beta",
-        href: "/beta/",
-        features: ["Tối đa 50 học viên", "3 khóa học", "Chấm bài tự động"],
-      },
-      {
-        name: "Pro",
-        desc: "Cho trung tâm đang phát triển",
-        monthly: "499.000đ",
-        yearly: "399.000đ",
-        features: ["Không giới hạn học viên", "Hi Daniel! Live", "Báo cáo nâng cao", "Tên miền riêng"],
-      },
-      {
-        name: "Enterprise",
-        desc: "Cho trường học và doanh nghiệp",
-        monthly: "Liên hệ",
-        yearly: "Liên hệ",
-        features: ["Toàn bộ tính năng Pro", "SSO & phân quyền nâng cao", "Triển khai riêng (on-premise)", "Hỗ trợ 24/7 & SLA 99.9%"],
-      },
-    ],
-  },
 
   cta: {
     title: "Sẵn sàng nói “Hi” với cách học mới?",
@@ -304,7 +268,7 @@ const vi = {
           { label: "Tất cả sản phẩm", href: "/products/" },
           { label: "Dan Platform", href: "/products/#dan-platform" },
           { label: "LMS", href: "/lms/" },
-          { label: "Bảng giá", href: "/#pricing" },
+          { label: "Bảng giá", href: "/pricing/" },
         ],
       },
       {
