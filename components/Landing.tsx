@@ -60,7 +60,7 @@ export default function Landing({ locale }: { locale: Locale }) {
     <SmoothScroll>
       <div ref={root}>
         <Navbar t={t} locale={locale} />
-        <main>
+        <main id="main">
           <Hero t={t} locale={locale} />
           <Manifesto t={t} />
           <Products t={t} locale={locale} />

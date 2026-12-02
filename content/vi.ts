@@ -13,14 +13,15 @@ const vi = {
     links: [
       { label: "Sản phẩm", href: "#products" },
       { label: "Tính năng", href: "#features" },
-      { label: "LMS", href: "/lms/" },
+      { label: "Giải pháp", href: "/solutions/" },
       { label: "Khóa học", href: "lms:/courses" },
       { label: "Bảng giá", href: "#pricing" },
       { label: "Blog", href: "/blog/" },
+      { label: "Trợ giúp", href: "/help/" },
     ],
     login: "Đăng nhập",
     danLogin: "Đăng nhập Dan Platform",
-    cta: "Đăng ký miễn phí",
+    cta: "Quan tâm Beta",
     menu: "Menu",
   },
 
@@ -49,9 +50,9 @@ const vi = {
     titleLines: ["Học tập bừng sáng.", "Giảng dạy nhẹ tênh."],
     subtitle:
       "Một nền tảng duy nhất để tạo khóa học, dạy trực tuyến, chấm bài và theo dõi tiến bộ của từng học viên — nhanh, vui và cực kỳ dễ dùng.",
-    primary: "Bắt đầu miễn phí",
+    primary: "Tìm hiểu về Beta",
     secondary: "Khám phá sản phẩm",
-    note: "Không cần thẻ tín dụng",
+    note: "Beta kín dành cho nhóm được mời — chưa mở đăng ký công khai.",
   },
 
   mock: {
@@ -83,8 +84,8 @@ const vi = {
 
   products: {
     eyebrow: "Hệ sinh thái sản phẩm",
-    title: "Một nền tảng. Bốn sản phẩm.",
-    subtitle: "Dùng riêng từng sản phẩm hoặc kết hợp tất cả — khi từng sản phẩm ra mắt.",
+    title: "Một nền tảng. Năm công cụ lớn.",
+    subtitle: "Dan Platform cùng năm công cụ: LMS, Insight, Studio, Live và Access. Dùng riêng hoặc kết hợp — khi từng công cụ ra mắt.",
     items: [
       {
         key: "lms",
@@ -98,9 +99,11 @@ const vi = {
         key: "live",
         name: "Hi Daniel! Live",
         tagline: "Lớp học trực tuyến sống động",
+        // REM-018 Option A (approved): LIVE stays link-based in V1.0 — no native video,
+        // whiteboard, recording or breakout rooms are claimed.
         description:
-          "Video HD, bảng trắng tương tác, chia nhóm thảo luận và điểm danh tự động — không cần cài thêm phần mềm.",
-        points: ["Bảng trắng cộng tác", "Ghi hình & phụ đề tự động", "Chia phòng thảo luận"],
+          "Tổ chức buổi học trực tuyến qua liên kết Zoom hoặc Google Meet, kèm bảng xếp hạng thời gian thực ngay trong lớp.",
+        points: ["Học qua liên kết Zoom / Google Meet", "Bảng xếp hạng trong lớp"],
       },
       {
         key: "studio",
@@ -112,13 +115,21 @@ const vi = {
       },
       {
         key: "insights",
-        name: "Hi Daniel! Insights",
+        name: "Hi Daniel! Insight",
         tagline: "Phân tích dữ liệu học tập",
         description:
           "Báo cáo thời gian thực giúp phát hiện sớm học viên cần hỗ trợ và đo hiệu quả từng khóa học.",
         points: ["Cảnh báo học viên tụt lại", "Báo cáo cho phụ huynh", "Dashboard cho ban giám hiệu"],
       },
+      {
+        key: "access",
+        name: "Hi Daniel! Access",
+        tagline: "Công cụ lớn thứ năm",
+        description: "Một trong năm công cụ lớn của hệ sinh thái, đang được hoàn thiện. Chức năng và thời điểm ra mắt sẽ được công bố khi sẵn sàng.",
+        points: [],
+      },
     ],
+    inProgress: "Đang được hoàn thiện",
     learnMore: "Tìm hiểu thêm",
     comingSoon: "Sắp ra mắt",
   },
@@ -173,43 +184,25 @@ const vi = {
 
   pricing: {
     eyebrow: "Bảng giá",
-    title: "Đơn giản, minh bạch, phù hợp mọi quy mô.",
-    monthly: "Theo tháng",
-    yearly: "Theo năm",
-    save: "Tiết kiệm 20%",
+    title: "Bảng giá V1.0.",
+    // Pricing V1.0 confirmed by the Owner. Plan benefits are NOT specified yet, so none are invented here.
+    note: "Bảng giá V1.0. Các gói chưa mở đăng ký công khai; chi tiết quyền lợi từng gói sẽ được công bố.",
     perMonth: "/tháng",
-    popular: "Phổ biến nhất",
+    contact: "Liên hệ",
+    more: "Xem thêm chi tiết",
     plans: [
-      {
-        name: "Starter",
-        desc: "Cho giáo viên và lớp học nhỏ",
-        monthly: "0đ",
-        yearly: "0đ",
-        cta: "Bắt đầu miễn phí",
-        href: "lms:/register",
-        features: ["Tối đa 50 học viên", "3 khóa học", "Chấm bài tự động"],
-      },
-      {
-        name: "Pro",
-        desc: "Cho trung tâm đang phát triển",
-        monthly: "499.000đ",
-        yearly: "399.000đ",
-        features: ["Không giới hạn học viên", "Hi Daniel! Live", "Báo cáo nâng cao", "Tên miền riêng"],
-      },
-      {
-        name: "Enterprise",
-        desc: "Cho trường học và doanh nghiệp",
-        monthly: "Liên hệ",
-        yearly: "Liên hệ",
-        features: ["Toàn bộ tính năng Pro", "SSO & phân quyền nâng cao", "Triển khai riêng (on-premise)", "Hỗ trợ 24/7 & SLA 99.9%"],
-      },
+      { name: "Free", price: "0đ" },
+      { name: "Plus", price: "149.000đ" },
+      { name: "Pro", price: "349.000đ" },
+      { name: "Ultra", price: "549.000đ" },
+      { name: "Enterprise", price: "Liên hệ" },
     ],
   },
 
   cta: {
     title: "Sẵn sàng nói “Hi” với cách học mới?",
-    subtitle: "Tạo lớp học đầu tiên của bạn. Miễn phí cho lớp nhỏ.",
-    primary: "Tạo tài khoản miễn phí",
+    subtitle: "Beta kín đang dành cho nhóm được mời. Xem phạm vi thử nghiệm và tình trạng từng sản phẩm.",
+    primary: "Tìm hiểu về Beta",
   },
 
   // REM-005 U10 (MP08 final stabilization, patch 21): the LMS capabilities
@@ -296,23 +289,23 @@ const vi = {
       {
         title: "Sản phẩm",
         links: [
+          { label: "Tất cả sản phẩm", href: "/products/" },
+          { label: "Dan Platform", href: "/products/#dan-platform" },
           { label: "LMS", href: "/lms/" },
-          { label: "Live" },
-          { label: "Studio" },
-          { label: "Insights" },
+          { label: "Bảng giá", href: "/pricing/" },
         ],
       },
       {
         title: "Giải pháp",
-        links: [{ label: "Trường học" }, { label: "Trung tâm" }, { label: "Doanh nghiệp" }, { label: "Giáo viên tự do" }],
+        links: [{ label: "Trường học", href: "/solutions/" }, { label: "Trung tâm", href: "/solutions/" }, { label: "Doanh nghiệp", href: "/solutions/" }, { label: "Giáo viên tự do", href: "/solutions/" }],
       },
       {
         title: "Tài nguyên",
-        links: [{ label: "Blog", href: "/blog/" }, { label: "Trung tâm trợ giúp" }, { label: "Webinar" }, { label: "Tài liệu API" }],
+        links: [{ label: "Blog", href: "/blog/" }, { label: "Trung tâm trợ giúp", href: "/help/" }],
       },
       {
         title: "Công ty",
-        links: [{ label: "Về chúng tôi" }, { label: "Tuyển dụng" }, { label: "Liên hệ" }, { label: "Báo chí" }],
+        links: [{ label: "Về chúng tôi", href: "/about/" }, { label: "Liên hệ", href: "/contact/" }, { label: "Beta", href: "/beta/" }],
       },
     ],
     rights: "© 2026 Hi Daniel! Bảo lưu mọi quyền.",

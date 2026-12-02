@@ -12,14 +12,15 @@ const en: Dictionary = {
     links: [
       { label: "Products", href: "#products" },
       { label: "Features", href: "#features" },
-      { label: "LMS", href: "/en/lms/" },
+      { label: "Solutions", href: "/en/solutions/" },
       { label: "Courses", href: "lms:/courses" },
       { label: "Pricing", href: "#pricing" },
-      { label: "Blog", href: "/blog/" },
+      { label: "Blog", href: "/en/blog/" },
+      { label: "Help", href: "/en/help/" },
     ],
     login: "Log in",
     danLogin: "Log in to Dan Platform",
-    cta: "Sign up free",
+    cta: "Join the Beta",
     menu: "Menu",
   },
 
@@ -47,9 +48,9 @@ const en: Dictionary = {
     titleLines: ["Learning, lit up.", "Teaching, made light."],
     subtitle:
       "One platform to build courses, teach live, grade work and follow every learner's progress — fast, fun and ridiculously easy to use.",
-    primary: "Get started free",
+    primary: "About the Beta",
     secondary: "Explore the products",
-    note: "No credit card required",
+    note: "The closed Beta is for invited users — public sign-up is not open.",
   },
 
   mock: {
@@ -81,8 +82,8 @@ const en: Dictionary = {
 
   products: {
     eyebrow: "The product family",
-    title: "One platform. Four products.",
-    subtitle: "Use each product on its own or all together — as each one launches.",
+    title: "One platform. Five major tools.",
+    subtitle: "Dan Platform plus five tools: LMS, Insight, Studio, Live and Access. Use them on their own or together — as each one launches.",
     items: [
       {
         key: "lms",
@@ -97,8 +98,8 @@ const en: Dictionary = {
         name: "Hi Daniel! Live",
         tagline: "Live classes that feel alive",
         description:
-          "HD video, an interactive whiteboard, breakout rooms and automatic attendance — nothing extra to install.",
-        points: ["Collaborative whiteboard", "Recording & auto captions", "Breakout rooms"],
+          "Run online sessions through Zoom or Google Meet links, with a real-time leaderboard right in the class.",
+        points: ["Sessions via Zoom / Google Meet links", "In-class leaderboard"],
       },
       {
         key: "studio",
@@ -110,13 +111,21 @@ const en: Dictionary = {
       },
       {
         key: "insights",
-        name: "Hi Daniel! Insights",
+        name: "Hi Daniel! Insight",
         tagline: "Learning analytics",
         description:
           "Real-time reports spot learners who need help early and measure the impact of every course.",
         points: ["At-risk learner alerts", "Parent reports", "Leadership dashboards"],
       },
+      {
+        key: "access",
+        name: "Hi Daniel! Access",
+        tagline: "The fifth major tool",
+        description: "One of the five major tools of the ecosystem, being finished. Its features and launch timing will be published when it is ready.",
+        points: [],
+      },
     ],
+    inProgress: "Being finished",
     learnMore: "Learn more",
     comingSoon: "Coming soon",
   },
@@ -171,43 +180,24 @@ const en: Dictionary = {
 
   pricing: {
     eyebrow: "Pricing",
-    title: "Simple, transparent, built for every size.",
-    monthly: "Monthly",
-    yearly: "Yearly",
-    save: "Save 20%",
+    title: "Pricing V1.0.",
+    note: "Pricing V1.0. Plans are not open for public sign-up yet; the detailed benefits of each plan will be published.",
     perMonth: "/mo",
-    popular: "Most popular",
+    contact: "Contact us",
+    more: "See more details",
     plans: [
-      {
-        name: "Starter",
-        desc: "For teachers and small classes",
-        monthly: "$0",
-        yearly: "$0",
-        cta: "Start free",
-        href: "lms:/register",
-        features: ["Up to 50 learners", "3 courses", "Auto-grading"],
-      },
-      {
-        name: "Pro",
-        desc: "For growing academies",
-        monthly: "$21",
-        yearly: "$17",
-        features: ["Unlimited learners", "Hi Daniel! Live", "Advanced reports", "Custom domain"],
-      },
-      {
-        name: "Enterprise",
-        desc: "For schools and companies",
-        monthly: "Custom",
-        yearly: "Custom",
-        features: ["Everything in Pro", "SSO & advanced roles", "Private / on-premise deployment", "24/7 support & 99.9% SLA"],
-      },
+      { name: "Free", price: "0đ" },
+      { name: "Plus", price: "149,000đ" },
+      { name: "Pro", price: "349,000đ" },
+      { name: "Ultra", price: "549,000đ" },
+      { name: "Enterprise", price: "Contact us" },
     ],
   },
 
   cta: {
     title: "Ready to say “Hi” to a new way of learning?",
-    subtitle: "Create your first class. Free for small classes.",
-    primary: "Create a free account",
+    subtitle: "The closed Beta is for invited users. See the scope of testing and the status of each product.",
+    primary: "About the Beta",
   },
 
   // REM-005 U10 (MP08 final stabilization, patch 21): the LMS capabilities
@@ -293,23 +283,23 @@ const en: Dictionary = {
       {
         title: "Product",
         links: [
+          { label: "All products", href: "/en/products/" },
+          { label: "Dan Platform", href: "/en/products/#dan-platform" },
           { label: "LMS", href: "/en/lms/" },
-          { label: "Live" },
-          { label: "Studio" },
-          { label: "Insights" },
+          { label: "Pricing", href: "/en/pricing/" },
         ],
       },
       {
         title: "Solutions",
-        links: [{ label: "Schools" }, { label: "Academies" }, { label: "Companies" }, { label: "Independent teachers" }],
+        links: [{ label: "Schools", href: "/en/solutions/" }, { label: "Academies", href: "/en/solutions/" }, { label: "Companies", href: "/en/solutions/" }, { label: "Independent teachers", href: "/en/solutions/" }],
       },
       {
         title: "Resources",
-        links: [{ label: "Blog", href: "/blog/" }, { label: "Help center" }, { label: "Webinars" }, { label: "API docs" }],
+        links: [{ label: "Blog", href: "/en/blog/" }, { label: "Help center", href: "/en/help/" }],
       },
       {
         title: "Company",
-        links: [{ label: "About" }, { label: "Careers" }, { label: "Contact" }, { label: "Press" }],
+        links: [{ label: "About", href: "/en/about/" }, { label: "Contact", href: "/en/contact/" }, { label: "Beta", href: "/en/beta/" }],
       },
     ],
     rights: "© 2026 Hi Daniel! All rights reserved.",

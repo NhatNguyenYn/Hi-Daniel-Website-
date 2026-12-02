@@ -42,7 +42,7 @@ export default function LmsPage({ locale }: { locale: Locale }) {
   return (
     <>
       <Navbar t={t} locale={locale} onLanding={false} alternates={lmsProductPath} />
-      <main>
+      <main id="main">
         <section className="relative overflow-hidden pt-32 pb-20 sm:pt-40 sm:pb-28">
           <div
             aria-hidden
@@ -78,7 +78,7 @@ export default function LmsPage({ locale }: { locale: Locale }) {
               <NotLive text={p.notLive} />
               </>
             )}
-            <p className="mt-5 text-[13px] text-navy-900/45">{p.note}</p>
+            <p className="mt-5 text-[13px] text-navy-900/65">{p.note}</p>
           </div>
         </section>
 
@@ -96,7 +96,7 @@ export default function LmsPage({ locale }: { locale: Locale }) {
                     <h3 className="mt-5 text-xl font-bold text-navy-900">{f.title}</h3>
                     {/* REM-005 U10 (patch 21): every LMS feature is planned —
                         no executed verification (REM-013 not authorized). */}
-                    <span className="mt-3 inline-flex w-fit rounded-full bg-navy-900/5 px-3 py-1 text-[13px] font-semibold text-navy-900/55">
+                    <span className="mt-3 inline-flex w-fit rounded-full bg-navy-900/5 px-3 py-1 text-[13px] font-semibold text-navy-900/70">
                       {p.comingSoon}
                     </span>
                     <p className="mt-2 text-[15px] leading-relaxed text-navy-900/65">{f.text}</p>
@@ -113,11 +113,11 @@ export default function LmsPage({ locale }: { locale: Locale }) {
             <ol className="mt-14 grid gap-6 lg:grid-cols-3">
               {p.roles.map((r, i) => (
                 <li key={r.name} className="rounded-[28px] bg-white p-7 ring-1 ring-navy-900/5">
-                  <span className="text-sm font-bold text-flame-500">0{i + 1}</span>
+                  <span className="text-sm font-bold text-flame-700">0{i + 1}</span>
                   <h3 className="mt-2 text-2xl font-extrabold tracking-tight text-navy-900">{r.name}</h3>
                   {/* REM-005 U10 (patch 21): every LMS role space is planned —
                       no executed verification (REM-013 not authorized). */}
-                  <span className="mt-3 inline-flex w-fit rounded-full bg-navy-900/5 px-3 py-1 text-[13px] font-semibold text-navy-900/55">
+                  <span className="mt-3 inline-flex w-fit rounded-full bg-navy-900/5 px-3 py-1 text-[13px] font-semibold text-navy-900/70">
                     {p.comingSoon}
                   </span>
                   <p className="mt-3 text-[15px] leading-relaxed text-navy-900/65">{r.text}</p>

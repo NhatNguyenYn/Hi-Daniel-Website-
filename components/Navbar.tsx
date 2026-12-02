@@ -7,9 +7,9 @@ import Logo from "./Logo";
 import SmartLink from "./SmartLink";
 import { useLenis, useScrollTo } from "./SmoothScroll";
 import { gsap, useGSAP } from "@/lib/gsap";
-import { resolveHref } from "@/lib/lms";
+import { resolveHref, LMS_URL } from "@/lib/lms";
 import { danLoginHref } from "@/lib/dan-platform";
-import { localePath, type Dictionary, type Locale } from "@/content";
+import { localePath, pagePath, type Dictionary, type Locale } from "@/content";
 
 type NavbarProps = {
   t: Dictionary;
@@ -80,8 +80,12 @@ export default function Navbar({ t, locale, onLanding = true, alternates = local
 
   const other: Locale = locale === "vi" ? "en" : "vi";
   const hrefOf = (href: string) => (href.startsWith("#") && !onLanding ? localePath[locale] + href : resolveHref(href, locale));
-  const loginHref = resolveHref("lms:/login", locale);
-  const registerHref = resolveHref("lms:/register", locale);
+  // Public registration is NOT authorized: the main button leads to the Beta page, and the
+  // LMS log-in link exists only once a real LMS address is configured.
+  const loginHref = LMS_URL ? resolveHref("lms:/login", locale) : null;
+  const registerHref = pagePath("beta", locale);
+  // "lms:" links (e.g. Courses) would just loop back to the LMS info page without a real LMS.
+  const links = t.nav.links.filter((l) => LMS_URL || !l.href.startsWith("lms:"));
   const danHref = danLoginHref;
 
   return (
@@ -97,14 +101,14 @@ export default function Navbar({ t, locale, onLanding = true, alternates = local
             scrolled || open ? "glass border-b border-navy-900/5 shadow-[0_8px_30px_-20px_rgb(10_26_71/0.35)]" : ""
           }`}
         >
-          <nav className="container-x flex h-16 items-center justify-between gap-6">
+          <nav aria-label="Main" className="container-x flex h-16 items-center justify-between gap-6">
             <Link href={localePath[locale]} aria-label="Hi Daniel!" onClick={(e) => onNav(e, "#top")}>
               <Logo />
             </Link>
 
             {/* Desktop links from 1280px: below that the row (6 links + language + log in + sign up) wraps. */}
             <ul className="hidden items-center gap-1 xl:flex">
-              {t.nav.links.map((l) => (
+              {links.map((l) => (
                 <li key={l.href}>
                   <SmartLink
                     href={hrefOf(l.href)}
@@ -120,9 +124,11 @@ export default function Navbar({ t, locale, onLanding = true, alternates = local
 
             <div className="flex items-center gap-2">
               <LangSwitch locale={locale} alternates={alternates} />
-              <SmartLink href={loginHref} className="hidden px-3 text-[14.5px] font-medium whitespace-nowrap text-navy-900/80 hover:text-navy-900 md:inline">
-                {t.nav.login}
-              </SmartLink>
+              {loginHref && (
+                <SmartLink href={loginHref} className="hidden px-3 text-[14.5px] font-medium whitespace-nowrap text-navy-900/80 hover:text-navy-900 md:inline">
+                  {t.nav.login}
+                </SmartLink>
+              )}
               <SmartLink href={registerHref} className="btn-primary hidden !px-5 !py-2.5 !text-sm whitespace-nowrap sm:inline-flex">
                 {t.nav.cta}
               </SmartLink>
@@ -155,7 +161,7 @@ export default function Navbar({ t, locale, onLanding = true, alternates = local
       {open && (
         <div data-lenis-prevent className="glass fixed inset-0 z-40 overflow-y-auto pt-24 pb-10 xl:hidden">
           <ul className="container-x flex flex-col gap-2">
-            {t.nav.links.map((l) => (
+            {links.map((l) => (
               <li key={l.href} data-mobile-link>
                 <SmartLink
                   href={hrefOf(l.href)}
@@ -172,11 +178,13 @@ export default function Navbar({ t, locale, onLanding = true, alternates = local
                 {t.nav.cta}
               </SmartLink>
             </li>
-            <li data-mobile-link className="pt-2">
-              <SmartLink href={loginHref} className="btn-ghost w-full">
-                {t.nav.login}
-              </SmartLink>
-            </li>
+            {loginHref && (
+              <li data-mobile-link className="pt-2">
+                <SmartLink href={loginHref} className="btn-ghost w-full">
+                  {t.nav.login}
+                </SmartLink>
+              </li>
+            )}
             {danHref && (
               <li data-mobile-link className="pt-2">
                 <SmartLink href={danHref} className="btn-ghost w-full">

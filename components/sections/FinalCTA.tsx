@@ -6,8 +6,7 @@ import { gsap, useGSAP, MOTION_OK } from "@/lib/gsap";
 import SplitReveal from "../anim/SplitReveal";
 import { LogoMark } from "../Logo";
 import SmartLink from "../SmartLink";
-import { resolveHref } from "@/lib/lms";
-import type { Dictionary, Locale } from "@/content";
+import { pagePath, type Dictionary, type Locale } from "@/content";
 
 /** The card grows from an inset rounded panel to full-bleed as you scroll in. */
 export default function FinalCTA({ t, locale }: { t: Dictionary; locale: Locale }) {
@@ -60,7 +59,7 @@ export default function FinalCTA({ t, locale }: { t: Dictionary; locale: Locale 
             {t.cta.subtitle}
           </p>
           <div data-reveal className="mt-10 flex flex-col gap-3 sm:flex-row">
-            <SmartLink href={resolveHref("lms:/register", locale)} className="btn group bg-navy-900 text-white shadow-[0_15px_40px_-12px_rgb(10_26_71/.7)] hover:-translate-y-0.5 hover:bg-navy-800">
+            <SmartLink href={pagePath("beta", locale)} className="btn group bg-navy-900 text-white shadow-[0_15px_40px_-12px_rgb(10_26_71/.7)] hover:-translate-y-0.5 hover:bg-navy-800">
               {t.cta.primary}
               <ArrowRight size={18} className="transition-transform group-hover:translate-x-1" />
             </SmartLink>

@@ -27,11 +27,11 @@ export default function Footer({ t, locale, alternate }: { t: Dictionary; locale
                       {/* REM-021 (L-05): links without a destination render as plain
                           text, never as a dead "#" link. */}
                       {l.href ? (
-                        <SmartLink href={l.href} className="text-[14.5px] text-white/50 transition-colors hover:text-flame-400">
+                        <SmartLink href={l.href} className="text-[14.5px] text-white/60 transition-colors hover:text-flame-400">
                           {l.label}
                         </SmartLink>
                       ) : (
-                        <span className="text-[14.5px] text-white/50">{l.label}</span>
+                        <span className="text-[14.5px] text-white/60">{l.label}</span>
                       )}
                     </li>
                   ))}
@@ -41,7 +41,7 @@ export default function Footer({ t, locale, alternate }: { t: Dictionary; locale
           </div>
         </div>
 
-        <div className="mt-20 flex flex-col items-start justify-between gap-4 border-t border-white/10 py-8 text-sm text-white/45 sm:flex-row sm:items-center">
+        <div className="mt-20 flex flex-col items-start justify-between gap-4 border-t border-white/10 py-8 text-sm text-white/60 sm:flex-row sm:items-center">
           <span>{t.footer.rights}</span>
           {/* REM-021 (L-05): legal links removed — no Terms/Privacy/Cookie pages
               exist. They return as real links only when the pages exist. */}
