@@ -115,7 +115,7 @@ const vi = {
       },
       {
         key: "insights",
-        name: "Hi Daniel! Insights",
+        name: "Hi Daniel! Insight",
         tagline: "Phân tích dữ liệu học tập",
         description:
           "Báo cáo thời gian thực giúp phát hiện sớm học viên cần hỗ trợ và đo hiệu quả từng khóa học.",

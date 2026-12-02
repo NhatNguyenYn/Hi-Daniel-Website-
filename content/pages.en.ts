@@ -25,7 +25,7 @@ export const pagesEn: Record<PageSlug, Page> = {
     meta: {
       title: "Products — Hi Daniel!",
       description:
-        "The products in the Hi Daniel! ecosystem and the current status of each: Dan Platform, PLAY, LIVE, STUDIO, Insights, Access and LMS.",
+        "The products in the Hi Daniel! ecosystem and the current status of each: Dan Platform (including the PLAY module) and 5 major tools: LMS, Insight, Studio, Live, Access.",
     },
     eyebrow: "Ecosystem",
     title: "The Hi Daniel! products",
@@ -39,14 +39,8 @@ export const pagesEn: Record<PageSlug, Page> = {
             title: "Dan Platform",
             status: "closedBeta",
             text: "A training and engagement platform for teachers, lecturers and training organisations: classes, quizzes, surveys, polls, discussions and interactive games.",
-            points: ["Dan Training · Dan Survey · Dan Polling · Dan Discussion · Dan Gamification", "Players join a game with a PIN or a QR code"],
+            points: ["Dan Training · Dan Survey · Dan Polling · Dan Discussion · Dan Gamification", "Players join a game with a PIN or a QR code", "Dan PLAY: an interactive game module inside Dan Platform (coming soon)"],
             caption: "Current limits: not public yet; not verified for very large classes.",
-          },
-          {
-            title: "Hi Daniel! PLAY",
-            status: "comingSoon",
-            text: "Learning through interactive classroom games, connected to Dan Platform. Being finished for the testing phase.",
-            caption: "Feature details will be published when a test version exists.",
           },
           {
             title: "Hi Daniel! LIVE",
@@ -61,14 +55,14 @@ export const pagesEn: Record<PageSlug, Page> = {
             caption: "Current limits: no SCORM or PDF export yet.",
           },
           {
-            title: "Hi Daniel! Insights",
+            title: "Hi Daniel! Insight",
             status: "planned",
-            text: "Learning analytics for teachers and schools. Not open; it will launch only after the data-safety items are done.",
+            text: "One of the 5 major tools: learning analytics for teachers and schools. Not open; it will launch only after the data-safety items are done.",
           },
           {
             title: "Hi Daniel! Access",
             status: "planned",
-            text: "A shared access layer for the whole ecosystem. Details will be published once the scope is settled.",
+            text: "One of the 5 major tools, being finished. Details will be published when it is ready.",
           },
           {
             title: "Hi Daniel! LMS",
@@ -107,7 +101,7 @@ export const pagesEn: Record<PageSlug, Page> = {
           {
             title: "Schools",
             text: "Manage classes, run quick in-class checks and surveys, and bring friendly competition into lessons.",
-            points: ["Dan Platform: classes, quizzes, surveys", "PLAY: learning through games (coming soon)"],
+            points: ["Dan Platform: classes, quizzes, surveys", "Dan PLAY: learning through games, a module inside Dan Platform (coming soon)"],
             href: "/en/products/",
             linkLabel: "See products",
           },
@@ -204,7 +198,7 @@ export const pagesEn: Record<PageSlug, Page> = {
         title: "What to know",
         cards: [
           { title: "No public sign-up yet", text: "There are no self-service accounts. Beta access is granted by Hi Daniel! to the invited group." },
-          { title: "Scope of testing", text: "The Beta focuses on Dan Platform and PLAY. Other products are not part of it." },
+          { title: "Scope of testing", text: "The Beta focuses on Dan Platform (including the PLAY module). Other products are not part of it." },
           { title: "Test data", text: "Please do not put real, important data into the Beta." },
         ],
       },
@@ -226,7 +220,7 @@ export const pagesEn: Record<PageSlug, Page> = {
     sections: [
       {
         faq: [
-          { q: "What is Hi Daniel!?", a: "An ecosystem of tools for teaching and learning: Dan Platform, PLAY, LIVE, STUDIO, Insights, Access and LMS. Each product has its own status; see the Products page." },
+          { q: "What is Hi Daniel!?", a: "An ecosystem of tools for teaching and learning: Dan Platform (including the PLAY module) and 5 major tools: LMS, Insight, Studio, Live, Access. Each product has its own status; see the Products page." },
           { q: "Can I create an account now?", a: "Not yet. Public sign-up is not open. Beta access is granted by Hi Daniel! to an invited group." },
           { q: "What is a closed Beta?", a: "A controlled testing phase with a group of invited users, before wider access." },
           { q: "Can I use the LMS yet?", a: "No. The LMS is planned and not open to the public; the features on the LMS page are not verified on a release." },

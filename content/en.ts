@@ -111,7 +111,7 @@ const en: Dictionary = {
       },
       {
         key: "insights",
-        name: "Hi Daniel! Insights",
+        name: "Hi Daniel! Insight",
         tagline: "Learning analytics",
         description:
           "Real-time reports spot learners who need help early and measure the impact of every course.",
