@@ -22,10 +22,13 @@ export function LogoMark({ className = "h-9 w-9", dark = false }: { className?: 
 
 export default function Logo({ dark = false, className = "", showWordmark = true }: Props) {
   return (
-    <span className={`inline-flex items-center gap-2 ${className}`}>
-      <LogoMark dark={dark} />
+    // shrink-0 + whitespace-nowrap: the wordmark must stay on one horizontal
+    // line. Without them the flex row in the navbar can shrink the wordmark
+    // and wrap it at the space, rendering "Hi" over "Daniel!".
+    <span className={`inline-flex shrink-0 items-center gap-2 whitespace-nowrap ${className}`}>
+      <LogoMark dark={dark} className="h-9 w-9 shrink-0" />
       {showWordmark && (
-        <span className={`text-[19px] font-extrabold tracking-[-0.02em] ${dark ? "text-white" : "text-navy-800"}`}>
+        <span className={`shrink-0 text-[19px] font-extrabold whitespace-nowrap tracking-[-0.02em] ${dark ? "text-white" : "text-navy-800"}`}>
           Hi Daniel<span className="text-flame-500">!</span>
         </span>
       )}
