@@ -17,7 +17,7 @@ import {
   type Billing,
 } from "@/config/pricing";
 import { fill, notOnSale, planCta, pricingVars } from "@/lib/pricing";
-import { PLAN_CARD_BACKGROUND, PlanBackgroundAnimator, PlanMark, PlanStrip } from "./PlanMark";
+import { PlanBackground, PlanMark, PlanStrip } from "./PlanMark";
 import type { PricingCopy } from "@/content/pricing.vi";
 import type { Locale } from "@/content";
 
@@ -110,8 +110,7 @@ export function BillingToggle({
 export function PlanGrid({ billing, copy, locale, headingLevel = "h3" }: { billing: Billing; copy: PricingCopy; locale: Locale; headingLevel?: "h2" | "h3" }) {
   const H = headingLevel;
   return (
-    <PlanBackgroundAnimator>
-      <ul className="grid items-stretch gap-5 sm:grid-cols-2 xl:grid-cols-4">
+    <ul className="grid items-stretch gap-5 sm:grid-cols-2 xl:grid-cols-4">
       {PLAN_IDS.map((id) => {
         const plan = PLANS[id];
         const c = copy.plans[id];
@@ -127,18 +126,19 @@ export function PlanGrid({ billing, copy, locale, headingLevel = "h3" }: { billi
           <li
             key={id}
             data-reveal
-            style={{ background: PLAN_CARD_BACKGROUND[id], backgroundSize: "200% 200%" }}
-            className={`plan-card-bg relative flex flex-col rounded-card p-7 ${
+            className={`relative flex flex-col rounded-card p-7 ${
               featured ? "shadow-card-hover ring-2 ring-flame-500" : ultra ? "ring-1 ring-line-strong" : "ring-1 ring-line"
             }`}
           >
             {featured && (
-              <span className="absolute -top-3.5 left-7 inline-flex items-center gap-1.5 rounded-full bg-navy-900 px-3.5 py-1 text-caption font-bold text-white">
+              <span className="absolute -top-3.5 left-7 z-20 inline-flex items-center gap-1.5 rounded-full bg-navy-900 px-3.5 py-1 text-caption font-bold text-white">
                 <span aria-hidden className="h-1.5 w-1.5 rounded-full bg-flame-400" />
                 {copy.card.recommended}
               </span>
             )}
 
+            <PlanBackground id={id} />
+            <div className="relative z-10 flex flex-1 flex-col">
             <PlanStrip id={id} />
             <PlanMark id={id} />
             <H className="text-title text-fg">{c.name}</H>
@@ -199,10 +199,10 @@ export function PlanGrid({ billing, copy, locale, headingLevel = "h3" }: { billi
                 );
               })}
             </ul>
+            </div>
           </li>
         );
       })}
       </ul>
-    </PlanBackgroundAnimator>
   );
 }

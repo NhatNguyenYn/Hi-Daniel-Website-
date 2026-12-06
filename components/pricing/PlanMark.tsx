@@ -30,66 +30,60 @@ export function PlanMark({ id }: { id: PlanId }) {
 }
 
 /**
- * Card backgrounds, one per plan — deliberately stronger than a pale tint
- * so the plan is identifiable at a glance. Free stays white; the paid
- * plans use saturated tints of their own colour. Text stays dark navy on
- * these tints.
+ * The whole card background, one per plan — deliberately stronger than a
+ * pale tint so the plan is identifiable at a glance. Free stays white;
+ * the paid plans use saturated tints of their own colour. Text stays
+ * dark navy on these tints.
  *
- * Each gradient repeats its colours (…A, B, A, B) and is rendered at
- * background-size 200% (see the `plan-card-bg` cards), so sliding its
- * background-position — see PlanBackgroundAnimator below — visibly moves
- * the colours across the whole card instead of just shifting a static
- * two-stop blend.
+ * This is a MOVING LAYER, not a background-position animation: the card
+ * contains an absolutely positioned layer (see PlanBackground) whose
+ * gradient is twice as wide as the card, and GSAP slides it left/right
+ * exactly like the strip below. That matters because animating
+ * background-position with GSAP did NOT move anything in a real browser
+ * — verified live twice (06/12 10:55 and 11:11): 0/180 and 0/320 sampled
+ * pixels changed over 10 seconds, with and without a useGSAP scope —
+ * while the strip's transform slide moved every time. So the background
+ * now uses the strip's proven technique instead.
  */
-export const PLAN_CARD_BACKGROUND: Record<PlanId, string> = {
-  free: "linear-gradient(135deg, #ffffff, #eef2ff, #ffffff, #eef2ff)",
-  plus: "linear-gradient(135deg, #ffd6e0, #ff8fa8, #ffd6e0, #ff8fa8)",
-  pro: "linear-gradient(135deg, #bcd8ff, #5ea8ff, #bcd8ff, #5ea8ff)",
-  ultra: "linear-gradient(135deg, #dcc6ff, #f0abfc, #ffc78f, #dcc6ff)",
+const PLAN_BG_LAYER_GRADIENT: Record<PlanId, string> = {
+  free: "linear-gradient(90deg, #ffffff, #eef2ff, #ffffff, #eef2ff)",
+  plus: "linear-gradient(90deg, #ffd6e0, #ff8fa8, #ffd6e0, #ff8fa8)",
+  pro: "linear-gradient(90deg, #bcd8ff, #5ea8ff, #bcd8ff, #5ea8ff)",
+  ultra: "linear-gradient(90deg, #dcc6ff, #f0abfc, #ffc78f, #dcc6ff)",
 };
 
 /**
- * Animates the whole card background — not just the strip on top.
- * Wrap the pricing grid with it (homepage section or pricing page):
- * GSAP slides every `.plan-card-bg` background-position from 0% to
- * 100% and back (yoyo, repeat -1, sine.inOut, staggered per card), so
- * the plan's main colour continuously travels across the card.
- * Skipped when the user prefers reduced motion (MOTION_OK).
- *
- * The wrapper is a `display: contents` div, so it adds no layout box,
- * but it IS the useGSAP scope: the `.plan-card-bg` selector is resolved
- * inside it. The previous version returned null with no scope, and the
- * tween never reached the cards — verified live 06/12 10:55: the strip
- * (scoped per card) moved, the background (unscoped) stayed static at
- * 0/180 sampled pixels over 10 seconds.
+ * Animated card background layer. Render it as the first child of a plan
+ * card (before the content wrapper) — it fills the card (absolute
+ * inset-0, same rounded corners) and sits behind the content, which must
+ * be wrapped in a relative z-10 container. GSAP slides the 200%-wide
+ * gradient layer from xPercent 0 to -50 and back (yoyo, repeat -1,
+ * sine.inOut, 3s), so the plan's main colour continuously travels
+ * across the whole card. Skipped under prefers-reduced-motion (MOTION_OK);
+ * without JS motion the layer still shows the gradient statically.
  */
-export function PlanBackgroundAnimator({ children }: { children: React.ReactNode }) {
-  const rootRef = useRef<HTMLDivElement>(null);
+export function PlanBackground({ id }: { id: PlanId }) {
+  const rootRef = useRef<HTMLSpanElement>(null);
 
   useGSAP(
     () => {
       if (!window.matchMedia(MOTION_OK).matches) return;
       gsap.fromTo(
-        ".plan-card-bg",
-        { backgroundPosition: "0% 0%" },
-        {
-          backgroundPosition: "100% 0%",
-          duration: 3,
-          ease: "sine.inOut",
-          yoyo: true,
-          repeat: -1,
-          stagger: 0.35,
-          overwrite: "auto",
-        },
+        ".plan-bg-inner",
+        { xPercent: 0 },
+        { xPercent: -50, duration: 3, ease: "sine.inOut", yoyo: true, repeat: -1, overwrite: "auto" },
       );
     },
     { scope: rootRef },
   );
 
   return (
-    <div ref={rootRef} className="contents">
-      {children}
-    </div>
+    <span ref={rootRef} aria-hidden className="absolute inset-0 overflow-hidden rounded-card">
+      <span
+        className="plan-bg-inner absolute inset-y-0 left-0 block h-full w-[200%]"
+        style={{ background: PLAN_BG_LAYER_GRADIENT[id] }}
+      />
+    </span>
   );
 }
 
