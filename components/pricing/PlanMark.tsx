@@ -1,3 +1,7 @@
+"use client";
+
+import { useRef } from "react";
+import { gsap, MOTION_OK, useGSAP } from "@/lib/gsap";
 import { asset } from "@/lib/asset";
 import type { PlanId } from "@/config/pricing";
 
@@ -26,38 +30,59 @@ export function PlanMark({ id }: { id: PlanId }) {
 }
 
 /**
- * Tinted card backgrounds, one per plan. Free stays white; the paid plans
- * use a soft tint of their own colour so the card itself identifies the
- * plan at a glance. Text stays dark navy on these light tints.
+ * Card backgrounds, one per plan — deliberately stronger than a pale tint
+ * so the plan is identifiable at a glance. Free stays white; the paid
+ * plans use saturated tints of their own colour. Text stays dark navy on
+ * these tints.
  */
 export const PLAN_CARD_BACKGROUND: Record<PlanId, string> = {
   free: "linear-gradient(135deg, #ffffff, #ffffff)",
-  plus: "linear-gradient(135deg, #fff1f2, #ffe4e6)",
-  pro: "linear-gradient(135deg, #dbeafe, #bfdbfe)",
-  ultra: "linear-gradient(135deg, #f3e8ff, #ffedd5)",
+  plus: "linear-gradient(135deg, #ffd6e0, #ffb3c6)",
+  pro: "linear-gradient(135deg, #bcd8ff, #7fb8ff)",
+  ultra: "linear-gradient(135deg, #dcc6ff, #ffc78f)",
 };
 
 /**
- * Animated gradient strip across the top of each card. The gradient is
- * wider than the strip (background-size 200%) and the `animate-plan-gradient`
- * keyframes in app/globals.css move it back and forth (alternate), so the
- * colours visibly shift in both directions. Free gets the full multi-colour
- * gradient on its white card; each paid plan gets its own two/three-colour
- * gradient.
+ * Animated gradient strip across the top of each card, driven by GSAP
+ * (the repo's animation library, see lib/gsap.ts) — not by CSS
+ * background-position, which was too subtle on a thin strip.
+ *
+ * The strip is a clipped window (overflow-hidden) over a gradient layer
+ * twice as wide as the card. GSAP slides that layer from xPercent 0 to
+ * -50 and back (yoyo, repeat -1, sine.inOut), so the colours visibly
+ * travel back and forth continuously. Free gets the full multi-colour
+ * gradient on its white card; each paid plan gets its own saturated
+ * gradient. The animation is skipped when the user prefers reduced
+ * motion (MOTION_OK from lib/gsap.ts).
  */
 const PLAN_STRIP_GRADIENT: Record<PlanId, string> = {
-  free: "linear-gradient(90deg, #ff5a7a, #3b82f6, #a855f7, #ff8a00, #ff5a7a)",
-  plus: "linear-gradient(90deg, #ff5a7a, #fb7185, #f97316, #ff5a7a)",
-  pro: "linear-gradient(90deg, #2563eb, #38bdf8, #2563eb)",
-  ultra: "linear-gradient(90deg, #7c3aed, #d946ef, #ff8a00, #7c3aed)",
+  free: "linear-gradient(90deg, #ff2d55, #0a84ff, #bf5af2, #ff9f0a, #ff2d55, #0a84ff, #bf5af2, #ff9f0a)",
+  plus: "linear-gradient(90deg, #ff2d55, #ff375f, #ff9500, #ff2d55, #ff375f, #ff9500)",
+  pro: "linear-gradient(90deg, #0057ff, #00c6ff, #0057ff, #00c6ff)",
+  ultra: "linear-gradient(90deg, #7b2ff7, #e935c1, #ff8a00, #7b2ff7, #e935c1, #ff8a00)",
 };
 
 export function PlanStrip({ id }: { id: PlanId }) {
+  const rootRef = useRef<HTMLSpanElement>(null);
+
+  useGSAP(
+    () => {
+      if (!window.matchMedia(MOTION_OK).matches) return;
+      gsap.fromTo(
+        ".plan-strip-inner",
+        { xPercent: 0 },
+        { xPercent: -50, duration: 2.2, ease: "sine.inOut", yoyo: true, repeat: -1, overwrite: "auto" },
+      );
+    },
+    { scope: rootRef },
+  );
+
   return (
-    <span
-      aria-hidden
-      className="animate-plan-gradient relative mb-5 block h-1.5 w-full rounded-full"
-      style={{ background: PLAN_STRIP_GRADIENT[id], backgroundSize: "200% 100%" }}
-    />
+    <span ref={rootRef} aria-hidden className="relative mb-5 block h-2.5 w-full overflow-hidden rounded-full ring-1 ring-black/10">
+      <span
+        className="plan-strip-inner absolute inset-y-0 left-0 block h-full w-[200%]"
+        style={{ background: PLAN_STRIP_GRADIENT[id] }}
+      />
+    </span>
   );
 }
