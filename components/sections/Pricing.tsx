@@ -5,7 +5,7 @@ import { ArrowRight, Building2, Check, Info } from "lucide-react";
 import SplitReveal from "../anim/SplitReveal";
 import SmartLink from "../SmartLink";
 import { BillingToggle, StatusPill } from "../pricing/PlanCards";
-import { PlanMark } from "../pricing/PlanMark";
+import { PLAN_CARD_BACKGROUND, PlanMark, PlanStrip } from "../pricing/PlanMark";
 import {
   AVAILABILITY,
   CURRENCY,
@@ -27,9 +27,11 @@ import type { Locale } from "@/content";
 type Highlight = { key: string; tool?: ToolId };
 
 /**
- * Homepage quick pricing (restored design: light section, dark-navy Pro card, monthly/yearly switch).
+ * Homepage quick pricing (per-plan tinted cards, monthly/yearly switch).
  * Every price, status and CTA comes from config/pricing.ts — the same source as the pricing page —
  * so changing a price there updates both. The full comparison stays on the pricing page.
+ * Pro is no longer a dark-navy card: like the other plans it now uses its own
+ * blue tint, identified by its logo mark and animated gradient strip.
  */
 export default function Pricing({ locale }: { locale: Locale }) {
   const [billing, setBilling] = useState<Billing>("monthly");
@@ -106,27 +108,18 @@ function PlanCard({ id, billing, copy, locale }: { id: (typeof PLAN_IDS)[number]
   return (
     <li
       data-reveal
-      className={`group/card relative flex flex-col rounded-card p-7 transition-[transform,box-shadow] duration-500 ease-out-expo motion-safe:hover:-translate-y-1.5 ${
-        featured
-          ? "hd-dark bg-navy-900 text-fg shadow-window xl:-my-4 xl:py-11"
-          : "bg-surface text-fg ring-1 ring-line hover:shadow-card-hover"
+      style={{ background: PLAN_CARD_BACKGROUND[id] }}
+      className={`group/card relative flex flex-col rounded-card p-7 text-fg transition-[transform,box-shadow] duration-500 ease-out-expo motion-safe:hover:-translate-y-1.5 ${
+        featured ? "shadow-window ring-2 ring-flame-500 xl:-my-4 xl:py-11" : "ring-1 ring-line hover:shadow-card-hover"
       }`}
     >
       {featured && (
-        <>
-          {/* Soft flame glow (radial-gradient, not blur), clipped to the card. */}
-          <span aria-hidden className="pointer-events-none absolute inset-0 overflow-hidden rounded-card">
-            <span
-              className="absolute -top-32 -right-32 h-80 w-80"
-              style={{ background: "radial-gradient(closest-side, color-mix(in srgb, var(--color-flame-500) 35%, transparent), transparent)" }}
-            />
-          </span>
-          <span className="absolute -top-3.5 left-7 rounded-full bg-flame-500 px-3.5 py-1 text-caption font-bold text-navy-950 shadow-cta">
-            {p.recommended}
-          </span>
-        </>
+        <span className="absolute -top-3.5 left-7 rounded-full bg-flame-500 px-3.5 py-1 text-caption font-bold text-navy-950 shadow-cta">
+          {p.recommended}
+        </span>
       )}
 
+      <PlanStrip id={id} />
       <PlanMark id={id} />
       <h3 className="relative text-title text-fg">{copy.plans[id].name}</h3>
       <p className="relative mt-1 min-h-[3em] text-[14px] leading-snug text-fg-muted">{p.audiences[id]}</p>
