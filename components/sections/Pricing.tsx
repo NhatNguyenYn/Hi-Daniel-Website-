@@ -57,12 +57,13 @@ export default function Pricing({ locale }: { locale: Locale }) {
         </div>
 
         {/* Four individual plans: 1 col → 2 cols (tablet) → 4 cols (≥1280px). */}
-        <PlanBackgroundAnimator />
-        <ul className="mt-14 grid items-stretch gap-6 md:grid-cols-2 xl:mt-16 xl:grid-cols-4 xl:gap-5">
-          {PLAN_IDS.map((id) => (
-            <PlanCard key={id} id={id} billing={billing} copy={copy} locale={locale} />
-          ))}
-        </ul>
+        <PlanBackgroundAnimator>
+          <ul className="mt-14 grid items-stretch gap-6 md:grid-cols-2 xl:mt-16 xl:grid-cols-4 xl:gap-5">
+            {PLAN_IDS.map((id) => (
+              <PlanCard key={id} id={id} billing={billing} copy={copy} locale={locale} />
+            ))}
+          </ul>
+        </PlanBackgroundAnimator>
 
         {/* Enterprise: a full-width horizontal card under the four plans. */}
         <div data-reveal className="mt-6 grid gap-7 rounded-card bg-surface xl:mt-10 p-7 ring-1 ring-line sm:p-8 lg:grid-cols-[1fr_1.4fr_auto] lg:items-center lg:gap-10">

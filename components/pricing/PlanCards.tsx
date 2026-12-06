@@ -110,8 +110,7 @@ export function BillingToggle({
 export function PlanGrid({ billing, copy, locale, headingLevel = "h3" }: { billing: Billing; copy: PricingCopy; locale: Locale; headingLevel?: "h2" | "h3" }) {
   const H = headingLevel;
   return (
-    <>
-      <PlanBackgroundAnimator />
+    <PlanBackgroundAnimator>
       <ul className="grid items-stretch gap-5 sm:grid-cols-2 xl:grid-cols-4">
       {PLAN_IDS.map((id) => {
         const plan = PLANS[id];
@@ -196,6 +195,6 @@ export function PlanGrid({ billing, copy, locale, headingLevel = "h3" }: { billi
         );
       })}
       </ul>
-    </>
+    </PlanBackgroundAnimator>
   );
 }

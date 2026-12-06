@@ -50,26 +50,47 @@ export const PLAN_CARD_BACKGROUND: Record<PlanId, string> = {
 
 /**
  * Animates the whole card background — not just the strip on top.
- * Render once per pricing grid (homepage section or pricing page):
+ * Wrap the pricing grid with it (homepage section or pricing page):
  * GSAP slides every `.plan-card-bg` background-position from 0% to
  * 100% and back (yoyo, repeat -1, sine.inOut, staggered per card), so
  * the plan's main colour continuously travels across the card.
  * Skipped when the user prefers reduced motion (MOTION_OK).
+ *
+ * The wrapper is a `display: contents` div, so it adds no layout box,
+ * but it IS the useGSAP scope: the `.plan-card-bg` selector is resolved
+ * inside it. The previous version returned null with no scope, and the
+ * tween never reached the cards — verified live 06/12 10:55: the strip
+ * (scoped per card) moved, the background (unscoped) stayed static at
+ * 0/180 sampled pixels over 10 seconds.
  */
-export function PlanBackgroundAnimator() {
-  useGSAP(() => {
-    if (!window.matchMedia(MOTION_OK).matches) return;
-    gsap.to(".plan-card-bg", {
-      backgroundPosition: "100% 0%",
-      duration: 3,
-      ease: "sine.inOut",
-      yoyo: true,
-      repeat: -1,
-      stagger: 0.35,
-      overwrite: "auto",
-    });
-  });
-  return null;
+export function PlanBackgroundAnimator({ children }: { children: React.ReactNode }) {
+  const rootRef = useRef<HTMLDivElement>(null);
+
+  useGSAP(
+    () => {
+      if (!window.matchMedia(MOTION_OK).matches) return;
+      gsap.fromTo(
+        ".plan-card-bg",
+        { backgroundPosition: "0% 0%" },
+        {
+          backgroundPosition: "100% 0%",
+          duration: 3,
+          ease: "sine.inOut",
+          yoyo: true,
+          repeat: -1,
+          stagger: 0.35,
+          overwrite: "auto",
+        },
+      );
+    },
+    { scope: rootRef },
+  );
+
+  return (
+    <div ref={rootRef} className="contents">
+      {children}
+    </div>
+  );
 }
 
 /**
