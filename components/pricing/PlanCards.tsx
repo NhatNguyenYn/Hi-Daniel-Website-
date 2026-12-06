@@ -17,7 +17,7 @@ import {
   type Billing,
 } from "@/config/pricing";
 import { fill, notOnSale, planCta, pricingVars } from "@/lib/pricing";
-import { PLAN_CARD_BACKGROUND, PlanMark, PlanStrip } from "./PlanMark";
+import { PLAN_CARD_BACKGROUND, PlanBackgroundAnimator, PlanMark, PlanStrip } from "./PlanMark";
 import type { PricingCopy } from "@/content/pricing.vi";
 import type { Locale } from "@/content";
 
@@ -110,7 +110,9 @@ export function BillingToggle({
 export function PlanGrid({ billing, copy, locale, headingLevel = "h3" }: { billing: Billing; copy: PricingCopy; locale: Locale; headingLevel?: "h2" | "h3" }) {
   const H = headingLevel;
   return (
-    <ul className="grid items-stretch gap-5 sm:grid-cols-2 xl:grid-cols-4">
+    <>
+      <PlanBackgroundAnimator />
+      <ul className="grid items-stretch gap-5 sm:grid-cols-2 xl:grid-cols-4">
       {PLAN_IDS.map((id) => {
         const plan = PLANS[id];
         const c = copy.plans[id];
@@ -126,8 +128,8 @@ export function PlanGrid({ billing, copy, locale, headingLevel = "h3" }: { billi
           <li
             key={id}
             data-reveal
-            style={{ background: PLAN_CARD_BACKGROUND[id] }}
-            className={`relative flex flex-col rounded-card p-7 ${
+            style={{ background: PLAN_CARD_BACKGROUND[id], backgroundSize: "200% 200%" }}
+            className={`plan-card-bg relative flex flex-col rounded-card p-7 ${
               featured ? "shadow-card-hover ring-2 ring-flame-500" : ultra ? "ring-1 ring-line-strong" : "ring-1 ring-line"
             }`}
           >
@@ -193,6 +195,7 @@ export function PlanGrid({ billing, copy, locale, headingLevel = "h3" }: { billi
           </li>
         );
       })}
-    </ul>
+      </ul>
+    </>
   );
 }

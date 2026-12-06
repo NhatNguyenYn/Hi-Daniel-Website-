@@ -5,7 +5,7 @@ import { ArrowRight, Building2, Check, Info } from "lucide-react";
 import SplitReveal from "../anim/SplitReveal";
 import SmartLink from "../SmartLink";
 import { BillingToggle, StatusPill } from "../pricing/PlanCards";
-import { PLAN_CARD_BACKGROUND, PlanMark, PlanStrip } from "../pricing/PlanMark";
+import { PLAN_CARD_BACKGROUND, PlanBackgroundAnimator, PlanMark, PlanStrip } from "../pricing/PlanMark";
 import {
   AVAILABILITY,
   CURRENCY,
@@ -57,6 +57,7 @@ export default function Pricing({ locale }: { locale: Locale }) {
         </div>
 
         {/* Four individual plans: 1 col → 2 cols (tablet) → 4 cols (≥1280px). */}
+        <PlanBackgroundAnimator />
         <ul className="mt-14 grid items-stretch gap-6 md:grid-cols-2 xl:mt-16 xl:grid-cols-4 xl:gap-5">
           {PLAN_IDS.map((id) => (
             <PlanCard key={id} id={id} billing={billing} copy={copy} locale={locale} />
@@ -108,8 +109,8 @@ function PlanCard({ id, billing, copy, locale }: { id: (typeof PLAN_IDS)[number]
   return (
     <li
       data-reveal
-      style={{ background: PLAN_CARD_BACKGROUND[id] }}
-      className={`group/card relative flex flex-col rounded-card p-7 text-fg transition-[transform,box-shadow] duration-500 ease-out-expo motion-safe:hover:-translate-y-1.5 ${
+      style={{ background: PLAN_CARD_BACKGROUND[id], backgroundSize: "200% 200%" }}
+      className={`plan-card-bg group/card relative flex flex-col rounded-card p-7 text-fg transition-[transform,box-shadow] duration-500 ease-out-expo motion-safe:hover:-translate-y-1.5 ${
         featured ? "shadow-window ring-2 ring-flame-500 xl:-my-4 xl:py-11" : "ring-1 ring-line hover:shadow-card-hover"
       }`}
     >
