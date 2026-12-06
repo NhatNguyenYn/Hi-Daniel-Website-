@@ -420,7 +420,7 @@ function PlanHead({ copy, sticky = false }: { copy: PricingCopy; sticky?: boolea
           <th key={p} scope="col" className={`px-3 py-4 text-center ${p === RECOMMENDED_PLAN ? "bg-flame-50" : ""}`}>
             <span className="block text-[15px] font-bold text-fg">{copy.plans[p].name}</span>
             <span className="block text-caption font-medium text-fg-muted tabular-nums">
-              {formatVnd(PLANS[p].monthly)}
+              {p === "free" ? copy.card.freePrice : formatVnd(PLANS[p].monthly)}
             </span>
           </th>
         ))}

@@ -5,7 +5,7 @@ import { ArrowRight, Building2, Check, Info } from "lucide-react";
 import SplitReveal from "../anim/SplitReveal";
 import SmartLink from "../SmartLink";
 import { BillingToggle, StatusPill } from "../pricing/PlanCards";
-import { PLAN_CARD_BACKGROUND, PlanBackgroundAnimator, PlanMark, PlanStrip } from "../pricing/PlanMark";
+import { PlanBackground, PlanMark, PlanStrip } from "../pricing/PlanMark";
 import {
   AVAILABILITY,
   CURRENCY,
@@ -57,13 +57,11 @@ export default function Pricing({ locale }: { locale: Locale }) {
         </div>
 
         {/* Four individual plans: 1 col → 2 cols (tablet) → 4 cols (≥1280px). */}
-        <PlanBackgroundAnimator>
-          <ul className="mt-14 grid items-stretch gap-6 md:grid-cols-2 xl:mt-16 xl:grid-cols-4 xl:gap-5">
-            {PLAN_IDS.map((id) => (
-              <PlanCard key={id} id={id} billing={billing} copy={copy} locale={locale} />
-            ))}
-          </ul>
-        </PlanBackgroundAnimator>
+        <ul className="mt-14 grid items-stretch gap-6 md:grid-cols-2 xl:mt-16 xl:grid-cols-4 xl:gap-5">
+          {PLAN_IDS.map((id) => (
+            <PlanCard key={id} id={id} billing={billing} copy={copy} locale={locale} />
+          ))}
+        </ul>
 
         {/* Enterprise: a full-width horizontal card under the four plans. */}
         <div data-reveal className="mt-6 grid gap-7 rounded-card bg-surface xl:mt-10 p-7 ring-1 ring-line sm:p-8 lg:grid-cols-[1fr_1.4fr_auto] lg:items-center lg:gap-10">
@@ -110,17 +108,18 @@ function PlanCard({ id, billing, copy, locale }: { id: (typeof PLAN_IDS)[number]
   return (
     <li
       data-reveal
-      style={{ background: PLAN_CARD_BACKGROUND[id], backgroundSize: "200% 200%" }}
-      className={`plan-card-bg group/card relative flex flex-col rounded-card p-7 text-fg transition-[transform,box-shadow] duration-500 ease-out-expo motion-safe:hover:-translate-y-1.5 ${
+      className={`group/card relative flex flex-col rounded-card p-7 text-fg transition-[transform,box-shadow] duration-500 ease-out-expo motion-safe:hover:-translate-y-1.5 ${
         featured ? "shadow-window ring-2 ring-flame-500 xl:-my-4 xl:py-11" : "ring-1 ring-line hover:shadow-card-hover"
       }`}
     >
       {featured && (
-        <span className="absolute -top-3.5 left-7 rounded-full bg-flame-500 px-3.5 py-1 text-caption font-bold text-navy-950 shadow-cta">
+        <span className="absolute -top-3.5 left-7 z-20 rounded-full bg-flame-500 px-3.5 py-1 text-caption font-bold text-navy-950 shadow-cta">
           {p.recommended}
         </span>
       )}
 
+      <PlanBackground id={id} />
+      <div className="relative z-10 flex flex-1 flex-col">
       <PlanStrip id={id} />
       <PlanMark id={id} />
       <h3 className="relative text-title text-fg">{copy.plans[id].name}</h3>
@@ -172,6 +171,7 @@ function PlanCard({ id, billing, copy, locale }: { id: (typeof PLAN_IDS)[number]
 
       <div className="relative mt-7 border-t border-line pt-6">
         <HighlightList items={PREVIEW_HIGHLIGHTS[id]} copy={copy} accent={featured} />
+      </div>
       </div>
     </li>
   );
