@@ -34,13 +34,43 @@ export function PlanMark({ id }: { id: PlanId }) {
  * so the plan is identifiable at a glance. Free stays white; the paid
  * plans use saturated tints of their own colour. Text stays dark navy on
  * these tints.
+ *
+ * Each gradient repeats its colours (…A, B, A, B) and is rendered at
+ * background-size 200% (see the `plan-card-bg` cards), so sliding its
+ * background-position — see PlanBackgroundAnimator below — visibly moves
+ * the colours across the whole card instead of just shifting a static
+ * two-stop blend.
  */
 export const PLAN_CARD_BACKGROUND: Record<PlanId, string> = {
-  free: "linear-gradient(135deg, #ffffff, #ffffff)",
-  plus: "linear-gradient(135deg, #ffd6e0, #ffb3c6)",
-  pro: "linear-gradient(135deg, #bcd8ff, #7fb8ff)",
-  ultra: "linear-gradient(135deg, #dcc6ff, #ffc78f)",
+  free: "linear-gradient(135deg, #ffffff, #eef2ff, #ffffff, #eef2ff)",
+  plus: "linear-gradient(135deg, #ffd6e0, #ff8fa8, #ffd6e0, #ff8fa8)",
+  pro: "linear-gradient(135deg, #bcd8ff, #5ea8ff, #bcd8ff, #5ea8ff)",
+  ultra: "linear-gradient(135deg, #dcc6ff, #f0abfc, #ffc78f, #dcc6ff)",
 };
+
+/**
+ * Animates the whole card background — not just the strip on top.
+ * Render once per pricing grid (homepage section or pricing page):
+ * GSAP slides every `.plan-card-bg` background-position from 0% to
+ * 100% and back (yoyo, repeat -1, sine.inOut, staggered per card), so
+ * the plan's main colour continuously travels across the card.
+ * Skipped when the user prefers reduced motion (MOTION_OK).
+ */
+export function PlanBackgroundAnimator() {
+  useGSAP(() => {
+    if (!window.matchMedia(MOTION_OK).matches) return;
+    gsap.to(".plan-card-bg", {
+      backgroundPosition: "100% 0%",
+      duration: 3,
+      ease: "sine.inOut",
+      yoyo: true,
+      repeat: -1,
+      stagger: 0.35,
+      overwrite: "auto",
+    });
+  });
+  return null;
+}
 
 /**
  * Animated gradient strip across the top of each card, driven by GSAP
