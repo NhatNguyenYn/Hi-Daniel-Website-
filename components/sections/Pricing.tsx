@@ -5,6 +5,7 @@ import { ArrowRight, Building2, Check, Info } from "lucide-react";
 import SplitReveal from "../anim/SplitReveal";
 import SmartLink from "../SmartLink";
 import { BillingToggle, StatusPill } from "../pricing/PlanCards";
+import { PlanMark } from "../pricing/PlanMark";
 import {
   AVAILABILITY,
   CURRENCY,
@@ -126,6 +127,7 @@ function PlanCard({ id, billing, copy, locale }: { id: (typeof PLAN_IDS)[number]
         </>
       )}
 
+      <PlanMark id={id} />
       <h3 className="relative text-title text-fg">{copy.plans[id].name}</h3>
       <p className="relative mt-1 min-h-[3em] text-[14px] leading-snug text-fg-muted">{p.audiences[id]}</p>
 
