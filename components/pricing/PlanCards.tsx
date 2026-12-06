@@ -17,7 +17,7 @@ import {
   type Billing,
 } from "@/config/pricing";
 import { fill, notOnSale, planCta, pricingVars } from "@/lib/pricing";
-import { PlanMark } from "./PlanMark";
+import { PLAN_CARD_BACKGROUND, PlanMark, PlanStrip } from "./PlanMark";
 import type { PricingCopy } from "@/content/pricing.vi";
 import type { Locale } from "@/content";
 
@@ -126,7 +126,8 @@ export function PlanGrid({ billing, copy, locale, headingLevel = "h3" }: { billi
           <li
             key={id}
             data-reveal
-            className={`relative flex flex-col rounded-card bg-surface p-7 ${
+            style={{ background: PLAN_CARD_BACKGROUND[id] }}
+            className={`relative flex flex-col rounded-card p-7 ${
               featured ? "shadow-card-hover ring-2 ring-flame-500" : ultra ? "ring-1 ring-line-strong" : "ring-1 ring-line"
             }`}
           >
@@ -137,8 +138,7 @@ export function PlanGrid({ billing, copy, locale, headingLevel = "h3" }: { billi
               </span>
             )}
 
-            {/* Ultra: premium accent bar, quieter than Pro's ring. */}
-            {ultra && <span aria-hidden className="absolute inset-x-7 top-0 h-1 rounded-b-full bg-navy-900" />}
+            <PlanStrip id={id} />
             <PlanMark id={id} />
             <H className="text-title text-fg">{c.name}</H>
             <p className="mt-0.5 text-caption font-semibold tracking-wide text-fg-muted uppercase">{c.motto}</p>
