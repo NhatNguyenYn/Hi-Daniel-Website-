@@ -14,8 +14,8 @@
   --animate-marquee-reverse: marquee var(--marquee-duration, 40s) linear infinite reverse;
   --animate-float: float 6s ease-in-out infinite;
   --animate-fade-up: fade-up 0.6s var(--ease-out-expo);
-  /* Pricing plan gradient strip: moves back and forth (alternate), never one-way. */
-  --animate-plan-gradient: plan-gradient 4s ease-in-out infinite alternate;
+  /* Pricing plan gradient strip is animated by GSAP in components/pricing/PlanMark.tsx,
+     not by CSS — the CSS version was too subtle on a thin strip. */
 
   @keyframes marquee {
     from { transform: translateX(0); }
@@ -28,16 +28,6 @@
   @keyframes fade-up {
     from { opacity: 0; transform: translateY(12px); }
     to { opacity: 1; transform: translateY(0); }
-  }
-  @keyframes plan-gradient {
-    from { background-position: 0% 0; }
-    to { background-position: 100% 0; }
-  }
-}
-
-@media (prefers-reduced-motion: reduce) {
-  .animate-plan-gradient {
-    animation: none !important;
   }
 }
 
