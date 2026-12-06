@@ -34,6 +34,7 @@ export const pricingEn: PricingCopy = {
     billedYearly: "Billed once a year",
     equivalent: "Averages {equivalent}/month · save {savings}",
     freeForever: "No charge",
+    freePrice: "Free",
     notOnSale: "Not on sale yet",
     benefitsTitle: "Key benefits",
   },

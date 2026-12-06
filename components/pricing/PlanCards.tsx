@@ -148,11 +148,19 @@ export function PlanGrid({ billing, copy, locale, headingLevel = "h3" }: { billi
             {/* Fixed-height price block: switching billing never shifts the layout. */}
             <div className="mt-5 min-h-[128px]" aria-live="polite">
               <p className="flex flex-wrap items-baseline gap-x-1.5 whitespace-nowrap">
-                <span key={`${id}-${billing}`} className="text-[30px] leading-none font-extrabold tracking-tight text-fg tabular-nums motion-safe:animate-fade-up">
-                  {formatNumber(amount)}
-                </span>
-                <span className="text-[15px] font-bold text-fg">{CURRENCY}</span>
-                {!free && <span className="text-body text-fg-muted">{yearly ? copy.card.perYear : copy.card.perMonth}</span>}
+                {free ? (
+                  <span key={`${id}-${billing}`} className="text-[30px] leading-none font-extrabold tracking-tight text-fg motion-safe:animate-fade-up">
+                    {copy.card.freePrice}
+                  </span>
+                ) : (
+                  <>
+                    <span key={`${id}-${billing}`} className="text-[30px] leading-none font-extrabold tracking-tight text-fg tabular-nums motion-safe:animate-fade-up">
+                      {formatNumber(amount)}
+                    </span>
+                    <span className="text-[15px] font-bold text-fg">{CURRENCY}</span>
+                    <span className="text-body text-fg-muted">{yearly ? copy.card.perYear : copy.card.perMonth}</span>
+                  </>
+                )}
               </p>
               <p className="mt-2 text-caption text-fg-muted">
                 {free ? copy.card.freeForever : yearly ? copy.card.billedYearly : copy.card.billedMonthly}

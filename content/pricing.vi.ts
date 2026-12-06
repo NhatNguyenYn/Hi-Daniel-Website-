@@ -35,6 +35,7 @@ export const pricingVi = {
     billedYearly: "Thanh toán một lần mỗi năm",
     equivalent: "Bình quân {equivalent}/tháng · tiết kiệm {savings}",
     freeForever: "Không mất phí",
+    freePrice: "Miễn phí",
     notOnSale: "Chưa mở bán",
     benefitsTitle: "Quyền lợi chính",
   },

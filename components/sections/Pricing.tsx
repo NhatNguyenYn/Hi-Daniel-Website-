@@ -129,13 +129,21 @@ function PlanCard({ id, billing, copy, locale }: { id: (typeof PLAN_IDS)[number]
       {/* Fixed-height price block: switching billing never shifts the layout. */}
       <div className="relative mt-5 min-h-[112px]" aria-live="polite">
         <p className="flex items-baseline gap-x-1.5 whitespace-nowrap">
-          <span key={`${id}-${billing}`} className="text-[32px] leading-none font-extrabold tracking-tight tabular-nums motion-safe:animate-fade-up">
-            {formatNumber(amount)}
-          </span>
-          <span className="text-[14px] font-bold">
-            {CURRENCY}
-            <span className="font-medium text-fg-muted">{copy.card.perMonth}</span>
-          </span>
+          {free ? (
+            <span key={`${id}-${billing}`} className="text-[32px] leading-none font-extrabold tracking-tight motion-safe:animate-fade-up">
+              {copy.card.freePrice}
+            </span>
+          ) : (
+            <>
+              <span key={`${id}-${billing}`} className="text-[32px] leading-none font-extrabold tracking-tight tabular-nums motion-safe:animate-fade-up">
+                {formatNumber(amount)}
+              </span>
+              <span className="text-[14px] font-bold">
+                {CURRENCY}
+                <span className="font-medium text-fg-muted">{copy.card.perMonth}</span>
+              </span>
+            </>
+          )}
         </p>
         {free ? (
           <p className="mt-2 text-caption text-fg-muted">{copy.card.freeForever}</p>
