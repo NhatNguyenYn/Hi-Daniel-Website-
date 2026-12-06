@@ -108,7 +108,7 @@ export default function Navbar({ t, locale, onLanding = true, alternates = local
           }`}
         >
           <nav aria-label="Main" className="container-x flex h-16 items-center justify-between gap-6">
-            <Link href={localePath[locale]} aria-label="Hi Daniel!" onClick={(e) => onNav(e, "#top")}>
+            <Link href={localePath[locale]} aria-label="Hi Daniel!" onClick={(e) => onNav(e, "#top")} className="shrink-0">
               <Logo />
             </Link>
 
