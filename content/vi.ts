@@ -91,6 +91,9 @@ const vi = {
       "Một nền tảng duy nhất để tạo khóa học, dạy trực tuyến, chấm bài và theo dõi tiến bộ của từng học viên — nhanh, vui và cực kỳ dễ dùng.",
     primary: "Tìm hiểu về Beta",
     secondary: "Khám phá sản phẩm",
+    // Nút "Khám phá sản phẩm" mở phim thương hiệu (components/BrandFilmDialog.tsx).
+    videoTitle: "Hi Daniel! — Phim thương hiệu",
+    videoClose: "Đóng video",
     note: "Beta kín dành cho nhóm được mời — chưa mở đăng ký công khai.",
   },
 

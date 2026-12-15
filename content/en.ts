@@ -88,6 +88,9 @@ const en: Dictionary = {
       "One platform to build courses, teach live, grade work and follow every learner's progress — fast, fun and ridiculously easy to use.",
     primary: "About the Beta",
     secondary: "Explore the products",
+    // "Explore the products" opens the brand film (components/BrandFilmDialog.tsx).
+    videoTitle: "Hi Daniel! — Brand film",
+    videoClose: "Close video",
     note: "The closed Beta is for invited users — public sign-up is not open.",
   },
 

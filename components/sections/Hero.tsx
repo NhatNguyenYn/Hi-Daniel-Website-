@@ -1,15 +1,17 @@
 "use client";
 
-import { useRef } from "react";
+import { useRef, useState } from "react";
 import { ArrowRight, Play, Sparkles, Trophy, CircleCheck, Bell } from "lucide-react";
 import { gsap, SplitText, useGSAP, MOTION_OK } from "@/lib/gsap";
 import { ProductScreen } from "../mockups";
 import SmartLink from "../SmartLink";
+import BrandFilmDialog from "../BrandFilmDialog";
 import { pagePath } from "@/content";
 import type { Dictionary, Locale } from "@/content";
 
 export default function Hero({ t, locale }: { t: Dictionary; locale: Locale }) {
   const root = useRef<HTMLElement>(null);
+  const [videoOpen, setVideoOpen] = useState(false);
 
   useGSAP(
     () => {
@@ -122,13 +124,14 @@ export default function Hero({ t, locale }: { t: Dictionary; locale: Locale }) {
             {t.hero.primary}
             <ArrowRight size={18} className="transition-transform duration-300 group-hover:translate-x-1" />
           </SmartLink>
-          <a href="#products" className="btn-ghost group">
+          <button type="button" onClick={() => setVideoOpen(true)} aria-haspopup="dialog" className="btn-ghost group">
             <span className="grid h-6 w-6 place-items-center rounded-full bg-navy-800 text-white transition-transform group-hover:scale-110">
               <Play size={10} className="fill-white" />
             </span>
             {t.hero.secondary}
-          </a>
+          </button>
         </div>
+        <BrandFilmDialog open={videoOpen} onClose={() => setVideoOpen(false)} t={t} />
         <p data-hero-fade className="mt-4 text-[13px] text-navy-900/45">
           {t.hero.note}
         </p>
