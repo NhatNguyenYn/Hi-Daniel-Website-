@@ -131,7 +131,7 @@ export default function Hero({ t, locale }: { t: Dictionary; locale: Locale }) {
             {t.hero.secondary}
           </button>
         </div>
-        <BrandFilmDialog open={videoOpen} onClose={() => setVideoOpen(false)} t={t} />
+        <BrandFilmDialog open={videoOpen} onClose={() => setVideoOpen(false)} t={t} locale={locale} />
         <p data-hero-fade className="mt-4 text-[13px] text-navy-900/45">
           {t.hero.note}
         </p>

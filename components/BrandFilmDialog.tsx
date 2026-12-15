@@ -3,20 +3,32 @@
 import { useEffect, useId, useRef } from "react";
 import { X } from "lucide-react";
 import { useLenis } from "./SmoothScroll";
-import type { Dictionary } from "@/content";
+import type { Dictionary, Locale } from "@/content";
 
-// Hi Daniel! official brand film (60s, 1920×1080), hosted on Google Drive
-// with "anyone with the link" viewing. The player is only mounted while the
-// dialog is open, so the video never loads until a visitor asks for it and
-// playback stops as soon as the dialog closes.
-const BRAND_FILM_EMBED_URL =
-  "https://drive.google.com/file/d/12MPBWTItDxMxuqbKOKYkqE0RFXCfwsjA/preview?autoplay=1";
+// Hi Daniel! official brand film (60s, 1920×1080), one cut per language,
+// hosted on Google Drive with "anyone with the link" viewing. The player is
+// only mounted while the dialog is open, so the video never loads until a
+// visitor asks for it and playback stops as soon as the dialog closes.
+const BRAND_FILM_EMBED_URL: Record<Locale, string> = {
+  vi: "https://drive.google.com/file/d/12MPBWTItDxMxuqbKOKYkqE0RFXCfwsjA/preview?autoplay=1",
+  en: "https://drive.google.com/file/d/13uXnMhkSSQaGMyf1nW0-MDDNJCrj7a7D/preview?autoplay=1",
+};
 
 /**
  * Hero "Khám phá sản phẩm" → brand film in a native <dialog>
  * (focus trap, Esc to close), same pattern as BetaRequestDialog.
  */
-export default function BrandFilmDialog({ open, onClose, t }: { open: boolean; onClose: () => void; t: Dictionary }) {
+export default function BrandFilmDialog({
+  open,
+  onClose,
+  t,
+  locale,
+}: {
+  open: boolean;
+  onClose: () => void;
+  t: Dictionary;
+  locale: Locale;
+}) {
   const ref = useRef<HTMLDialogElement>(null);
   const lenis = useLenis();
   const id = useId();
@@ -58,7 +70,7 @@ export default function BrandFilmDialog({ open, onClose, t }: { open: boolean; o
         </button>
         {open && (
           <iframe
-            src={BRAND_FILM_EMBED_URL}
+            src={BRAND_FILM_EMBED_URL[locale]}
             title={t.hero.videoTitle}
             allow="autoplay; fullscreen; picture-in-picture; encrypted-media"
             allowFullScreen
