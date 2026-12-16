@@ -6,24 +6,21 @@ import { useLenis } from "./SmoothScroll";
 import type { Dictionary, Locale } from "@/content";
 
 // Hi Daniel! official brand film (60s, 1920×1080), one cut per language.
-// Web copies live on Google Drive ("anyone with the link") and stream
-// straight into a native <video> — no Drive player chrome. Each cut ships
-// twice: AV1 (about a third of the size, same perceived quality) for
-// browsers that decode it, H.264 as the universal fallback; the browser
-// picks the first source it can play. Masters stay untouched on Drive.
+// Compressed web copies ship in public/videos/ and play in a native
+// <video> — no Drive player chrome. Each cut ships twice: AV1 (far
+// smaller, same perceived quality) for browsers that decode it, H.264 as
+// the universal fallback; the browser picks the first source it can play.
+// Masters stay untouched on Google Drive.
 // The player is only mounted while the dialog is open, so the video never
 // loads until a visitor asks for it and playback stops on close.
-const driveStream = (id: string) =>
-  `https://drive.usercontent.google.com/download?id=${id}&export=download&confirm=t`;
-
 const BRAND_FILM_SOURCES: Record<Locale, { src: string; type: string }[]> = {
   vi: [
-    { src: driveStream("19IYAyQcp5dwsMupKH67LxpR6kK3Y7vUv"), type: 'video/mp4; codecs="av01.0.09M.08"' },
-    { src: driveStream("1rjh1FrNkTlK4Na0sT1Xj0EkRU0kD8A5F"), type: "video/mp4" },
+    { src: "/videos/brand-film-vi-av1.mp4", type: 'video/mp4; codecs="av01.0.09M.08"' },
+    { src: "/videos/brand-film-vi.mp4", type: "video/mp4" },
   ],
   en: [
-    { src: driveStream("1kVfW7K6r8xvVPWLl4jRCcA95RG-X9qd8"), type: 'video/mp4; codecs="av01.0.09M.08"' },
-    { src: driveStream("13uXnMhkSSQaGMyf1nW0-MDDNJCrj7a7D"), type: "video/mp4" },
+    { src: "/videos/brand-film-en-av1.mp4", type: 'video/mp4; codecs="av01.0.09M.08"' },
+    { src: "/videos/brand-film-en.mp4", type: "video/mp4" },
   ],
 };
 
@@ -89,6 +86,16 @@ export default function BrandFilmDialog({
             preload="auto"
             aria-label={t.hero.videoTitle}
             className="block aspect-video w-full bg-navy-950"
+            onError={(e) => {
+              // AV1 picked but undecodable here: fall back to H.264 once.
+              const v = e.currentTarget;
+              const fallback = BRAND_FILM_SOURCES[locale][1].src;
+              if (!v.src.endsWith(fallback)) {
+                v.src = fallback;
+                v.load();
+                void v.play().catch(() => {});
+              }
+            }}
           >
             {BRAND_FILM_SOURCES[locale].map((s) => (
               <source key={s.src} src={s.src} type={s.type} />
