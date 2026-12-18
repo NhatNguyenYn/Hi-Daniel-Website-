@@ -1,0 +1,15 @@
+# Hi Daniel
+
+> Hi Daniel is a learning platform for teachers, lecturers and training providers, with tools for courses, live teaching, assessment and learner progress. The main website is https://hidaniel.vn/ and the platform is at https://platform.hidaniel.io.vn/.
+
+## Main pages
+- [Home](https://hidaniel.vn/): Overview of Hi Daniel.
+- [Products](https://hidaniel.vn/products/): Product modules.
+- [Solutions](https://hidaniel.vn/solutions/): Solutions by use case.
+- [Pricing](https://hidaniel.vn/pricing/): Plans Free, Plus, Pro and Ultra.
+- [LMS](https://hidaniel.vn/lms/): Learning management.
+- [Help](https://hidaniel.vn/help/): Help and support.
+- [Contact](https://hidaniel.vn/contact/): Contact Hi Daniel.
+
+## Platform
+- [Dan Platform](https://platform.hidaniel.io.vn/): Sign-in platform for teaching and learning.

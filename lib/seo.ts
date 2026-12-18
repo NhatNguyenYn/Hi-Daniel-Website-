@@ -1,4 +1,4 @@
-// Centralized SEO for hidaniel.io.vn (landing only — static export).
+// Centralized SEO for hidaniel.vn (landing only — static export).
 // Single source of truth for the canonical host, OG image and JSON-LD.
 // Everything here uses only real information from content/vi.ts /
 // content/en.ts and public/brand/. No GSC/GA tokens (none exist).
@@ -6,8 +6,8 @@
 
 import type { Metadata } from "next";
 
-/** Canonical host — live host is www (apex 308-redirects to www). */
-export const SITE_URL = "https://www.hidaniel.io.vn";
+/** Canonical host — apex canonical, www 308-redirects to apex. */
+export const SITE_URL = "https://hidaniel.vn";
 export const SITE_NAME = "Hi Daniel!";
 
 /**

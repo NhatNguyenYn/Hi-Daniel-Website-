@@ -1,16 +1,25 @@
-# robots.txt — hidaniel.io.vn (landing page)
-# Place in: Hi-Daniel-Website- repo, public/robots.txt
-# (Next.js static export serves public/ at the site root.)
-# Do NOT put this in the Dan-platform repo: there it would only serve at
-# /dan-platform/robots.txt, which Google never reads for hidaniel.io.vn.
-# Dan Platform lives under /dan-platform/ and requires login, so keep it
-# out of the index; the landing page at / stays crawlable.
-# CHANGED 2026-11-28 (SEO patch, not yet pushed): Sitemap URL switched
-# from apex https://hidaniel.io.vn/sitemap.xml to the canonical host
-# https://www.hidaniel.io.vn/sitemap.xml (apex 308-redirects to www).
-
 User-agent: *
 Allow: /
 Disallow: /dan-platform/
+Disallow: /admin/
+Disallow: /api/
 
-Sitemap: https://www.hidaniel.io.vn/sitemap.xml
+User-agent: Googlebot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+Sitemap: https://hidaniel.vn/sitemap.xml

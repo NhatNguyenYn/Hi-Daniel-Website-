@@ -2,7 +2,7 @@
 // Run: node scripts/gen-sitemap.mjs [YYYY-MM-DD]   (lastmod defaults to today)
 import { writeFileSync } from "node:fs";
 
-const HOST = "https://www.hidaniel.io.vn";
+const HOST = "https://hidaniel.vn";
 const lastmod = process.argv[2] ?? new Date().toISOString().slice(0, 10);
 const slugs = ["products", "solutions", "pricing", "about", "contact", "beta", "help", "blog", "lms"];
 const entries = [
