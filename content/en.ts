@@ -5,7 +5,7 @@ const en: Dictionary = {
   meta: {
     title: "Hi Daniel! — The next-generation learning platform",
     description:
-      "A fresh, smart LMS ecosystem for schools, academies and companies: learning management, live classes, AI course authoring and learning analytics.",
+      "Workspace, the fresh and smart core management system for schools, academies and companies: learning management, live classes, AI course authoring and learning analytics.",
   },
 
   nav: {
@@ -63,18 +63,20 @@ const en: Dictionary = {
   },
 
   danPlatform: {
-    eyebrow: "Service · Training and engagement platform",
+    eyebrow: "Workspace · Dan Platform — seven modules for managing and operating classes and courses",
     title: "Dan Platform",
     summary:
-      "An all-in-one solution to organise, manage and run training, surveys, discussions and live engagement on a single unified platform.",
+      "Dan Platform is a sub-item within Workspace — the core management system — with seven modules to organise, manage and operate classes, courses, training, surveys, discussions and live engagement on a single unified platform.",
     detail:
-      "Dan Platform is built for teachers, lecturers, businesses and training providers. It supports class management, tests, surveys, polls, discussions and interactive games during teaching. The goal is to simplify the work of training organisers while making learning convenient and lively.",
+      "Within Workspace, Dan Platform is the platform for managing and operating classes and courses, built for teachers, lecturers, businesses and training providers. It supports class management, tests, surveys, polls, discussions and interactive games during teaching. The goal is to simplify the work of training organisers while making learning convenient and lively.",
     modules: [
       { icon: "training", name: "Dan Training", text: "Manage programmes, courses, classes, learners and training content." },
       { icon: "survey", name: "Dan Survey", text: "Design, publish and summarise survey results." },
       { icon: "polling", name: "Dan Polling", text: "Run votes, gather opinions and answer quick questions in real time." },
       { icon: "discussion", name: "Dan Discussion", text: "Run group discussions and consolidate opinions." },
       { icon: "game", name: "Dan Gamification", text: "Create and run interactive games that boost learner participation." },
+      { icon: "play", name: "Dan PLAY", text: "Live interactive games in class that boost engagement and instant feedback." },
+      { icon: "proview", name: "Proview", text: "Interactive conferences, QR questions, attendance and reports." },
     ],
     visit: "Visit Workspace",
     login: "Log in to Workspace",
@@ -85,7 +87,7 @@ const en: Dictionary = {
     badge: "New · Hi Daniel! 2.0",
     titleLines: ["Learning, lit up.", "Teaching, made light."],
     subtitle:
-      "One platform to build courses, teach live, grade work and follow every learner's progress — fast, fun and ridiculously easy to use.",
+      "Workspace is the core management system for organising, managing and operating classes and courses: build courses, teach live, grade work and follow every learner's progress — fast, fun and ridiculously easy to use.",
     primary: "About the Beta",
     secondary: "Explore the products",
     // "Explore the products" opens the brand film (components/BrandFilmDialog.tsx).
@@ -124,7 +126,7 @@ const en: Dictionary = {
   products: {
     eyebrow: "The product family",
     title: "One platform. Five major tools.",
-    subtitle: "Dan Platform plus five tools: LMS, Insight, Studio, Live and Access. Use them on their own or together — as each one launches.",
+    subtitle: "Workspace is the core management system; Dan Platform is a sub-item within Workspace with seven modules, alongside five tools: LMS, Insight, Studio, Live and Access. Use them on their own or together — as each one launches.",
     items: [
       {
         key: "lms",
