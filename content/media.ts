@@ -16,8 +16,8 @@ export const screens: Record<"hero" | "lms" | "live" | "studio" | "insights", Sr
 
 // Địa chỉ hiển thị trên thanh trình duyệt giả phía trên mỗi ảnh.
 export const screenUrls: Record<keyof typeof screens, string> = {
-  hero: "app.hidaniel.vn",
-  lms: "app.hidaniel.vn",
+  hero: "platform.hidaniel.vn",
+  lms: "platform.hidaniel.vn",
   live: "live.hidaniel.vn",
   studio: "studio.hidaniel.vn",
   insights: "insights.hidaniel.vn",
