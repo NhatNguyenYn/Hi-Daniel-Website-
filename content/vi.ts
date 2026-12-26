@@ -6,7 +6,7 @@ const vi = {
   meta: {
     title: "Hi Daniel! — Nền tảng học tập thế hệ mới",
     description:
-      "Hệ sinh thái LMS trẻ trung, thông minh cho trường học, trung tâm và doanh nghiệp: quản lý học tập, lớp học trực tuyến, soạn bài bằng AI và phân tích dữ liệu.",
+      "Workspace — hệ thống quản lý cốt lõi, trẻ trung và thông minh cho trường học, trung tâm và doanh nghiệp: quản lý học tập, lớp học trực tuyến, soạn bài bằng AI và phân tích dữ liệu.",
   },
 
   nav: {
@@ -66,18 +66,20 @@ const vi = {
 
   // Dan Platform: hệ thống độc lập, chỉ giới thiệu chức năng; không công bố số liệu chưa kiểm chứng.
   danPlatform: {
-    eyebrow: "Dịch vụ · Nền tảng quản lý đào tạo và tương tác",
+    eyebrow: "Workspace · Dan Platform — bảy mô-đun quản lý và vận hành lớp học, khóa học",
     title: "Dan Platform",
     summary:
-      "Giải pháp All-in-One giúp tổ chức, quản lý và triển khai các hoạt động đào tạo, khảo sát, thảo luận và tương tác trực tiếp trên một nền tảng thống nhất.",
+      "Dan Platform là một hạng mục trong Workspace — hệ thống quản lý cốt lõi — gồm bảy mô-đun giúp tổ chức, quản lý và vận hành lớp học, khóa học cùng các hoạt động đào tạo, khảo sát, thảo luận và tương tác trực tiếp trên một nền tảng thống nhất.",
     detail:
-      "Dan Platform là nền tảng dành cho giáo viên, giảng viên, doanh nghiệp và đơn vị đào tạo. Hệ thống hỗ trợ quản lý lớp học, tổ chức bài kiểm tra, khảo sát, biểu quyết, thảo luận và trò chơi tương tác trong quá trình giảng dạy. Mục tiêu là đơn giản hóa công việc của người tổ chức đào tạo, đồng thời tạo trải nghiệm học tập thuận tiện và sinh động.",
+      "Trong Workspace, Dan Platform là nền tảng quản lý và vận hành lớp học, khóa học dành cho giáo viên, giảng viên, doanh nghiệp và đơn vị đào tạo. Hệ thống hỗ trợ quản lý lớp học, tổ chức bài kiểm tra, khảo sát, biểu quyết, thảo luận và trò chơi tương tác trong quá trình giảng dạy. Mục tiêu là đơn giản hóa công việc của người tổ chức đào tạo, đồng thời tạo trải nghiệm học tập thuận tiện và sinh động.",
     modules: [
       { icon: "training", name: "Dan Training", text: "Quản lý chương trình, khóa đào tạo, lớp học, học viên và nội dung đào tạo." },
       { icon: "survey", name: "Dan Survey", text: "Thiết kế, phát hành và tổng hợp kết quả khảo sát." },
       { icon: "polling", name: "Dan Polling", text: "Tổ chức biểu quyết, lấy ý kiến và trả lời câu hỏi nhanh trong thời gian thực." },
       { icon: "discussion", name: "Dan Discussion", text: "Tổ chức hoạt động thảo luận nhóm và tổng hợp ý kiến." },
       { icon: "game", name: "Dan Gamification", text: "Tạo và tổ chức trò chơi tương tác nhằm tăng sự tham gia của học viên." },
+      { icon: "play", name: "Dan PLAY", text: "Trò chơi tương tác trực tiếp trong lớp học, tăng gắn kết và phản hồi tức thì." },
+      { icon: "proview", name: "Proview", text: "Hội nghị tương tác, QR câu hỏi, điểm danh và báo cáo." },
     ],
     visit: "Truy cập Workspace",
     login: "Đăng nhập Workspace",
@@ -88,7 +90,7 @@ const vi = {
     badge: "Mới · Hi Daniel! 2.0",
     titleLines: ["Học tập bừng sáng.", "Giảng dạy nhẹ tênh."],
     subtitle:
-      "Một nền tảng duy nhất để tạo khóa học, dạy trực tuyến, chấm bài và theo dõi tiến bộ của từng học viên — nhanh, vui và cực kỳ dễ dùng.",
+      "Workspace là hệ thống quản lý cốt lõi để tổ chức, quản lý và vận hành lớp học, khóa học: tạo khóa học, dạy trực tuyến, chấm bài và theo dõi tiến bộ của từng học viên — nhanh, vui và cực kỳ dễ dùng.",
     primary: "Tìm hiểu về Beta",
     secondary: "Khám phá sản phẩm",
     // Nút "Khám phá sản phẩm" mở phim thương hiệu (components/BrandFilmDialog.tsx).
@@ -127,7 +129,7 @@ const vi = {
   products: {
     eyebrow: "Hệ sinh thái sản phẩm",
     title: "Một nền tảng. Năm công cụ lớn.",
-    subtitle: "Dan Platform cùng năm công cụ: LMS, Insight, Studio, Live và Access. Dùng riêng hoặc kết hợp — khi từng công cụ ra mắt.",
+    subtitle: "Workspace là hệ thống quản lý cốt lõi; Dan Platform là một hạng mục trong Workspace với bảy mô-đun, cùng năm công cụ LMS, Insight, Studio, Live và Access. Dùng riêng hoặc kết hợp — khi từng công cụ ra mắt.",
     items: [
       {
         key: "lms",
