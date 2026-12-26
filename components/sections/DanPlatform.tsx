@@ -1,14 +1,14 @@
 "use client";
 
-import { ArrowUpRight, ClipboardList, GraduationCap, Gamepad2, LogIn, MessagesSquare, Vote } from "lucide-react";
+import { ArrowUpRight, ClipboardList, GraduationCap, Gamepad2, LogIn, MessagesSquare, Play, Presentation, Vote } from "lucide-react";
 import SplitReveal from "../anim/SplitReveal";
 import SmartLink from "../SmartLink";
 import { danHomeHref, danLoginHref } from "@/lib/dan-platform";
 import type { Dictionary } from "@/content";
 
-const icons = { training: GraduationCap, survey: ClipboardList, polling: Vote, discussion: MessagesSquare, game: Gamepad2 };
+const icons = { training: GraduationCap, survey: ClipboardList, polling: Vote, discussion: MessagesSquare, game: Gamepad2, play: Play, proview: Presentation };
 
-/** Service block for Dan Platform, an independent system: buttons only navigate to it. */
+/** Dan Platform block: a sub-item of Workspace, the core management system; buttons navigate to Workspace. */
 export default function DanPlatform({ t }: { t: Dictionary }) {
   const d = t.danPlatform;
   return (
