@@ -18,7 +18,7 @@ const en: Dictionary = {
       { label: "Blog", href: "/en/blog/" },
     ],
     login: "Log in",
-    danLogin: "Log in to Dan Platform",
+    danLogin: "Log in to Workspace",
     cta: "Sign up free",
     menu: "Menu",
   },
