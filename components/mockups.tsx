@@ -30,7 +30,7 @@ type ScreenKey = keyof typeof screens;
 
 export function Window({
   children,
-  url = "app.hidaniel.vn",
+  url = "platform.hidaniel.vn",
   dark = false,
   className = "",
 }: {
