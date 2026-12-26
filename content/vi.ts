@@ -19,7 +19,7 @@ const vi = {
       { label: "Blog", href: "/blog/" },
     ],
     login: "Đăng nhập",
-    danLogin: "Đăng nhập Dan Platform",
+    danLogin: "Đăng nhập Workspace",
     cta: "Đăng ký miễn phí",
     menu: "Menu",
   },
