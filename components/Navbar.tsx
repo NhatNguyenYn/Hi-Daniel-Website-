@@ -145,7 +145,7 @@ export default function Navbar({ t, locale, onLanding = true, alternates = local
                   className="hidden items-center gap-1.5 rounded-full px-4 py-2.5 text-sm font-semibold whitespace-nowrap text-navy-900 ring-1 ring-navy-900/20 transition-colors hover:bg-navy-900 hover:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-flame-500 xl:inline-flex"
                 >
                   <LogIn size={16} aria-hidden />
-                  <span className="2xl:hidden" aria-hidden>Dan Platform</span>
+                  <span className="2xl:hidden" aria-hidden>Workspace</span>
                   <span className="hidden 2xl:inline">{t.nav.danLogin}</span>
                 </SmartLink>
               )}

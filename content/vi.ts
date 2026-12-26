@@ -79,8 +79,8 @@ const vi = {
       { icon: "discussion", name: "Dan Discussion", text: "Tổ chức hoạt động thảo luận nhóm và tổng hợp ý kiến." },
       { icon: "game", name: "Dan Gamification", text: "Tạo và tổ chức trò chơi tương tác nhằm tăng sự tham gia của học viên." },
     ],
-    visit: "Truy cập Dan Platform",
-    login: "Đăng nhập hệ thống",
+    visit: "Truy cập Workspace",
+    login: "Đăng nhập Workspace",
     notLive: "Dan Platform chưa có địa chỉ truy cập công khai. Các nút truy cập sẽ xuất hiện tại đây khi hệ thống sẵn sàng.",
   },
 

@@ -76,8 +76,8 @@ const en: Dictionary = {
       { icon: "discussion", name: "Dan Discussion", text: "Run group discussions and consolidate opinions." },
       { icon: "game", name: "Dan Gamification", text: "Create and run interactive games that boost learner participation." },
     ],
-    visit: "Visit Dan Platform",
-    login: "Log in to the system",
+    visit: "Visit Workspace",
+    login: "Log in to Workspace",
     notLive: "Dan Platform has no public address yet. The access buttons will appear here once the system is ready.",
   },
 
